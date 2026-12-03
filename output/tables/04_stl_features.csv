@@ -1,0 +1,9 @@
+"series","trend_strength","seasonal_strength_year","puncak","lembah","amplitudo"
+"tanaman_pangan",0.963,0.658,"Feb","Jul",5.37
+"gabungan",0.982,0.623,"Jan","May",3.66
+"hortikultura",0.873,0.338,"Mar","Sep",5.28
+"perikanan_budidaya",0.928,0.32,"Apr","Oct",1.85
+"peternakan",0.909,0.32,"Jul","Nov",2.13
+"perikanan",0.981,0.173,"Apr","Jan",0.75
+"perkebunan_rakyat",0.98,0.146,"Oct","Dec",1.16
+"perikanan_tangkap",0.937,0.136,"Jan","Dec",1.88

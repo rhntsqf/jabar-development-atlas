@@ -1,0 +1,51 @@
+"var","periode","HH","LL","outlier","n_sig","n_fdr"
+"d_ipm","2020-2025","Majalengka, Sumedang, Indramayu, Kota Cirebon","Ciamis","",5,0
+"d_p0","2015-2025","Kota Bekasi","Indramayu","Bogor, Tasikmalaya, Kota Cirebon",5,0
+"d_p0","2020-2025","","Cirebon","",1,0
+"d_tpt","2020-2025","Tasikmalaya, Ciamis","Purwakarta, Kota Bogor","Sukabumi, Sumedang",6,0
+"gini","2015","","Majalengka, Sumedang","",2,0
+"gini","2016","","Majalengka","Sumedang",2,0
+"gini","2017","","Majalengka","Kota Cimahi",2,0
+"gini","2018","","","Kota Cimahi",1,0
+"gini","2019","","Sumedang","",1,0
+"gini","2020","Bandung Barat, Kota Cimahi","Ciamis","",3,0
+"gini","2021","","Majalengka","",1,0
+"gini","2022","","","",0,0
+"gini","2023","","","",0,0
+"gini","2024","","Tasikmalaya, Ciamis, Majalengka, Sumedang","",4,0
+"gini","2025","Kota Bekasi","Ciamis","",2,0
+"ipm","2020","","Garut, Majalengka, Sumedang","",3,0
+"ipm","2021","","Garut, Majalengka, Sumedang","",3,0
+"ipm","2022","","Cianjur, Garut, Majalengka","Sumedang",4,0
+"ipm","2023","","Cianjur, Garut, Majalengka, Sumedang","",4,0
+"ipm","2024","","Cianjur, Garut, Majalengka, Sumedang","",4,0
+"ipm","2025","","Majalengka, Sumedang","",2,0
+"ipm","2026","","Majalengka, Sumedang","",2,0
+"p0","2015","Tasikmalaya, Cirebon, Majalengka, Sumedang, Indramayu","Bogor, Kota Bekasi","Ciamis",8,0
+"p0","2016","Tasikmalaya, Cirebon, Majalengka, Indramayu","Bogor, Kota Bekasi","Ciamis",7,0
+"p0","2017","Cirebon, Majalengka, Indramayu","Bogor, Kota Bekasi","Ciamis",6,0
+"p0","2018","Cirebon, Majalengka, Indramayu","Bogor, Kota Bekasi","Ciamis",6,0
+"p0","2019","Cirebon, Majalengka, Indramayu","Bogor, Kota Bekasi","Ciamis",6,0
+"p0","2020","Cirebon, Majalengka, Indramayu","Bogor, Kota Bekasi","Ciamis",6,0
+"p0","2021","Cirebon, Majalengka, Indramayu","Bogor, Kota Bekasi","Ciamis",6,0
+"p0","2022","Cirebon, Majalengka, Indramayu","Bogor, Kota Bekasi","Ciamis",6,0
+"p0","2023","Cirebon, Majalengka, Sumedang, Indramayu","Bogor, Kota Bekasi","Ciamis",7,0
+"p0","2024","Cirebon, Majalengka, Sumedang, Indramayu","Bogor, Kota Bekasi","",6,0
+"p0","2025","Cirebon, Majalengka, Sumedang, Indramayu","Bogor, Kota Bekasi","Ciamis",7,0
+"p0","2026","Cirebon, Majalengka, Sumedang, Indramayu","Bogor, Kota Bekasi","",6,0
+"pdrb_kapita","2020","","Garut, Tasikmalaya, Ciamis, Majalengka","",4,0
+"pdrb_kapita","2021","","Garut, Tasikmalaya, Ciamis, Majalengka","",4,0
+"pdrb_kapita","2022","","Garut, Ciamis, Majalengka","",3,0
+"pdrb_kapita","2023","","Garut, Ciamis, Majalengka","",3,0
+"pdrb_kapita","2024","","Garut, Ciamis, Majalengka","",3,0
+"pdrb_kapita","2025","","Garut, Ciamis, Majalengka","",3,0
+"tpt","2017","Bogor, Purwakarta, Karawang, Bekasi","Tasikmalaya, Ciamis, Pangandaran","",7,0
+"tpt","2018","Bogor, Purwakarta, Karawang, Kota Cirebon","Tasikmalaya, Ciamis, Pangandaran","Sukabumi",8,0
+"tpt","2019","Purwakarta, Karawang, Kota Cirebon","Tasikmalaya, Ciamis, Pangandaran","",6,0
+"tpt","2020","Purwakarta, Bekasi, Kota Bogor","Tasikmalaya, Ciamis, Sumedang, Pangandaran, Kota Tasikmalaya","Sukabumi, Kota Depok",10,2
+"tpt","2021","Bekasi","Tasikmalaya, Ciamis, Pangandaran, Kota Tasikmalaya","",5,0
+"tpt","2022","Bogor, Bekasi","Tasikmalaya, Ciamis, Pangandaran, Kota Tasikmalaya","",6,0
+"tpt","2023","","Tasikmalaya, Ciamis, Pangandaran, Kota Tasikmalaya","",4,0
+"tpt","2024","Bogor","Tasikmalaya, Ciamis, Pangandaran, Kota Tasikmalaya","",5,0
+"tpt","2025","Bogor, Karawang, Bekasi","Tasikmalaya, Ciamis, Pangandaran, Kota Tasikmalaya","Kuningan",8,0
+"tpt","2026","Bogor, Karawang","Tasikmalaya, Ciamis, Pangandaran, Kota Tasikmalaya","Kuningan",7,0

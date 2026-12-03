@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atlas Pembangunan Jawa Barat</title>
+<meta name="description" content="Tipologi, struktur spasial, dan ramalan pembangunan 27 kabupaten/kota Jawa Barat dari data BPS.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <a class="brand" href="#top">Atlas Pembangunan Jawa Barat</a>
+  <nav aria-label="Bagian halaman">
+    <a href="#cerita">Temuan</a>
+    <a href="#jelajah">Jelajahi data</a>
+    <a href="#metode">Metode</a>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- HERO ------------------------------------------------------------ -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>
+        <span class="h-light">Kesenjangan menyempit.</span>
+        <span class="h-heavy">Kemiskinan menggumpal.</span>
+      </h1>
+      <p class="lede">Sejak 2015, daerah termiskin di Jawa Barat menurunkan kemiskinan paling cepat dan jarak antardaerah mengecil.
+        Tetapi kemiskinan yang tersisa makin terkumpul di satu wilayah: sabuk timur Cirebon–Majalengka–Indramayu.</p>
+      <dl class="hero-stats">
+        <div><dt>Moran's I kemiskinan, 2015</dt><dd id="mi-start">–</dd></div>
+        <div><dt>Moran's I kemiskinan, 2026</dt><dd id="mi-end">–</dd></div>
+      </dl>
+      <p class="hero-note">Peta di samping memutar persentase penduduk miskin 27 kabupaten/kota dari 2015 sampai 2026.
+        Moran's I mengukur seberapa kuat daerah miskin bertetangga dengan daerah miskin.</p>
+    </div>
+    <figure class="hero-map">
+      <div id="hero-map" class="map" role="img" aria-label="Peta persentase penduduk miskin Jawa Barat per tahun"></div>
+      <div class="hero-year" id="hero-year" aria-live="polite">2015</div>
+      <figcaption>
+        <div id="hero-legend" class="legend"></div>
+        <div class="hero-spark"><svg id="hero-spark" aria-hidden="true"></svg></div>
+        <button class="btn-quiet" id="hero-replay" type="button">Putar ulang</button>
+      </figcaption>
+    </figure>
+  </section>
+
+  <!-- STORY ----------------------------------------------------------- -->
+  <section id="cerita" class="story">
+    <div class="story-steps">
+      <article class="step" data-step="belt">
+        <h2>Sabuk kemiskinan di timur</h2>
+        <p>Cirebon, Majalengka, dan Indramayu menjadi <em>hot spot</em> kemiskinan (LISA) di setiap tahun dari 2015 sampai 2026:
+          daerah dengan kemiskinan tinggi yang dikelilingi tetangga yang juga miskin. Sumedang ikut masuk pada lima tahun.</p>
+        <p>Di ujung lain, Kabupaten Bogor dan Kota Bekasi menjadi <em>cold spot</em> sepanjang periode yang sama.</p>
+        <p class="aside">Warna merah menunjukkan berapa tahun sebuah daerah menjadi hot spot. Dengan 27 wilayah, uji lokal tidak lolos koreksi FDR;
+          kekuatan bukti datang dari konsistensi 12 tahun dan Moran's I global yang signifikan setiap tahun.</p>
+      </article>
+      <article class="step" data-step="industry">
+        <h2>PDRB tinggi, warga belum ikut naik</h2>
+        <p>Kabupaten Bogor, Purwakarta, dan Karawang membentuk koridor industri. PDRB per kapitanya rata-rata Rp53,7 juta,
+          lebih tinggi daripada kelompok kota, tetapi rata-rata lama sekolah hanya 8,3 tahun dan 7,6% penduduknya miskin.</p>
+        <p>Status administratif juga menyesatkan: Kabupaten Bekasi berprofil seperti kota, sementara Kota Tasikmalaya dan Kota Banjar
+          lebih mirip kabupaten.</p>
+        <p class="aside">Tipologi dari PCA dan klaster Ward atas sepuluh indikator 2023–2025. Kelompok koridor industri hanya tiga anggota
+          dan kurang stabil saat di-bootstrap (Jaccard 0,57): baca sebagai pola.</p>
+      </article>
+      <article class="step" data-step="jobs">
+        <h2>Pengangguran pindah ke barat setelah pandemi</h2>
+        <p>Moran's I pengangguran terbuka melonjak dari 0,40 pada 2019 menjadi 0,61 pada 2020 dan belum kembali.
+          Hot spot pengangguran kini berada di koridor Bogor–Karawang–Bekasi.</p>
+        <p>Selatan-timur yang agraris justru menjadi cold spot: lapangan kerja pertanian menyerap tenaga kerja, meski berpendapatan rendah.
+          Berbeda dengan kemiskinan, jarak pengangguran antardaerah tidak menyempit.</p>
+        <p class="aside">Peta: LISA tingkat pengangguran terbuka 2025.</p>
+      </article>
+    </div>
+    <div class="story-sticky">
+      <div id="story-map" class="map" role="img" aria-label="Peta temuan"></div>
+      <div id="story-legend" class="legend"></div>
+    </div>
+  </section>
+
+  <!-- EXPLORER ---------------------------------------------------------- -->
+  <section id="jelajah" class="explorer">
+    <div class="ex-head">
+      <h2>Jelajahi data</h2>
+      <div class="tabs" role="tablist" aria-label="Pilih analisis">
+        <button role="tab" aria-selected="true" data-tab="ind">Indikator</button>
+        <button role="tab" aria-selected="false" data-tab="typ">Tipologi</button>
+        <button role="tab" aria-selected="false" data-tab="hot">Hot spot</button>
+        <button role="tab" aria-selected="false" data-tab="conv">Konvergensi</button>
+        <button role="tab" aria-selected="false" data-tab="ntp">Nilai Tukar Petani</button>
+      </div>
+    </div>
+
+    <!-- Indikator -->
+    <div class="panel" data-panel="ind" role="tabpanel">
+      <div class="controls">
+        <label>Indikator <select id="ind-var"></select></label>
+        <label class="grow">Tahun <span class="yr-out" id="ind-yr-out"></span>
+          <input type="range" id="ind-yr" step="1"></label>
+        <button class="btn-quiet" id="ind-play" type="button">Putar</button>
+      </div>
+      <div class="grid-2">
+        <div>
+          <div id="ind-map" class="map" role="img" aria-label="Peta indikator"></div>
+          <div id="ind-legend" class="legend"></div>
+          <svg id="ind-strip" class="strip" aria-label="Sebaran 27 kabupaten/kota"></svg>
+          <p class="hint">Klik wilayah di peta atau titik di sebaran untuk melihat profilnya. Skala warna tetap untuk semua tahun.</p>
+        </div>
+        <aside class="detail">
+          <h3 id="ind-name"></h3>
+          <p class="chip-row" id="ind-chips"></p>
+          <svg id="ind-trend" class="chart" aria-label="Tren indikator"></svg>
+          <table class="tbl" id="ind-table"></table>
+        </aside>
+      </div>
+    </div>
+
+    <!-- Tipologi -->
+    <div class="panel" data-panel="typ" role="tabpanel" hidden>
+      <div class="controls">
+        <div class="seg" role="radiogroup" aria-label="Pengelompokan" id="typ-seg">
+          <button role="radio" aria-checked="true" data-g="tipologi">Tipologi kondisi</button>
+          <button role="radio" aria-checked="false" data-g="lintasan">Lintasan 2020–2025</button>
+          <button role="radio" aria-checked="false" data-g="skater">Regionalisasi SKATER</button>
+        </div>
+      </div>
+      <div class="grid-2">
+        <div>
+          <div id="typ-map" class="map" role="img" aria-label="Peta pengelompokan"></div>
+          <div id="typ-legend" class="legend legend-cat"></div>
+        </div>
+        <aside class="detail">
+          <div id="typ-desc" class="prose"></div>
+          <svg id="typ-chart" class="chart tall" aria-label="Profil kelompok"></svg>
+        </aside>
+      </div>
+      <div class="table-wrap"><table class="tbl tbl-wide" id="typ-table"></table></div>
+    </div>
+
+    <!-- Hot spot -->
+    <div class="panel" data-panel="hot" role="tabpanel" hidden>
+      <div class="controls">
+        <label>Variabel <select id="hot-var"></select></label>
+        <label>Tahun atau periode <select id="hot-per"></select></label>
+        <label class="check"><input type="checkbox" id="hot-fdr"> Hanya yang lolos koreksi FDR</label>
+      </div>
+      <div class="grid-2">
+        <div>
+          <div id="hot-map" class="map" role="img" aria-label="Peta LISA"></div>
+          <div id="hot-legend" class="legend legend-cat"></div>
+          <p class="hint">LISA (Local Moran's I), 9.999 permutasi, tetangga queen, p &lt; 0,05. Dengan 27 wilayah tidak ada hasil lokal yang lolos koreksi FDR,
+            jadi peta ini bersifat eksploratif.</p>
+        </div>
+        <aside class="detail">
+          <h3>Moran's I global per tahun</h3>
+          <svg id="hot-moran" class="chart tall" aria-label="Moran's I global"></svg>
+          <h3>Berapa tahun menjadi hot atau cold spot kemiskinan</h3>
+          <table class="tbl" id="hot-persist"></table>
+        </aside>
+      </div>
+    </div>
+
+    <!-- Konvergensi -->
+    <div class="panel" data-panel="conv" role="tabpanel" hidden>
+      <div class="controls">
+        <div class="seg" role="radiogroup" aria-label="Indikator" id="conv-seg">
+          <button role="radio" aria-checked="true" data-i="p0">Kemiskinan, 2015–2025</button>
+          <button role="radio" aria-checked="false" data-i="ipm">IPM, 2020–2025</button>
+        </div>
+      </div>
+      <div class="grid-2">
+        <div>
+          <svg id="conv-scatter" class="chart xl" aria-label="Beta konvergensi"></svg>
+          <p class="hint">Setiap titik satu kabupaten/kota. Kemiringan negatif berarti daerah yang awalnya tertinggal tumbuh atau membaik lebih cepat.</p>
+        </div>
+        <aside class="detail">
+          <h3>Estimasi β</h3>
+          <table class="tbl" id="conv-table"></table>
+          <p class="hint">Half-life adalah waktu untuk menutup separuh kesenjangan, diekstrapolasi dari jendela 5–10 tahun. Baca sebagai orde besaran.</p>
+          <h3>Sebaran antardaerah (koefisien variasi)</h3>
+          <svg id="conv-sigma" class="chart" aria-label="Sigma konvergensi"></svg>
+        </aside>
+      </div>
+    </div>
+
+    <!-- NTP -->
+    <div class="panel" data-panel="ntp" role="tabpanel" hidden>
+      <div class="controls">
+        <label>Subsektor <select id="ntp-ser"></select></label>
+        <label>Model <select id="ntp-mdl"></select></label>
+        <div class="seg" role="radiogroup" aria-label="Interval prediksi" id="ntp-pi">
+          <button role="radio" aria-checked="true" data-p="conf">Interval konformal</button>
+          <button role="radio" aria-checked="false" data-p="param">Interval model</button>
+        </div>
+      </div>
+      <h3 id="ntp-title" class="chart-title"></h3>
+      <svg id="ntp-chart" class="chart xl" aria-label="Riwayat dan ramalan NTP"></svg>
+      <p class="hint" id="ntp-note"></p>
+      <div class="grid-3">
+        <div>
+          <h3>Akurasi validasi silang</h3>
+          <table class="tbl" id="ntp-acc"></table>
+          <p class="hint">MASE rata-rata horizon 1–12 bulan dari 16 titik awal bergulir. Di bawah 1 berarti lebih akurat daripada naive musiman.</p>
+        </div>
+        <div>
+          <h3>Seberapa sering interval memuat nilai aktual</h3>
+          <table class="tbl" id="ntp-cov"></table>
+          <p class="hint">Diuji pada paruh akhir titik awal. Target 0,80 dan 0,95.</p>
+        </div>
+        <div>
+          <h3>Penggerak NTP Tanaman Pangan</h3>
+          <svg id="ntp-dec" class="chart" aria-label="Dekomposisi NTP Tanaman Pangan"></svg>
+          <p class="hint">Perubahan tahunan (persen log). Hijau: harga yang diterima petani. Merah: harga yang dibayar petani.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- METHOD ----------------------------------------------------------- -->
+  <section id="metode" class="method">
+    <h2>Metode dan sumber</h2>
+    <div class="grid-3 prose">
+      <div>
+        <h3>Data</h3>
+        <p>Seluruh indikator berasal dari tabel BPS Provinsi Jawa Barat: IPM dan komponennya, persentase penduduk miskin, tingkat pengangguran terbuka,
+          partisipasi angkatan kerja, rasio Gini, PDRB per kapita atas dasar harga konstan 2010, kependudukan, serta NTP bulanan per subsektor (2018 = 100).
+          Batas wilayah dari geoBoundaries.</p>
+        <p>IPM memakai umur harapan hidup berbasis SP2020 mulai 2020; seri lama berbasis SP2010 tidak disambung karena selisih UHH rata-rata 1,9 tahun.
+          IPM dihitung ulang dari komponennya (selisih maksimum 0,005 dari angka rilis). Data NTP perikanan tangkap dan budidaya baru tersedia sejak Juni 2020.</p>
+      </div>
+      <div>
+        <h3>Analisis</h3>
+        <p><strong>Tipologi.</strong> PCA atas sepuluh indikator rata-rata 2023–2025, klaster Ward, jumlah kelompok dari silhouette, Calinski–Harabasz,
+          dan gap statistic, stabilitas dengan bootstrap Jaccard. Lintasan dari k-means longitudinal; regionalisasi dengan SKATER.</p>
+        <p><strong>Spasial.</strong> Moran's I global dan LISA dengan 9.999 permutasi, bobot queen dan kNN-4 sebagai pembanding.
+          Konvergensi β dengan OLS, SEM, dan SAR; konvergensi σ dari tren koefisien variasi.</p>
+        <p><strong>Ramalan.</strong> SNAIVE, RW drift, ETS, ARIMA, Theta, dan kombinasinya dibandingkan lewat validasi silang bergulir;
+          uji Diebold–Mariano; interval konformal dari galat validasi.</p>
+      </div>
+      <div>
+        <h3>Rujukan</h3>
+        <ul class="refs">
+          <li>Anselin, L. (1995) ‘Local indicators of spatial association—LISA’, <i>Geographical Analysis</i>, 27(2), pp. 93–115.</li>
+          <li>Assunção, R.M. et al. (2006) ‘Efficient regionalization techniques for socio-economic geographical units using minimum spanning trees’, <i>International Journal of Geographical Information Science</i>, 20(7), pp. 797–811.</li>
+          <li>Barro, R.J. and Sala-i-Martin, X. (1992) ‘Convergence’, <i>Journal of Political Economy</i>, 100(2), pp. 223–251.</li>
+          <li>Diebold, F.X. and Mariano, R.S. (1995) ‘Comparing predictive accuracy’, <i>Journal of Business &amp; Economic Statistics</i>, 13(3), pp. 253–263.</li>
+          <li>Hennig, C. (2007) ‘Cluster-wise assessment of cluster stability’, <i>Computational Statistics &amp; Data Analysis</i>, 52(1), pp. 258–271.</li>
+          <li>Hyndman, R.J. and Athanasopoulos, G. (2021) <i>Forecasting: principles and practice</i>. 3rd edn. Melbourne: OTexts.</li>
+          <li>Runfola, D. et al. (2020) ‘geoBoundaries: a global database of political administrative boundaries’, <i>PLoS ONE</i>, 15(4), e0231866.</li>
+          <li>Vovk, V., Gammerman, A. and Shafer, G. (2005) <i>Algorithmic learning in a random world</i>. New York: Springer.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <p>Dibuat oleh Raihan Tsaqif, Statistika Universitas Padjadjaran. Analisis di R; kode dan data olahan di
+    <a href="https://github.com/rhntsqf/jabar-development-atlas">github.com/rhntsqf/jabar-development-atlas</a>.</p>
+  <p id="foot-date"></p>
+</footer>
+
+<div id="tip" class="tip" role="tooltip" hidden></div>
+
+<script src="lib/d3.min.js"></script>
+<script src="data/atlas.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

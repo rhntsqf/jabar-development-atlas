@@ -1,0 +1,17 @@
+"series","best_model","h","DM","p"
+"gabungan","RW_drift",1,-3.0349,0.0089
+"gabungan","RW_drift",3,-2.2241,0.0431
+"hortikultura","ARIMA",1,-2.1034,0.054
+"hortikultura","ARIMA",3,-1.5432,0.1451
+"perikanan","THETA",1,-1.9676,0.0692
+"perikanan","THETA",3,-0.695,0.4984
+"perikanan_budidaya","ETS",1,NA,NA
+"perikanan_budidaya","ETS",3,NA,NA
+"perikanan_tangkap","ARIMA",1,NA,NA
+"perikanan_tangkap","ARIMA",3,NA,NA
+"perkebunan_rakyat","ETS",1,-3.3549,0.0047
+"perkebunan_rakyat","ETS",3,-1.7825,0.0964
+"peternakan","SNAIVE",1,NA,NA
+"peternakan","SNAIVE",3,NA,NA
+"tanaman_pangan","THETA",1,-2.2341,0.0423
+"tanaman_pangan","THETA",3,-1.2655,0.2263

@@ -1,0 +1,1351 @@
+"var","tahun","kode","nama","Ii","p","quad","p_fdr","kelas","periode","delta"
+"gini",2015,"3201","Bogor",-0.00305210382548852,0.4629,"High-High",0.4629,"Tidak signifikan","2015",NA
+"gini",2015,"3202","Sukabumi",-0.0288503139971546,0.4083,"Low-High",0.455004,"Tidak signifikan","2015",NA
+"gini",2015,"3203","Cianjur",0.275747222142468,0.2872,"Low-High",0.408126315789474,"Tidak signifikan","2015",NA
+"gini",2015,"3204","Bandung",-0.203058800866217,0.1674,"High-Low",0.365271428571429,"Tidak signifikan","2015",NA
+"gini",2015,"3205","Garut",0.764193928761308,0.0615,"Low-Low",0.365271428571429,"Tidak signifikan","2015",NA
+"gini",2015,"3206","Tasikmalaya",0.144949561453446,0.3508,"Low-High",0.452442857142857,"Tidak signifikan","2015",NA
+"gini",2015,"3207","Ciamis",-0.0991009275861075,0.3912,"Low-High",0.455004,"Tidak signifikan","2015",NA
+"gini",2015,"3208","Kuningan",0.301819431092402,0.145,"Low-Low",0.365271428571429,"Tidak signifikan","2015",NA
+"gini",2015,"3209","Cirebon",0.309045870415162,0.212,"Low-Low",0.37935,"Tidak signifikan","2015",NA
+"gini",2015,"3210","Majalengka",0.295357387896701,0.0055,"Low-Low",0.1485,"LL (cold spot)","2015",NA
+"gini",2015,"3211","Sumedang",0.300248950290137,0.0276,"Low-Low",0.365271428571429,"LL (cold spot)","2015",NA
+"gini",2015,"3212","Indramayu",0.862590231485653,0.1022,"Low-Low",0.365271428571429,"Tidak signifikan","2015",NA
+"gini",2015,"3213","Subang",0.341039126134484,0.1046,"Low-Low",0.365271428571429,"Tidak signifikan","2015",NA
+"gini",2015,"3214","Purwakarta",0.178066434926899,0.1194,"Low-Low",0.365271428571429,"Tidak signifikan","2015",NA
+"gini",2015,"3215","Karawang",0.082736245360337,0.3862,"Low-High",0.455004,"Tidak signifikan","2015",NA
+"gini",2015,"3216","Bekasi",-0.177571504523084,0.2702,"Low-High",0.408126315789474,"Tidak signifikan","2015",NA
+"gini",2015,"3217","Bandung Barat",0.0382348340314898,0.4213,"Low-High",0.455004,"Tidak signifikan","2015",NA
+"gini",2015,"3218","Pangandaran",0.223478056831357,0.0836,"Low-Low",0.365271428571429,"Tidak signifikan","2015",NA
+"gini",2015,"3271","Kota Bogor",1.78821156764923,0.1885,"High-High",0.365271428571429,"Tidak signifikan","2015",NA
+"gini",2015,"3272","Kota Sukabumi",-0.291853499016377,0.46,"High-Low",0.4629,"Tidak signifikan","2015",NA
+"gini",2015,"3273","Kota Bandung",0.181442634506916,0.3519,"High-High",0.452442857142857,"Tidak signifikan","2015",NA
+"gini",2015,"3274","Kota Cirebon",-0.651714138336958,0.1506,"High-Low",0.365271428571429,"Tidak signifikan","2015",NA
+"gini",2015,"3275","Kota Bekasi",0.25656285239906,0.2736,"High-High",0.408126315789474,"Tidak signifikan","2015",NA
+"gini",2015,"3276","Kota Depok",0.478337018002239,0.1249,"High-High",0.365271428571429,"Tidak signifikan","2015",NA
+"gini",2015,"3277","Kota Cimahi",0.20275662077084,0.2248,"High-High",0.37935,"Tidak signifikan","2015",NA
+"gini",2015,"3278","Kota Tasikmalaya",-2.15635503905287,0.0799,"High-Low",0.365271428571429,"Tidak signifikan","2015",NA
+"gini",2015,"3279","Kota Banjar",-0.671655903077201,0.1894,"High-Low",0.365271428571429,"Tidak signifikan","2015",NA
+"gini",2016,"3201","Bogor",-0.0224143757903866,0.4985,"High-High",0.4985,"Tidak signifikan","2016",NA
+"gini",2016,"3202","Sukabumi",-0.589805688038129,0.141,"Low-High",0.31725,"Tidak signifikan","2016",NA
+"gini",2016,"3203","Cianjur",0.00241012405537187,0.4734,"Low-High",0.491607692307692,"Tidak signifikan","2016",NA
+"gini",2016,"3204","Bandung",0.207424218057997,0.2275,"High-High",0.379278947368421,"Tidak signifikan","2016",NA
+"gini",2016,"3205","Garut",0.0914312801719753,0.312,"Low-Low",0.382909090909091,"Tidak signifikan","2016",NA
+"gini",2016,"3206","Tasikmalaya",0.231404211196155,0.2925,"Low-Low",0.382909090909091,"Tidak signifikan","2016",NA
+"gini",2016,"3207","Ciamis",0.263833684077918,0.1795,"Low-Low",0.372807692307692,"Tidak signifikan","2016",NA
+"gini",2016,"3208","Kuningan",0.344652988973753,0.2256,"Low-Low",0.379278947368421,"Tidak signifikan","2016",NA
+"gini",2016,"3209","Cirebon",0.155403539317041,0.104,"Low-Low",0.31725,"Tidak signifikan","2016",NA
+"gini",2016,"3210","Majalengka",0.211305288994542,0.0107,"Low-Low",0.2889,"LL (cold spot)","2016",NA
+"gini",2016,"3211","Sumedang",-0.0226678446085739,0.044,"High-Low",0.31725,"HL (outlier)","2016",NA
+"gini",2016,"3212","Indramayu",0.546628571982318,0.25,"Low-Low",0.379278947368421,"Tidak signifikan","2016",NA
+"gini",2016,"3213","Subang",0.189722672205363,0.1324,"Low-Low",0.31725,"Tidak signifikan","2016",NA
+"gini",2016,"3214","Purwakarta",0.0200152141856939,0.4147,"Low-High",0.447876,"Tidak signifikan","2016",NA
+"gini",2016,"3215","Karawang",0.155926829780396,0.2615,"Low-Low",0.379278947368421,"Tidak signifikan","2016",NA
+"gini",2016,"3216","Bekasi",-0.443851256300886,0.31,"Low-High",0.382909090909091,"Tidak signifikan","2016",NA
+"gini",2016,"3217","Bandung Barat",-0.105703866050562,0.1231,"Low-High",0.31725,"Tidak signifikan","2016",NA
+"gini",2016,"3218","Pangandaran",0.797644466122594,0.0596,"Low-Low",0.31725,"Tidak signifikan","2016",NA
+"gini",2016,"3271","Kota Bogor",1.23211727520718,0.2669,"High-High",0.379278947368421,"Tidak signifikan","2016",NA
+"gini",2016,"3272","Kota Sukabumi",-1.10838653722226,0.1208,"High-Low",0.31725,"Tidak signifikan","2016",NA
+"gini",2016,"3273","Kota Bandung",1.06244761038764,0.1172,"High-High",0.31725,"Tidak signifikan","2016",NA
+"gini",2016,"3274","Kota Cirebon",-0.218770945750607,0.3843,"High-Low",0.447876,"Tidak signifikan","2016",NA
+"gini",2016,"3275","Kota Bekasi",0.0716697972572477,0.4136,"High-High",0.447876,"Tidak signifikan","2016",NA
+"gini",2016,"3276","Kota Depok",0.63991599895988,0.1274,"High-High",0.31725,"Tidak signifikan","2016",NA
+"gini",2016,"3277","Kota Cimahi",0.956277789711528,0.0716,"High-High",0.31725,"Tidak signifikan","2016",NA
+"gini",2016,"3278","Kota Tasikmalaya",-1.39767894837998,0.0624,"High-Low",0.31725,"Tidak signifikan","2016",NA
+"gini",2016,"3279","Kota Banjar",-0.024957240385749,0.2002,"High-Low",0.379278947368421,"Tidak signifikan","2016",NA
+"gini",2017,"3201","Bogor",-0.15359633306541,0.2162,"High-Low",0.437271428571429,"Tidak signifikan","2017",NA
+"gini",2017,"3202","Sukabumi",-0.339365237981448,0.2895,"Low-High",0.437271428571429,"Tidak signifikan","2017",NA
+"gini",2017,"3203","Cianjur",-0.198335976364782,0.2042,"Low-High",0.437271428571429,"Tidak signifikan","2017",NA
+"gini",2017,"3204","Bandung",0.249646992375035,0.1668,"High-High",0.437271428571429,"Tidak signifikan","2017",NA
+"gini",2017,"3205","Garut",-0.0162883149045249,0.3245,"High-Low",0.437271428571429,"Tidak signifikan","2017",NA
+"gini",2017,"3206","Tasikmalaya",-0.322339408685073,0.3301,"Low-High",0.437271428571429,"Tidak signifikan","2017",NA
+"gini",2017,"3207","Ciamis",0.0192362001173074,0.26,"Low-Low",0.437271428571429,"Tidak signifikan","2017",NA
+"gini",2017,"3208","Kuningan",0.399539460821586,0.2815,"Low-Low",0.437271428571429,"Tidak signifikan","2017",NA
+"gini",2017,"3209","Cirebon",0.233541698346839,0.09,"Low-Low",0.437271428571429,"Tidak signifikan","2017",NA
+"gini",2017,"3210","Majalengka",0.310800326473866,0.0349,"Low-Low",0.437271428571429,"LL (cold spot)","2017",NA
+"gini",2017,"3211","Sumedang",-0.402890317815481,0.0611,"High-Low",0.437271428571429,"Tidak signifikan","2017",NA
+"gini",2017,"3212","Indramayu",0.477540568722441,0.2649,"Low-Low",0.437271428571429,"Tidak signifikan","2017",NA
+"gini",2017,"3213","Subang",-0.0405904459844023,0.4668,"Low-High",0.4949,"Tidak signifikan","2017",NA
+"gini",2017,"3214","Purwakarta",-0.0127886516194909,0.4946,"High-High",0.4949,"Tidak signifikan","2017",NA
+"gini",2017,"3215","Karawang",0.051837812004432,0.406,"Low-High",0.476608695652174,"Tidak signifikan","2017",NA
+"gini",2017,"3216","Bekasi",0.288684204809594,0.2719,"Low-Low",0.437271428571429,"Tidak signifikan","2017",NA
+"gini",2017,"3217","Bandung Barat",0.375019008102882,0.1848,"High-High",0.437271428571429,"Tidak signifikan","2017",NA
+"gini",2017,"3218","Pangandaran",0.317000847218301,0.1546,"Low-Low",0.437271428571429,"Tidak signifikan","2017",NA
+"gini",2017,"3271","Kota Bogor",0.672734777225033,0.3401,"High-High",0.437271428571429,"Tidak signifikan","2017",NA
+"gini",2017,"3272","Kota Sukabumi",-1.0434688158495,0.1187,"High-Low",0.437271428571429,"Tidak signifikan","2017",NA
+"gini",2017,"3273","Kota Bandung",1.11322312254252,0.1137,"High-High",0.437271428571429,"Tidak signifikan","2017",NA
+"gini",2017,"3274","Kota Cirebon",-0.448623813351292,0.4538,"High-Low",0.4949,"Tidak signifikan","2017",NA
+"gini",2017,"3275","Kota Bekasi",0.252058305997871,0.2985,"Low-Low",0.437271428571429,"Tidak signifikan","2017",NA
+"gini",2017,"3276","Kota Depok",0.0882519062411751,0.3884,"Low-Low",0.476608695652174,"Tidak signifikan","2017",NA
+"gini",2017,"3277","Kota Cimahi",-0.05280994069472,0.0156,"Low-High",0.4212,"LH (outlier)","2017",NA
+"gini",2017,"3278","Kota Tasikmalaya",-1.21923402776269,0.1515,"High-Low",0.437271428571429,"Tidak signifikan","2017",NA
+"gini",2017,"3279","Kota Banjar",-0.0313036300045623,0.4949,"High-High",0.4949,"Tidak signifikan","2017",NA
+"gini",2018,"3201","Bogor",-0.352889941347129,0.2524,"High-Low",0.4303125,"Tidak signifikan","2018",NA
+"gini",2018,"3202","Sukabumi",-0.847934962929184,0.0997,"Low-High",0.36855,"Tidak signifikan","2018",NA
+"gini",2018,"3203","Cianjur",0.00917777873872745,0.1195,"High-High",0.36855,"Tidak signifikan","2018",NA
+"gini",2018,"3204","Bandung",0.453251937779884,0.1424,"High-High",0.36855,"Tidak signifikan","2018",NA
+"gini",2018,"3205","Garut",0.0194124491897885,0.1843,"High-High",0.3753,"Tidak signifikan","2018",NA
+"gini",2018,"3206","Tasikmalaya",0.112431106463609,0.255,"Low-Low",0.4303125,"Tidak signifikan","2018",NA
+"gini",2018,"3207","Ciamis",0.617592716351257,0.1312,"Low-Low",0.36855,"Tidak signifikan","2018",NA
+"gini",2018,"3208","Kuningan",-0.462394546698221,0.1638,"High-Low",0.36855,"Tidak signifikan","2018",NA
+"gini",2018,"3209","Cirebon",-0.0311293626021119,0.3401,"Low-High",0.446271428571429,"Tidak signifikan","2018",NA
+"gini",2018,"3210","Majalengka",0.0242176154047464,0.2878,"Low-Low",0.434273684210526,"Tidak signifikan","2018",NA
+"gini",2018,"3211","Sumedang",-0.355868530297431,0.3056,"High-Low",0.434273684210526,"Tidak signifikan","2018",NA
+"gini",2018,"3212","Indramayu",-0.0555086819614905,0.484,"Low-High",0.484,"Tidak signifikan","2018",NA
+"gini",2018,"3213","Subang",-0.253818136788559,0.2977,"Low-High",0.434273684210526,"Tidak signifikan","2018",NA
+"gini",2018,"3214","Purwakarta",-0.00588101172271163,0.4778,"High-High",0.484,"Tidak signifikan","2018",NA
+"gini",2018,"3215","Karawang",-0.177073587338528,0.4007,"Low-High",0.455544,"Tidak signifikan","2018",NA
+"gini",2018,"3216","Bekasi",0.0790319917602937,0.3471,"Low-Low",0.446271428571429,"Tidak signifikan","2018",NA
+"gini",2018,"3217","Bandung Barat",0.266141332976909,0.1583,"High-High",0.36855,"Tidak signifikan","2018",NA
+"gini",2018,"3218","Pangandaran",1.81900557438143,0.0548,"Low-Low",0.36855,"Tidak signifikan","2018",NA
+"gini",2018,"3271","Kota Bogor",0.659306229312284,0.1946,"High-High",0.3753,"Tidak signifikan","2018",NA
+"gini",2018,"3272","Kota Sukabumi",-1.1751330696837,0.1612,"High-Low",0.36855,"Tidak signifikan","2018",NA
+"gini",2018,"3273","Kota Bandung",0.873552351225342,0.1343,"High-High",0.36855,"Tidak signifikan","2018",NA
+"gini",2018,"3274","Kota Cirebon",-0.237932329053613,0.4218,"High-Low",0.455544,"Tidak signifikan","2018",NA
+"gini",2018,"3275","Kota Bekasi",-0.207629000935615,0.379,"Low-High",0.455544,"Tidak signifikan","2018",NA
+"gini",2018,"3276","Kota Depok",-0.0350433213564067,0.416,"Low-High",0.455544,"Tidak signifikan","2018",NA
+"gini",2018,"3277","Kota Cimahi",-0.160776482242961,0.0224,"Low-High",0.36855,"LH (outlier)","2018",NA
+"gini",2018,"3278","Kota Tasikmalaya",-0.568058165407387,0.0835,"High-Low",0.36855,"Tidak signifikan","2018",NA
+"gini",2018,"3279","Kota Banjar",2.04317590357657,0.0755,"Low-Low",0.36855,"Tidak signifikan","2018",NA
+"gini",2019,"3201","Bogor",-0.0204475368427572,0.4678,"High-High",0.485792307692308,"Tidak signifikan","2019",NA
+"gini",2019,"3202","Sukabumi",-0.330182392958423,0.1027,"Low-High",0.372021428571429,"Tidak signifikan","2019",NA
+"gini",2019,"3203","Cianjur",-0.00218887046535765,0.343,"Low-High",0.441,"Tidak signifikan","2019",NA
+"gini",2019,"3204","Bandung",-0.0675876710418249,0.2127,"Low-High",0.38286,"Tidak signifikan","2019",NA
+"gini",2019,"3205","Garut",0.125868187382808,0.1619,"Low-Low",0.372021428571429,"Tidak signifikan","2019",NA
+"gini",2019,"3206","Tasikmalaya",0.4969781965257,0.1023,"Low-Low",0.372021428571429,"Tidak signifikan","2019",NA
+"gini",2019,"3207","Ciamis",0.105282732330197,0.1335,"Low-Low",0.372021428571429,"Tidak signifikan","2019",NA
+"gini",2019,"3208","Kuningan",-0.682547922703816,0.2871,"High-Low",0.43119,"Tidak signifikan","2019",NA
+"gini",2019,"3209","Cirebon",-0.0606840123351569,0.4007,"Low-High",0.470386956521739,"Tidak signifikan","2019",NA
+"gini",2019,"3210","Majalengka",0.163112081236703,0.1417,"Low-Low",0.372021428571429,"Tidak signifikan","2019",NA
+"gini",2019,"3211","Sumedang",0.385241201902961,0.0197,"Low-Low",0.372021428571429,"LL (cold spot)","2019",NA
+"gini",2019,"3212","Indramayu",1.07625792254885,0.088,"Low-Low",0.372021428571429,"Tidak signifikan","2019",NA
+"gini",2019,"3213","Subang",0.25675644263997,0.1802,"Low-Low",0.372021428571429,"Tidak signifikan","2019",NA
+"gini",2019,"3214","Purwakarta",0.00543769661093196,0.453,"High-High",0.485792307692308,"Tidak signifikan","2019",NA
+"gini",2019,"3215","Karawang",-0.0368001425671383,0.3194,"Low-High",0.43119,"Tidak signifikan","2019",NA
+"gini",2019,"3216","Bekasi",-0.0446452092792612,0.3711,"Low-High",0.455440909090909,"Tidak signifikan","2019",NA
+"gini",2019,"3217","Bandung Barat",-0.0240272117276964,0.0787,"Low-High",0.372021428571429,"Tidak signifikan","2019",NA
+"gini",2019,"3218","Pangandaran",0.85896700810463,0.1379,"Low-Low",0.372021428571429,"Tidak signifikan","2019",NA
+"gini",2019,"3271","Kota Bogor",0.569710681687873,0.2356,"High-High",0.397575,"Tidak signifikan","2019",NA
+"gini",2019,"3272","Kota Sukabumi",-0.576087461840045,0.3104,"High-Low",0.43119,"Tidak signifikan","2019",NA
+"gini",2019,"3273","Kota Bandung",1.03934543087818,0.1358,"High-High",0.372021428571429,"Tidak signifikan","2019",NA
+"gini",2019,"3274","Kota Cirebon",-0.545474268181184,0.1929,"High-Low",0.372021428571429,"Tidak signifikan","2019",NA
+"gini",2019,"3275","Kota Bekasi",-0.027397684833646,0.4441,"Low-High",0.485792307692308,"Tidak signifikan","2019",NA
+"gini",2019,"3276","Kota Depok",-0.177279137158885,0.3144,"Low-High",0.43119,"Tidak signifikan","2019",NA
+"gini",2019,"3277","Kota Cimahi",1.04992174303823,0.1204,"High-High",0.372021428571429,"Tidak signifikan","2019",NA
+"gini",2019,"3278","Kota Tasikmalaya",0.0570268553098506,0.1796,"Low-Low",0.372021428571429,"Tidak signifikan","2019",NA
+"gini",2019,"3279","Kota Banjar",0.369155909562845,0.4989,"Low-Low",0.4989,"Tidak signifikan","2019",NA
+"gini",2020,"3201","Bogor",-0.002488670110304,0.4767,"High-High",0.4767,"Tidak signifikan","2020",NA
+"gini",2020,"3202","Sukabumi",-0.389501685509207,0.2587,"Low-High",0.364905,"Tidak signifikan","2020",NA
+"gini",2020,"3203","Cianjur",-0.211142993097439,0.1276,"Low-High",0.364905,"Tidak signifikan","2020",NA
+"gini",2020,"3204","Bandung",0.387663022647083,0.2087,"High-High",0.364905,"Tidak signifikan","2020",NA
+"gini",2020,"3205","Garut",-0.0251840300869125,0.4438,"Low-High",0.466269230769231,"Tidak signifikan","2020",NA
+"gini",2020,"3206","Tasikmalaya",0.248917174994841,0.1699,"Low-Low",0.364905,"Tidak signifikan","2020",NA
+"gini",2020,"3207","Ciamis",0.600752172816292,0.0336,"Low-Low",0.32085,"LL (cold spot)","2020",NA
+"gini",2020,"3208","Kuningan",0.0627737519205642,0.0713,"Low-Low",0.32085,"Tidak signifikan","2020",NA
+"gini",2020,"3209","Cirebon",0.105812283578325,0.3989,"Low-Low",0.466269230769231,"Tidak signifikan","2020",NA
+"gini",2020,"3210","Majalengka",0.446815550583295,0.0709,"Low-Low",0.32085,"Tidak signifikan","2020",NA
+"gini",2020,"3211","Sumedang",-0.23677391244525,0.2218,"High-Low",0.364905,"Tidak signifikan","2020",NA
+"gini",2020,"3212","Indramayu",0.520673286398974,0.2048,"Low-Low",0.364905,"Tidak signifikan","2020",NA
+"gini",2020,"3213","Subang",-0.125710895039787,0.2661,"Low-High",0.364905,"Tidak signifikan","2020",NA
+"gini",2020,"3214","Purwakarta",-0.342445020294908,0.3836,"High-Low",0.466269230769231,"Tidak signifikan","2020",NA
+"gini",2020,"3215","Karawang",-0.60581335852042,0.1761,"Low-High",0.364905,"Tidak signifikan","2020",NA
+"gini",2020,"3216","Bekasi",-0.0906505836218956,0.3114,"High-Low",0.400371428571429,"Tidak signifikan","2020",NA
+"gini",2020,"3217","Bandung Barat",0.289414543536587,0.0459,"High-High",0.32085,"HH (hot spot)","2020",NA
+"gini",2020,"3218","Pangandaran",0.701527994358704,0.143,"Low-Low",0.364905,"Tidak signifikan","2020",NA
+"gini",2020,"3271","Kota Bogor",0.90347306625083,0.2703,"High-High",0.364905,"Tidak signifikan","2020",NA
+"gini",2020,"3272","Kota Sukabumi",-1.03150010319444,0.1227,"High-Low",0.364905,"Tidak signifikan","2020",NA
+"gini",2020,"3273","Kota Bandung",1.08241222739468,0.0687,"High-High",0.32085,"Tidak signifikan","2020",NA
+"gini",2020,"3274","Kota Cirebon",-1.52389237966382,0.2691,"High-Low",0.364905,"Tidak signifikan","2020",NA
+"gini",2020,"3275","Kota Bekasi",-0.0283211411011991,0.449,"Low-High",0.466269230769231,"Tidak signifikan","2020",NA
+"gini",2020,"3276","Kota Depok",-0.0652131538514455,0.4366,"Low-High",0.466269230769231,"Tidak signifikan","2020",NA
+"gini",2020,"3277","Kota Cimahi",0.596005228518356,0.0319,"High-High",0.32085,"HH (hot spot)","2020",NA
+"gini",2020,"3278","Kota Tasikmalaya",-0.0680381016809221,0.1637,"High-Low",0.364905,"Tidak signifikan","2020",NA
+"gini",2020,"3279","Kota Banjar",1.45994909074231,0.2407,"Low-Low",0.364905,"Tidak signifikan","2020",NA
+"gini",2021,"3201","Bogor",0.0534359082015003,0.3518,"High-High",0.421956,"Tidak signifikan","2021",NA
+"gini",2021,"3202","Sukabumi",-0.489258751673492,0.143,"Low-High",0.421956,"Tidak signifikan","2021",NA
+"gini",2021,"3203","Cianjur",0.0104350684844693,0.3244,"Low-Low",0.421956,"Tidak signifikan","2021",NA
+"gini",2021,"3204","Bandung",-0.0377599925760868,0.3903,"High-High",0.421956,"Tidak signifikan","2021",NA
+"gini",2021,"3205","Garut",0.127329620622184,0.3907,"Low-High",0.421956,"Tidak signifikan","2021",NA
+"gini",2021,"3206","Tasikmalaya",-0.0508159514548492,0.0994,"High-Low",0.421956,"Tidak signifikan","2021",NA
+"gini",2021,"3207","Ciamis",0.272040591604415,0.1756,"Low-Low",0.421956,"Tidak signifikan","2021",NA
+"gini",2021,"3208","Kuningan",0.419845840628046,0.1012,"Low-Low",0.421956,"Tidak signifikan","2021",NA
+"gini",2021,"3209","Cirebon",-0.0852451419200995,0.425,"Low-High",0.441346153846154,"Tidak signifikan","2021",NA
+"gini",2021,"3210","Majalengka",0.344266215196163,0.0177,"Low-Low",0.421956,"LL (cold spot)","2021",NA
+"gini",2021,"3211","Sumedang",0.223209461868133,0.0538,"Low-Low",0.421956,"Tidak signifikan","2021",NA
+"gini",2021,"3212","Indramayu",0.88172031085374,0.0553,"Low-Low",0.421956,"Tidak signifikan","2021",NA
+"gini",2021,"3213","Subang",0.261053765655574,0.2491,"Low-Low",0.421956,"Tidak signifikan","2021",NA
+"gini",2021,"3214","Purwakarta",-0.0696461305680766,0.366,"High-Low",0.421956,"Tidak signifikan","2021",NA
+"gini",2021,"3215","Karawang",0.00023072413711166,0.3364,"Low-Low",0.421956,"Tidak signifikan","2021",NA
+"gini",2021,"3216","Bekasi",-0.320328281828048,0.2494,"Low-High",0.421956,"Tidak signifikan","2021",NA
+"gini",2021,"3217","Bandung Barat",-0.126347706225789,0.2466,"Low-High",0.421956,"Tidak signifikan","2021",NA
+"gini",2021,"3218","Pangandaran",0.438047895558214,0.3294,"Low-Low",0.421956,"Tidak signifikan","2021",NA
+"gini",2021,"3271","Kota Bogor",0.849337336512639,0.2662,"High-High",0.421956,"Tidak signifikan","2021",NA
+"gini",2021,"3272","Kota Sukabumi",-1.11062400481649,0.3106,"High-Low",0.421956,"Tidak signifikan","2021",NA
+"gini",2021,"3273","Kota Bandung",0.355707303161613,0.2695,"High-High",0.421956,"Tidak signifikan","2021",NA
+"gini",2021,"3274","Kota Cirebon",-2.32616193863728,0.1534,"High-Low",0.421956,"Tidak signifikan","2021",NA
+"gini",2021,"3275","Kota Bekasi",-0.0991943469615712,0.4539,"High-High",0.4539,"Tidak signifikan","2021",NA
+"gini",2021,"3276","Kota Depok",-0.0994153668216714,0.1937,"Low-High",0.421956,"Tidak signifikan","2021",NA
+"gini",2021,"3277","Kota Cimahi",0.369738499441508,0.2306,"High-High",0.421956,"Tidak signifikan","2021",NA
+"gini",2021,"3278","Kota Tasikmalaya",-0.323957285337431,0.3876,"High-Low",0.421956,"Tidak signifikan","2021",NA
+"gini",2021,"3279","Kota Banjar",0.611234780128809,0.2666,"Low-Low",0.421956,"Tidak signifikan","2021",NA
+"gini",2022,"3201","Bogor",-0.0279887273805994,0.4657,"High-High",0.483611538461538,"Tidak signifikan","2022",NA
+"gini",2022,"3202","Sukabumi",-0.610990803915752,0.2381,"Low-High",0.432568421052632,"Tidak signifikan","2022",NA
+"gini",2022,"3203","Cianjur",0.565826164342926,0.1129,"Low-Low",0.432568421052632,"Tidak signifikan","2022",NA
+"gini",2022,"3204","Bandung",0.00711954909522404,0.4375,"Low-High",0.4725,"Tidak signifikan","2022",NA
+"gini",2022,"3205","Garut",0.321091664194602,0.2707,"Low-Low",0.432568421052632,"Tidak signifikan","2022",NA
+"gini",2022,"3206","Tasikmalaya",-0.0272322752892315,0.112,"High-Low",0.432568421052632,"Tidak signifikan","2022",NA
+"gini",2022,"3207","Ciamis",0.258417383565708,0.1906,"Low-Low",0.432568421052632,"Tidak signifikan","2022",NA
+"gini",2022,"3208","Kuningan",0.271299317709879,0.2204,"Low-Low",0.432568421052632,"Tidak signifikan","2022",NA
+"gini",2022,"3209","Cirebon",0.0434292494808665,0.4182,"Low-High",0.470475,"Tidak signifikan","2022",NA
+"gini",2022,"3210","Majalengka",0.103138110776794,0.0507,"Low-Low",0.432568421052632,"Tidak signifikan","2022",NA
+"gini",2022,"3211","Sumedang",-0.218036191041234,0.0855,"High-Low",0.432568421052632,"Tidak signifikan","2022",NA
+"gini",2022,"3212","Indramayu",0.191070898843074,0.3704,"Low-High",0.454581818181818,"Tidak signifikan","2022",NA
+"gini",2022,"3213","Subang",0.102343518243845,0.1996,"Low-Low",0.432568421052632,"Tidak signifikan","2022",NA
+"gini",2022,"3214","Purwakarta",0.055176505487986,0.2389,"Low-Low",0.432568421052632,"Tidak signifikan","2022",NA
+"gini",2022,"3215","Karawang",0.00298131118362521,0.4977,"Low-High",0.4977,"Tidak signifikan","2022",NA
+"gini",2022,"3216","Bekasi",-0.0211806585582915,0.2165,"Low-High",0.432568421052632,"Tidak signifikan","2022",NA
+"gini",2022,"3217","Bandung Barat",-0.0122367250074162,0.4163,"Low-High",0.470475,"Tidak signifikan","2022",NA
+"gini",2022,"3218","Pangandaran",0.580866211806586,0.289,"Low-Low",0.432568421052632,"Tidak signifikan","2022",NA
+"gini",2022,"3271","Kota Bogor",0.540017798872738,0.2662,"High-High",0.432568421052632,"Tidak signifikan","2022",NA
+"gini",2022,"3272","Kota Sukabumi",-2.83358053989914,0.118,"High-Low",0.432568421052632,"Tidak signifikan","2022",NA
+"gini",2022,"3273","Kota Bandung",0.223375852862651,0.3435,"High-High",0.441642857142857,"Tidak signifikan","2022",NA
+"gini",2022,"3274","Kota Cirebon",-0.754583209730052,0.3044,"High-Low",0.432568421052632,"Tidak signifikan","2022",NA
+"gini",2022,"3275","Kota Bekasi",0.359403737763275,0.2791,"High-High",0.432568421052632,"Tidak signifikan","2022",NA
+"gini",2022,"3276","Kota Depok",0.337644615840997,0.1073,"High-High",0.432568421052632,"Tidak signifikan","2022",NA
+"gini",2022,"3277","Kota Cimahi",0.309611391278552,0.2013,"High-High",0.432568421052632,"Tidak signifikan","2022",NA
+"gini",2022,"3278","Kota Tasikmalaya",-0.211873331355681,0.3377,"High-Low",0.441642857142857,"Tidak signifikan","2022",NA
+"gini",2022,"3279","Kota Banjar",0.20468703648769,0.2306,"Low-Low",0.432568421052632,"Tidak signifikan","2022",NA
+"gini",2023,"3201","Bogor",-0.0515724486953158,0.2931,"Low-High",0.478035,"Tidak signifikan","2023",NA
+"gini",2023,"3202","Sukabumi",-0.0212898019986345,0.4687,"Low-High",0.4994,"Tidak signifikan","2023",NA
+"gini",2023,"3203","Cianjur",0.557035998804804,0.1315,"Low-Low",0.434945454545455,"Tidak signifikan","2023",NA
+"gini",2023,"3204","Bandung",0.143355038374764,0.2901,"Low-High",0.478035,"Tidak signifikan","2023",NA
+"gini",2023,"3205","Garut",0.251269607793606,0.0988,"Low-Low",0.434945454545455,"Tidak signifikan","2023",NA
+"gini",2023,"3206","Tasikmalaya",-0.251251492191526,0.1474,"High-Low",0.434945454545455,"Tidak signifikan","2023",NA
+"gini",2023,"3207","Ciamis",0.336736564502369,0.1696,"Low-Low",0.434945454545455,"Tidak signifikan","2023",NA
+"gini",2023,"3208","Kuningan",0.501426874315252,0.0864,"Low-Low",0.434945454545455,"Tidak signifikan","2023",NA
+"gini",2023,"3209","Cirebon",0.0424518565244316,0.4372,"Low-High",0.4994,"Tidak signifikan","2023",NA
+"gini",2023,"3210","Majalengka",0.389296452703225,0.103,"Low-Low",0.434945454545455,"Tidak signifikan","2023",NA
+"gini",2023,"3211","Sumedang",0.192598441336484,0.0681,"Low-Low",0.434945454545455,"Tidak signifikan","2023",NA
+"gini",2023,"3212","Indramayu",0.582472902379279,0.0672,"Low-Low",0.434945454545455,"Tidak signifikan","2023",NA
+"gini",2023,"3213","Subang",0.387525928406563,0.1772,"Low-Low",0.434945454545455,"Tidak signifikan","2023",NA
+"gini",2023,"3214","Purwakarta",0.106197412428025,0.112,"Low-Low",0.434945454545455,"Tidak signifikan","2023",NA
+"gini",2023,"3215","Karawang",-0.0594841311656199,0.3078,"High-Low",0.478035,"Tidak signifikan","2023",NA
+"gini",2023,"3216","Bekasi",0.0895646914645922,0.3204,"High-High",0.478035,"Tidak signifikan","2023",NA
+"gini",2023,"3217","Bandung Barat",0.0334001902499088,0.3074,"Low-High",0.478035,"Tidak signifikan","2023",NA
+"gini",2023,"3218","Pangandaran",0.238840861292226,0.4258,"Low-High",0.4994,"Tidak signifikan","2023",NA
+"gini",2023,"3271","Kota Bogor",-0.50171989959193,0.4994,"High-High",0.4994,"Tidak signifikan","2023",NA
+"gini",2023,"3272","Kota Sukabumi",-1.03725895784045,0.3541,"High-Low",0.478035,"Tidak signifikan","2023",NA
+"gini",2023,"3273","Kota Bandung",-0.347656447349998,0.4472,"High-High",0.4994,"Tidak signifikan","2023",NA
+"gini",2023,"3274","Kota Cirebon",-0.894419961516977,0.381,"High-Low",0.489857142857143,"Tidak signifikan","2023",NA
+"gini",2023,"3275","Kota Bekasi",0.15776235505714,0.3322,"High-High",0.478035,"Tidak signifikan","2023",NA
+"gini",2023,"3276","Kota Depok",0.126021438479848,0.3452,"High-High",0.478035,"Tidak signifikan","2023",NA
+"gini",2023,"3277","Kota Cimahi",0.0948261551763708,0.2747,"High-High",0.478035,"Tidak signifikan","2023",NA
+"gini",2023,"3278","Kota Tasikmalaya",-0.198006778555168,0.4896,"High-High",0.4994,"Tidak signifikan","2023",NA
+"gini",2023,"3279","Kota Banjar",0.900011980836435,0.151,"Low-Low",0.434945454545455,"Tidak signifikan","2023",NA
+"gini",2024,"3201","Bogor",0.254029417573009,0.0969,"High-High",0.3672,"Tidak signifikan","2024",NA
+"gini",2024,"3202","Sukabumi",-0.273061691349745,0.2437,"Low-High",0.387052941176471,"Tidak signifikan","2024",NA
+"gini",2024,"3203","Cianjur",0.00839631118969156,0.4663,"Low-High",0.484234615384615,"Tidak signifikan","2024",NA
+"gini",2024,"3204","Bandung",0.0205633414535227,0.3769,"Low-Low",0.442447826086957,"Tidak signifikan","2024",NA
+"gini",2024,"3205","Garut",0.466438479624863,0.1374,"Low-Low",0.37098,"Tidak signifikan","2024",NA
+"gini",2024,"3206","Tasikmalaya",0.16674663153514,0.0121,"Low-Low",0.267975,"LL (cold spot)","2024",NA
+"gini",2024,"3207","Ciamis",0.660110762387707,0.0397,"Low-Low",0.267975,"LL (cold spot)","2024",NA
+"gini",2024,"3208","Kuningan",0.0245593759029184,0.2364,"Low-Low",0.387052941176471,"Tidak signifikan","2024",NA
+"gini",2024,"3209","Cirebon",-0.00991238545363936,0.3721,"High-Low",0.442447826086957,"Tidak signifikan","2024",NA
+"gini",2024,"3210","Majalengka",0.243777224818924,0.0391,"Low-Low",0.267975,"LL (cold spot)","2024",NA
+"gini",2024,"3211","Sumedang",0.55061643635901,0.0296,"Low-Low",0.267975,"LL (cold spot)","2024",NA
+"gini",2024,"3212","Indramayu",0.799803478604317,0.1079,"Low-Low",0.3672,"Tidak signifikan","2024",NA
+"gini",2024,"3213","Subang",0.199570774210137,0.2941,"Low-Low",0.44115,"Tidak signifikan","2024",NA
+"gini",2024,"3214","Purwakarta",-0.065482612279953,0.4396,"High-High",0.474768,"Tidak signifikan","2024",NA
+"gini",2024,"3215","Karawang",-0.00166385464242449,0.4927,"High-High",0.4927,"Tidak signifikan","2024",NA
+"gini",2024,"3216","Bekasi",-0.06872118945312,0.1158,"Low-High",0.3672,"Tidak signifikan","2024",NA
+"gini",2024,"3217","Bandung Barat",0.0754223337901493,0.3514,"High-High",0.442447826086957,"Tidak signifikan","2024",NA
+"gini",2024,"3218","Pangandaran",1.11624914844042,0.1735,"Low-Low",0.387052941176471,"Tidak signifikan","2024",NA
+"gini",2024,"3271","Kota Bogor",1.34945354394578,0.3499,"High-High",0.442447826086957,"Tidak signifikan","2024",NA
+"gini",2024,"3272","Kota Sukabumi",-0.919536566034634,0.3134,"High-Low",0.442447826086957,"Tidak signifikan","2024",NA
+"gini",2024,"3273","Kota Bandung",0.567322246049691,0.215,"High-High",0.387052941176471,"Tidak signifikan","2024",NA
+"gini",2024,"3274","Kota Cirebon",0.0629153423865932,0.4246,"High-High",0.474768,"Tidak signifikan","2024",NA
+"gini",2024,"3275","Kota Bekasi",0.495232591736492,0.2329,"High-High",0.387052941176471,"Tidak signifikan","2024",NA
+"gini",2024,"3276","Kota Depok",0.575460438596259,0.0966,"High-High",0.3672,"Tidak signifikan","2024",NA
+"gini",2024,"3277","Kota Cimahi",0.439043575993575,0.1224,"High-High",0.3672,"Tidak signifikan","2024",NA
+"gini",2024,"3278","Kota Tasikmalaya",0.163400698212587,0.2242,"Low-Low",0.387052941176471,"Tidak signifikan","2024",NA
+"gini",2024,"3279","Kota Banjar",1.17687853380658,0.1922,"Low-Low",0.387052941176471,"Tidak signifikan","2024",NA
+"gini",2025,"3201","Bogor",0.227734852383097,0.0533,"High-High",0.446636842105263,"Tidak signifikan","2025",NA
+"gini",2025,"3202","Sukabumi",-0.0025728436354282,0.4797,"Low-High",0.4883,"Tidak signifikan","2025",NA
+"gini",2025,"3203","Cianjur",-0.00751752749726653,0.4883,"Low-High",0.4883,"Tidak signifikan","2025",NA
+"gini",2025,"3204","Bandung",-0.0309384447160223,0.4707,"High-Low",0.4883,"Tidak signifikan","2025",NA
+"gini",2025,"3205","Garut",-0.037306232713707,0.4233,"Low-High",0.4883,"Tidak signifikan","2025",NA
+"gini",2025,"3206","Tasikmalaya",0.0182671898115391,0.1626,"Low-Low",0.446636842105263,"Tidak signifikan","2025",NA
+"gini",2025,"3207","Ciamis",0.507404965588215,0.0184,"Low-Low",0.446636842105263,"LL (cold spot)","2025",NA
+"gini",2025,"3208","Kuningan",0.32401749533672,0.2895,"Low-Low",0.446636842105263,"Tidak signifikan","2025",NA
+"gini",2025,"3209","Cirebon",0.0965077667717241,0.3143,"Low-Low",0.446636842105263,"Tidak signifikan","2025",NA
+"gini",2025,"3210","Majalengka",-0.0755129606998136,0.1058,"High-Low",0.446636842105263,"Tidak signifikan","2025",NA
+"gini",2025,"3211","Sumedang",-0.101707724963015,0.2345,"High-Low",0.446636842105263,"Tidak signifikan","2025",NA
+"gini",2025,"3212","Indramayu",0.259555702064706,0.277,"Low-Low",0.446636842105263,"Tidak signifikan","2025",NA
+"gini",2025,"3213","Subang",0.0372620119637223,0.4346,"Low-High",0.4883,"Tidak signifikan","2025",NA
+"gini",2025,"3214","Purwakarta",-0.0307358332797325,0.2823,"High-Low",0.446636842105263,"Tidak signifikan","2025",NA
+"gini",2025,"3215","Karawang",0.0195335112883513,0.3965,"Low-Low",0.4883,"Tidak signifikan","2025",NA
+"gini",2025,"3216","Bekasi",0.00254068308998535,0.208,"High-High",0.446636842105263,"Tidak signifikan","2025",NA
+"gini",2025,"3217","Bandung Barat",-0.00121004052228725,0.4256,"Low-High",0.4883,"Tidak signifikan","2025",NA
+"gini",2025,"3218","Pangandaran",0.525555573422524,0.2688,"Low-Low",0.446636842105263,"Tidak signifikan","2025",NA
+"gini",2025,"3271","Kota Bogor",0.696147166655948,0.2356,"High-High",0.446636842105263,"Tidak signifikan","2025",NA
+"gini",2025,"3272","Kota Sukabumi",-0.0720396217919858,0.2776,"High-Low",0.446636842105263,"Tidak signifikan","2025",NA
+"gini",2025,"3273","Kota Bandung",0.235760918505178,0.3092,"High-High",0.446636842105263,"Tidak signifikan","2025",NA
+"gini",2025,"3274","Kota Cirebon",-0.358228275551554,0.3444,"High-Low",0.46494,"Tidak signifikan","2025",NA
+"gini",2025,"3275","Kota Bekasi",1.1518299350357,0.0375,"High-High",0.446636842105263,"HH (hot spot)","2025",NA
+"gini",2025,"3276","Kota Depok",2.06174824725027,0.0808,"High-High",0.446636842105263,"Tidak signifikan","2025",NA
+"gini",2025,"3277","Kota Cimahi",0.00360198108959948,0.134,"High-High",0.446636842105263,"Tidak signifikan","2025",NA
+"gini",2025,"3278","Kota Tasikmalaya",0.0845500739692543,0.309,"Low-Low",0.446636842105263,"Tidak signifikan","2025",NA
+"gini",2025,"3279","Kota Banjar",1.25506528590725,0.1928,"Low-Low",0.446636842105263,"Tidak signifikan","2025",NA
+"ipm",2020,"3201","Bogor",-0.0738910070604581,0.1611,"Low-High",0.2856,"Tidak signifikan","2020",NA
+"ipm",2020,"3202","Sukabumi",0.304227537128943,0.3115,"Low-Low",0.365673913043478,"Tidak signifikan","2020",NA
+"ipm",2020,"3203","Cianjur",0.719411189550125,0.0568,"Low-Low",0.2856,"Tidak signifikan","2020",NA
+"ipm",2020,"3204","Bandung",-0.00360531537735668,0.4375,"High-High",0.4725,"Tidak signifikan","2020",NA
+"ipm",2020,"3205","Garut",0.800853633379969,0.0473,"Low-Low",0.2856,"LL (cold spot)","2020",NA
+"ipm",2020,"3206","Tasikmalaya",0.53792714501734,0.1092,"Low-Low",0.2856,"Tidak signifikan","2020",NA
+"ipm",2020,"3207","Ciamis",0.106339980552372,0.1145,"Low-Low",0.2856,"Tidak signifikan","2020",NA
+"ipm",2020,"3208","Kuningan",0.365750914835373,0.1697,"Low-Low",0.2856,"Tidak signifikan","2020",NA
+"ipm",2020,"3209","Cirebon",0.273992114878369,0.2097,"Low-Low",0.297994736842105,"Tidak signifikan","2020",NA
+"ipm",2020,"3210","Majalengka",0.549578641488219,0.0173,"Low-Low",0.23355,"LL (cold spot)","2020",NA
+"ipm",2020,"3211","Sumedang",0.00533752318479031,0.0146,"Low-Low",0.23355,"LL (cold spot)","2020",NA
+"ipm",2020,"3212","Indramayu",0.52135176025761,0.1305,"Low-Low",0.2856,"Tidak signifikan","2020",NA
+"ipm",2020,"3213","Subang",0.233179715569122,0.1817,"Low-Low",0.2856,"Tidak signifikan","2020",NA
+"ipm",2020,"3214","Purwakarta",0.0538162376039399,0.068,"Low-Low",0.2856,"Tidak signifikan","2020",NA
+"ipm",2020,"3215","Karawang",0.0271523303906719,0.4273,"Low-High",0.4725,"Tidak signifikan","2020",NA
+"ipm",2020,"3216","Bekasi",0.252520770254796,0.1624,"High-High",0.2856,"Tidak signifikan","2020",NA
+"ipm",2020,"3217","Bandung Barat",-0.208646437343516,0.2975,"Low-High",0.365673913043478,"Tidak signifikan","2020",NA
+"ipm",2020,"3218","Pangandaran",0.548597761925515,0.1486,"Low-Low",0.2856,"Tidak signifikan","2020",NA
+"ipm",2020,"3271","Kota Bogor",-0.195189252916834,0.4993,"High-High",0.4993,"Tidak signifikan","2020",NA
+"ipm",2020,"3272","Kota Sukabumi",-0.600866830069179,0.1163,"High-Low",0.2856,"Tidak signifikan","2020",NA
+"ipm",2020,"3273","Kota Bandung",0.343940017608998,0.3065,"High-High",0.365673913043478,"Tidak signifikan","2020",NA
+"ipm",2020,"3274","Kota Cirebon",-0.53149088246762,0.3016,"High-Low",0.365673913043478,"Tidak signifikan","2020",NA
+"ipm",2020,"3275","Kota Bekasi",1.56956605209899,0.072,"High-High",0.2856,"Tidak signifikan","2020",NA
+"ipm",2020,"3276","Kota Depok",1.88749786587218,0.0831,"High-High",0.2856,"Tidak signifikan","2020",NA
+"ipm",2020,"3277","Kota Cimahi",0.577142775251171,0.1904,"High-High",0.2856,"Tidak signifikan","2020",NA
+"ipm",2020,"3278","Kota Tasikmalaya",-0.257048356437623,0.1654,"High-Low",0.2856,"Tidak signifikan","2020",NA
+"ipm",2020,"3279","Kota Banjar",-0.0289132317167068,0.4639,"High-High",0.481742307692308,"Tidak signifikan","2020",NA
+"ipm",2021,"3201","Bogor",-0.081120920171736,0.1609,"Low-High",0.2844,"Tidak signifikan","2021",NA
+"ipm",2021,"3202","Sukabumi",0.31220015301549,0.3086,"Low-Low",0.382663636363636,"Tidak signifikan","2021",NA
+"ipm",2021,"3203","Cianjur",0.729572190769675,0.0541,"Low-Low",0.2844,"Tidak signifikan","2021",NA
+"ipm",2021,"3204","Bandung",-0.00487364509757267,0.4285,"High-High",0.444980769230769,"Tidak signifikan","2021",NA
+"ipm",2021,"3205","Garut",0.794529275099723,0.0449,"Low-Low",0.2844,"LL (cold spot)","2021",NA
+"ipm",2021,"3206","Tasikmalaya",0.539530837429783,0.1095,"Low-Low",0.2844,"Tidak signifikan","2021",NA
+"ipm",2021,"3207","Ciamis",0.0911031979287545,0.1113,"Low-Low",0.2844,"Tidak signifikan","2021",NA
+"ipm",2021,"3208","Kuningan",0.345160285850615,0.1833,"Low-Low",0.2844,"Tidak signifikan","2021",NA
+"ipm",2021,"3209","Cirebon",0.256872695689127,0.2158,"Low-Low",0.306663157894737,"Tidak signifikan","2021",NA
+"ipm",2021,"3210","Majalengka",0.544727922433567,0.019,"Low-Low",0.2565,"LL (cold spot)","2021",NA
+"ipm",2021,"3211","Sumedang",0.0304525732954483,0.0147,"Low-Low",0.2565,"LL (cold spot)","2021",NA
+"ipm",2021,"3212","Indramayu",0.514986880530371,0.1268,"Low-Low",0.2844,"Tidak signifikan","2021",NA
+"ipm",2021,"3213","Subang",0.243449878141133,0.1771,"Low-Low",0.2844,"Tidak signifikan","2021",NA
+"ipm",2021,"3214","Purwakarta",0.0745799865843303,0.0636,"Low-Low",0.2844,"Tidak signifikan","2021",NA
+"ipm",2021,"3215","Karawang",0.0304582741266258,0.4173,"Low-High",0.444980769230769,"Tidak signifikan","2021",NA
+"ipm",2021,"3216","Bekasi",0.257666455452793,0.1616,"High-High",0.2844,"Tidak signifikan","2021",NA
+"ipm",2021,"3217","Bandung Barat",-0.19960395058963,0.309,"Low-High",0.382663636363636,"Tidak signifikan","2021",NA
+"ipm",2021,"3218","Pangandaran",0.54268203664497,0.1599,"Low-Low",0.2844,"Tidak signifikan","2021",NA
+"ipm",2021,"3271","Kota Bogor",-0.220412956117779,0.4214,"High-High",0.444980769230769,"Tidak signifikan","2021",NA
+"ipm",2021,"3272","Kota Sukabumi",-0.618659093966613,0.1163,"High-Low",0.2844,"Tidak signifikan","2021",NA
+"ipm",2021,"3273","Kota Bandung",0.321800870974719,0.3118,"High-High",0.382663636363636,"Tidak signifikan","2021",NA
+"ipm",2021,"3274","Kota Cirebon",-0.510379709187071,0.3401,"High-Low",0.399247826086957,"Tidak signifikan","2021",NA
+"ipm",2021,"3275","Kota Bekasi",1.57302603501938,0.0724,"High-High",0.2844,"Tidak signifikan","2021",NA
+"ipm",2021,"3276","Kota Depok",1.88092980556495,0.0869,"High-High",0.2844,"Tidak signifikan","2021",NA
+"ipm",2021,"3277","Kota Cimahi",0.565335196276669,0.1896,"High-High",0.2844,"Tidak signifikan","2021",NA
+"ipm",2021,"3278","Kota Tasikmalaya",-0.243948610893871,0.1797,"High-Low",0.2844,"Tidak signifikan","2021",NA
+"ipm",2021,"3279","Kota Banjar",-0.0208942948572096,0.4984,"High-High",0.4984,"Tidak signifikan","2021",NA
+"ipm",2022,"3201","Bogor",-0.0831020240492475,0.1727,"Low-High",0.2943,"Tidak signifikan","2022",NA
+"ipm",2022,"3202","Sukabumi",0.349346136258631,0.2939,"Low-Low",0.396765,"Tidak signifikan","2022",NA
+"ipm",2022,"3203","Cianjur",0.795825406495808,0.0465,"Low-Low",0.2943,"LL (cold spot)","2022",NA
+"ipm",2022,"3204","Bandung",0.000425547967207268,0.4352,"Low-High",0.451938461538462,"Tidak signifikan","2022",NA
+"ipm",2022,"3205","Garut",0.765414191463759,0.045,"Low-Low",0.2943,"LL (cold spot)","2022",NA
+"ipm",2022,"3206","Tasikmalaya",0.503168826851394,0.1164,"Low-Low",0.2943,"Tidak signifikan","2022",NA
+"ipm",2022,"3207","Ciamis",0.111162809078401,0.1093,"Low-Low",0.2943,"Tidak signifikan","2022",NA
+"ipm",2022,"3208","Kuningan",0.374034344018165,0.1853,"Low-Low",0.2943,"Tidak signifikan","2022",NA
+"ipm",2022,"3209","Cirebon",0.238692649895027,0.2155,"Low-Low",0.306236842105263,"Tidak signifikan","2022",NA
+"ipm",2022,"3210","Majalengka",0.52223826901574,0.0227,"Low-Low",0.2943,"LL (cold spot)","2022",NA
+"ipm",2022,"3211","Sumedang",-0.00898133112342011,0.0172,"High-Low",0.2943,"HL (outlier)","2022",NA
+"ipm",2022,"3212","Indramayu",0.468812298680537,0.141,"Low-Low",0.2943,"Tidak signifikan","2022",NA
+"ipm",2022,"3213","Subang",0.239250825445228,0.1835,"Low-Low",0.2943,"Tidak signifikan","2022",NA
+"ipm",2022,"3214","Purwakarta",0.0920510144694918,0.0577,"Low-Low",0.2943,"Tidak signifikan","2022",NA
+"ipm",2022,"3215","Karawang",0.0277745138319265,0.4149,"Low-High",0.451938461538462,"Tidak signifikan","2022",NA
+"ipm",2022,"3216","Bekasi",0.273889162651418,0.1578,"High-High",0.2943,"Tidak signifikan","2022",NA
+"ipm",2022,"3217","Bandung Barat",-0.175425961257446,0.3277,"Low-High",0.402177272727273,"Tidak signifikan","2022",NA
+"ipm",2022,"3218","Pangandaran",0.530002389366657,0.1552,"Low-Low",0.2943,"Tidak signifikan","2022",NA
+"ipm",2022,"3271","Kota Bogor",-0.234125981964993,0.4214,"High-High",0.451938461538462,"Tidak signifikan","2022",NA
+"ipm",2022,"3272","Kota Sukabumi",-0.688162008230246,0.1163,"High-Low",0.2943,"Tidak signifikan","2022",NA
+"ipm",2022,"3273","Kota Bandung",0.308816854964269,0.3141,"High-High",0.402177272727273,"Tidak signifikan","2022",NA
+"ipm",2022,"3274","Kota Cirebon",-0.472229507771474,0.3793,"High-Low",0.445265217391304,"Tidak signifikan","2022",NA
+"ipm",2022,"3275","Kota Bekasi",1.56915240538332,0.0732,"High-High",0.2943,"Tidak signifikan","2022",NA
+"ipm",2022,"3276","Kota Depok",1.84956615209633,0.0889,"High-High",0.2943,"Tidak signifikan","2022",NA
+"ipm",2022,"3277","Kota Cimahi",0.557073252452308,0.1967,"High-High",0.29505,"Tidak signifikan","2022",NA
+"ipm",2022,"3278","Kota Tasikmalaya",-0.220259174382927,0.1766,"High-Low",0.2943,"Tidak signifikan","2022",NA
+"ipm",2022,"3279","Kota Banjar",-0.0233469807656656,0.4623,"High-High",0.4623,"Tidak signifikan","2022",NA
+"ipm",2023,"3201","Bogor",-0.0882528948538243,0.1747,"Low-High",0.298705263157895,"Tidak signifikan","2023",NA
+"ipm",2023,"3202","Sukabumi",0.320876380919313,0.308,"Low-Low",0.401318181818182,"Tidak signifikan","2023",NA
+"ipm",2023,"3203","Cianjur",0.812001683470789,0.0442,"Low-Low",0.298705263157895,"LL (cold spot)","2023",NA
+"ipm",2023,"3204","Bandung",0.00169356151587982,0.4325,"Low-High",0.449134615384615,"Tidak signifikan","2023",NA
+"ipm",2023,"3205","Garut",0.763640182023468,0.0443,"Low-Low",0.298705263157895,"LL (cold spot)","2023",NA
+"ipm",2023,"3206","Tasikmalaya",0.499370509416523,0.1073,"Low-Low",0.298705263157895,"Tidak signifikan","2023",NA
+"ipm",2023,"3207","Ciamis",0.118677612808479,0.102,"Low-Low",0.298705263157895,"Tidak signifikan","2023",NA
+"ipm",2023,"3208","Kuningan",0.38040663624813,0.1904,"Low-Low",0.298705263157895,"Tidak signifikan","2023",NA
+"ipm",2023,"3209","Cirebon",0.223402651421219,0.2102,"Low-Low",0.298705263157895,"Tidak signifikan","2023",NA
+"ipm",2023,"3210","Majalengka",0.528191105307369,0.0241,"Low-Low",0.298705263157895,"LL (cold spot)","2023",NA
+"ipm",2023,"3211","Sumedang",0.016564995204572,0.0193,"Low-Low",0.298705263157895,"LL (cold spot)","2023",NA
+"ipm",2023,"3212","Indramayu",0.455057178199802,0.1504,"Low-Low",0.298705263157895,"Tidak signifikan","2023",NA
+"ipm",2023,"3213","Subang",0.232502585450872,0.1729,"Low-Low",0.298705263157895,"Tidak signifikan","2023",NA
+"ipm",2023,"3214","Purwakarta",0.107715403733576,0.0558,"Low-Low",0.298705263157895,"Tidak signifikan","2023",NA
+"ipm",2023,"3215","Karawang",0.0290071228779141,0.4122,"Low-High",0.449134615384615,"Tidak signifikan","2023",NA
+"ipm",2023,"3216","Bekasi",0.258827710515945,0.1627,"High-High",0.298705263157895,"Tidak signifikan","2023",NA
+"ipm",2023,"3217","Bandung Barat",-0.186150168878295,0.327,"Low-High",0.401318181818182,"Tidak signifikan","2023",NA
+"ipm",2023,"3218","Pangandaran",0.557575004334238,0.1702,"Low-Low",0.298705263157895,"Tidak signifikan","2023",NA
+"ipm",2023,"3271","Kota Bogor",-0.255146212287309,0.4214,"High-Low",0.449134615384615,"Tidak signifikan","2023",NA
+"ipm",2023,"3272","Kota Sukabumi",-0.738069484339279,0.1163,"High-Low",0.298705263157895,"Tidak signifikan","2023",NA
+"ipm",2023,"3273","Kota Bandung",0.288524689395775,0.3192,"High-High",0.401318181818182,"Tidak signifikan","2023",NA
+"ipm",2023,"3274","Kota Cirebon",-0.42267711304318,0.3793,"High-Low",0.445265217391304,"Tidak signifikan","2023",NA
+"ipm",2023,"3275","Kota Bekasi",1.53317297058707,0.0763,"High-High",0.298705263157895,"Tidak signifikan","2023",NA
+"ipm",2023,"3276","Kota Depok",1.81898944848705,0.0889,"High-High",0.298705263157895,"Tidak signifikan","2023",NA
+"ipm",2023,"3277","Kota Cimahi",0.543566167682093,0.205,"High-High",0.298705263157895,"Tidak signifikan","2023",NA
+"ipm",2023,"3278","Kota Tasikmalaya",-0.213806079775556,0.1952,"High-Low",0.298705263157895,"Tidak signifikan","2023",NA
+"ipm",2023,"3279","Kota Banjar",-0.0184492866497773,0.4623,"High-High",0.4623,"Tidak signifikan","2023",NA
+"ipm",2024,"3201","Bogor",-0.0861048584334922,0.1711,"Low-High",0.30168947368421,"Tidak signifikan","2024",NA
+"ipm",2024,"3202","Sukabumi",0.317005418453712,0.3114,"Low-Low",0.399968181818182,"Tidak signifikan","2024",NA
+"ipm",2024,"3203","Cianjur",0.800024189891261,0.0436,"Low-Low",0.30168947368421,"LL (cold spot)","2024",NA
+"ipm",2024,"3204","Bandung",0.00173678366890798,0.4367,"Low-High",0.453496153846154,"Tidak signifikan","2024",NA
+"ipm",2024,"3205","Garut",0.737695278922487,0.0476,"Low-Low",0.30168947368421,"LL (cold spot)","2024",NA
+"ipm",2024,"3206","Tasikmalaya",0.498672935601361,0.1065,"Low-Low",0.30168947368421,"Tidak signifikan","2024",NA
+"ipm",2024,"3207","Ciamis",0.125178556627491,0.1009,"Low-Low",0.30168947368421,"Tidak signifikan","2024",NA
+"ipm",2024,"3208","Kuningan",0.38641709271508,0.1851,"Low-Low",0.30168947368421,"Tidak signifikan","2024",NA
+"ipm",2024,"3209","Cirebon",0.22917173894253,0.2101,"Low-Low",0.30168947368421,"Tidak signifikan","2024",NA
+"ipm",2024,"3210","Majalengka",0.524340262436862,0.0236,"Low-Low",0.30168947368421,"LL (cold spot)","2024",NA
+"ipm",2024,"3211","Sumedang",0.0193183899022679,0.0204,"Low-Low",0.30168947368421,"LL (cold spot)","2024",NA
+"ipm",2024,"3212","Indramayu",0.460795887704831,0.1496,"Low-Low",0.30168947368421,"Tidak signifikan","2024",NA
+"ipm",2024,"3213","Subang",0.232679375588106,0.1675,"Low-Low",0.30168947368421,"Tidak signifikan","2024",NA
+"ipm",2024,"3214","Purwakarta",0.10824227360672,0.0573,"Low-Low",0.30168947368421,"Tidak signifikan","2024",NA
+"ipm",2024,"3215","Karawang",0.0265782248374952,0.421,"Low-High",0.453496153846154,"Tidak signifikan","2024",NA
+"ipm",2024,"3216","Bekasi",0.272547634559086,0.163,"High-High",0.30168947368421,"Tidak signifikan","2024",NA
+"ipm",2024,"3217","Bandung Barat",-0.198222162473866,0.3219,"Low-High",0.399968181818182,"Tidak signifikan","2024",NA
+"ipm",2024,"3218","Pangandaran",0.57852436064745,0.1677,"Low-Low",0.30168947368421,"Tidak signifikan","2024",NA
+"ipm",2024,"3271","Kota Bogor",-0.252190096632574,0.4214,"High-High",0.453496153846154,"Tidak signifikan","2024",NA
+"ipm",2024,"3272","Kota Sukabumi",-0.749260409265922,0.1163,"High-Low",0.30168947368421,"Tidak signifikan","2024",NA
+"ipm",2024,"3273","Kota Bandung",0.272043763835109,0.3259,"High-High",0.399968181818182,"Tidak signifikan","2024",NA
+"ipm",2024,"3274","Kota Cirebon",-0.448700293460319,0.3793,"High-Low",0.445265217391304,"Tidak signifikan","2024",NA
+"ipm",2024,"3275","Kota Bekasi",1.54503218286493,0.0746,"High-High",0.30168947368421,"Tidak signifikan","2024",NA
+"ipm",2024,"3276","Kota Depok",1.81139033226382,0.0889,"High-High",0.30168947368421,"Tidak signifikan","2024",NA
+"ipm",2024,"3277","Kota Cimahi",0.526154372607894,0.2123,"High-High",0.30168947368421,"Tidak signifikan","2024",NA
+"ipm",2024,"3278","Kota Tasikmalaya",-0.214457553124565,0.1922,"High-Low",0.30168947368421,"Tidak signifikan","2024",NA
+"ipm",2024,"3279","Kota Banjar",-0.0190669324664393,0.4623,"High-High",0.4623,"Tidak signifikan","2024",NA
+"ipm",2025,"3201","Bogor",-0.0847086642788007,0.1582,"Low-High",0.304782352941176,"Tidak signifikan","2025",NA
+"ipm",2025,"3202","Sukabumi",0.317101031592114,0.3064,"Low-Low",0.397671428571429,"Tidak signifikan","2025",NA
+"ipm",2025,"3203","Cianjur",0.760542322005697,0.051,"Low-Low",0.2905875,"Tidak signifikan","2025",NA
+"ipm",2025,"3204","Bandung",-0.00141623052320393,0.4439,"High-High",0.4614,"Tidak signifikan","2025",NA
+"ipm",2025,"3205","Garut",0.723877319271049,0.0526,"Low-Low",0.2905875,"Tidak signifikan","2025",NA
+"ipm",2025,"3206","Tasikmalaya",0.523206912004706,0.0978,"Low-Low",0.2934,"Tidak signifikan","2025",NA
+"ipm",2025,"3207","Ciamis",0.150073690051452,0.0852,"Low-Low",0.2905875,"Tidak signifikan","2025",NA
+"ipm",2025,"3208","Kuningan",0.387188359208437,0.1919,"Low-Low",0.304782352941176,"Tidak signifikan","2025",NA
+"ipm",2025,"3209","Cirebon",0.210089729523689,0.2185,"Low-Low",0.3105,"Tidak signifikan","2025",NA
+"ipm",2025,"3210","Majalengka",0.500435101299979,0.0231,"Low-Low",0.2905875,"LL (cold spot)","2025",NA
+"ipm",2025,"3211","Sumedang",0.000784856334243541,0.0222,"Low-Low",0.2905875,"LL (cold spot)","2025",NA
+"ipm",2025,"3212","Indramayu",0.429507826472107,0.1659,"Low-Low",0.304782352941176,"Tidak signifikan","2025",NA
+"ipm",2025,"3213","Subang",0.212396188342469,0.1812,"Low-Low",0.304782352941176,"Tidak signifikan","2025",NA
+"ipm",2025,"3214","Purwakarta",0.0826377018089294,0.0617,"Low-Low",0.2905875,"Tidak signifikan","2025",NA
+"ipm",2025,"3215","Karawang",0.0218229509555351,0.4476,"Low-High",0.4614,"Tidak signifikan","2025",NA
+"ipm",2025,"3216","Bekasi",0.299214539930115,0.1594,"High-High",0.304782352941176,"Tidak signifikan","2025",NA
+"ipm",2025,"3217","Bandung Barat",-0.209673889448868,0.3093,"Low-High",0.397671428571429,"Tidak signifikan","2025",NA
+"ipm",2025,"3218","Pangandaran",0.632255976228184,0.1496,"Low-Low",0.304782352941176,"Tidak signifikan","2025",NA
+"ipm",2025,"3271","Kota Bogor",-0.229900954423722,0.4614,"High-High",0.4614,"Tidak signifikan","2025",NA
+"ipm",2025,"3272","Kota Sukabumi",-0.662562887985909,0.1163,"High-Low",0.304782352941176,"Tidak signifikan","2025",NA
+"ipm",2025,"3273","Kota Bandung",0.265698567417649,0.3244,"High-High",0.398127272727273,"Tidak signifikan","2025",NA
+"ipm",2025,"3274","Kota Cirebon",-0.432803468406377,0.3793,"High-Low",0.445265217391304,"Tidak signifikan","2025",NA
+"ipm",2025,"3275","Kota Bekasi",1.62964584867256,0.0671,"High-High",0.2905875,"Tidak signifikan","2025",NA
+"ipm",2025,"3276","Kota Depok",1.8857268387112,0.0861,"High-High",0.2905875,"Tidak signifikan","2025",NA
+"ipm",2025,"3277","Kota Cimahi",0.532394876589573,0.2032,"High-High",0.3048,"Tidak signifikan","2025",NA
+"ipm",2025,"3278","Kota Tasikmalaya",-0.178530083460964,0.175,"High-Low",0.304782352941176,"Tidak signifikan","2025",NA
+"ipm",2025,"3279","Kota Banjar",-0.00232054026656063,0.4245,"High-Low",0.4614,"Tidak signifikan","2025",NA
+"ipm",2026,"3201","Bogor",-0.0767698878542935,0.1641,"Low-High",0.28125,"Tidak signifikan","2026",NA
+"ipm",2026,"3202","Sukabumi",0.346025154007335,0.3002,"Low-Low",0.377018181818182,"Tidak signifikan","2026",NA
+"ipm",2026,"3203","Cianjur",0.753594377832727,0.0531,"Low-Low",0.28125,"Tidak signifikan","2026",NA
+"ipm",2026,"3204","Bandung",-0.0042769218515395,0.4605,"High-High",0.4627,"Tidak signifikan","2026",NA
+"ipm",2026,"3205","Garut",0.689058041743553,0.0591,"Low-Low",0.28125,"Tidak signifikan","2026",NA
+"ipm",2026,"3206","Tasikmalaya",0.510476795669281,0.0975,"Low-Low",0.28125,"Tidak signifikan","2026",NA
+"ipm",2026,"3207","Ciamis",0.159957778549436,0.0903,"Low-Low",0.28125,"Tidak signifikan","2026",NA
+"ipm",2026,"3208","Kuningan",0.374559113174869,0.1869,"Low-Low",0.28125,"Tidak signifikan","2026",NA
+"ipm",2026,"3209","Cirebon",0.224695146873777,0.2194,"Low-Low",0.311778947368421,"Tidak signifikan","2026",NA
+"ipm",2026,"3210","Majalengka",0.48358157395651,0.0215,"Low-Low",0.28125,"LL (cold spot)","2026",NA
+"ipm",2026,"3211","Sumedang",0.0100420397928279,0.0261,"Low-Low",0.28125,"LL (cold spot)","2026",NA
+"ipm",2026,"3212","Indramayu",0.453611251041914,0.1656,"Low-Low",0.28125,"Tidak signifikan","2026",NA
+"ipm",2026,"3213","Subang",0.197370294627892,0.1806,"Low-Low",0.28125,"Tidak signifikan","2026",NA
+"ipm",2026,"3214","Purwakarta",0.106458701161142,0.07,"Low-Low",0.28125,"Tidak signifikan","2026",NA
+"ipm",2026,"3215","Karawang",0.0183855797292321,0.4541,"Low-High",0.4627,"Tidak signifikan","2026",NA
+"ipm",2026,"3216","Bekasi",0.308247191466558,0.1602,"High-High",0.28125,"Tidak signifikan","2026",NA
+"ipm",2026,"3217","Bandung Barat",-0.208159681344378,0.2982,"Low-High",0.377018181818182,"Tidak signifikan","2026",NA
+"ipm",2026,"3218","Pangandaran",0.644176856384886,0.1496,"Low-Low",0.28125,"Tidak signifikan","2026",NA
+"ipm",2026,"3271","Kota Bogor",-0.211983402072155,0.4614,"High-High",0.4627,"Tidak signifikan","2026",NA
+"ipm",2026,"3272","Kota Sukabumi",-0.641433405321036,0.1163,"High-Low",0.28125,"Tidak signifikan","2026",NA
+"ipm",2026,"3273","Kota Bandung",0.331638909131304,0.3072,"High-High",0.377018181818182,"Tidak signifikan","2026",NA
+"ipm",2026,"3274","Kota Cirebon",-0.469209711981656,0.3408,"High-Low",0.400069565217391,"Tidak signifikan","2026",NA
+"ipm",2026,"3275","Kota Bekasi",1.6471352923956,0.0644,"High-High",0.28125,"Tidak signifikan","2026",NA
+"ipm",2026,"3276","Kota Depok",1.89484574113912,0.0841,"High-High",0.28125,"Tidak signifikan","2026",NA
+"ipm",2026,"3277","Kota Cimahi",0.578407183026458,0.1875,"High-High",0.28125,"Tidak signifikan","2026",NA
+"ipm",2026,"3278","Kota Tasikmalaya",-0.179316449876786,0.175,"High-Low",0.28125,"Tidak signifikan","2026",NA
+"ipm",2026,"3279","Kota Banjar",0.00127551679879958,0.4627,"Low-Low",0.4627,"Tidak signifikan","2026",NA
+"p0",2015,"3201","Bogor",0.207592273944769,0.0293,"Low-Low",0.1576125,"LL (cold spot)","2015",NA
+"p0",2015,"3202","Sukabumi",0.00253116210585651,0.478,"Low-Low",0.478,"Tidak signifikan","2015",NA
+"p0",2015,"3203","Cianjur",0.0138117847736038,0.4624,"High-Low",0.478,"Tidak signifikan","2015",NA
+"p0",2015,"3204","Bandung",-0.04028628484473,0.4657,"Low-Low",0.478,"Tidak signifikan","2015",NA
+"p0",2015,"3205","Garut",0.36080565290755,0.1474,"High-High",0.326492307692308,"Tidak signifikan","2015",NA
+"p0",2015,"3206","Tasikmalaya",0.395583254641118,0.0435,"High-High",0.1576125,"HH (hot spot)","2015",NA
+"p0",2015,"3207","Ciamis",-0.210554858175978,0.0467,"Low-High",0.1576125,"LH (outlier)","2015",NA
+"p0",2015,"3208","Kuningan",0.875368237685667,0.0808,"High-High",0.24111,"Tidak signifikan","2015",NA
+"p0",2015,"3209","Cirebon",1.34373386315361,0.017,"High-High",0.13635,"HH (hot spot)","2015",NA
+"p0",2015,"3210","Majalengka",0.940785337229985,0.0119,"High-High",0.13635,"HH (hot spot)","2015",NA
+"p0",2015,"3211","Sumedang",0.266745980789461,0.0422,"High-High",0.1576125,"HH (hot spot)","2015",NA
+"p0",2015,"3212","Indramayu",1.30807538301577,0.0202,"High-High",0.13635,"HH (hot spot)","2015",NA
+"p0",2015,"3213","Subang",0.203216919160585,0.2131,"High-High",0.343217647058823,"Tidak signifikan","2015",NA
+"p0",2015,"3214","Purwakarta",-0.094286738611132,0.2161,"Low-High",0.343217647058823,"Tidak signifikan","2015",NA
+"p0",2015,"3215","Karawang",-0.0329838322832486,0.2658,"High-Low",0.377715789473684,"Tidak signifikan","2015",NA
+"p0",2015,"3216","Bekasi",0.699221633009106,0.1572,"Low-Low",0.326492307692308,"Tidak signifikan","2015",NA
+"p0",2015,"3217","Bandung Barat",-0.29852577082853,0.194,"High-Low",0.343217647058823,"Tidak signifikan","2015",NA
+"p0",2015,"3218","Pangandaran",0.0294333251266204,0.435,"High-High",0.478,"Tidak signifikan","2015",NA
+"p0",2015,"3271","Kota Bogor",0.214359845354422,0.3979,"Low-Low",0.478,"Tidak signifikan","2015",NA
+"p0",2015,"3272","Kota Sukabumi",0.108741353846408,0.3836,"Low-Low",0.478,"Tidak signifikan","2015",NA
+"p0",2015,"3273","Kota Bandung",0.535810602203887,0.2331,"Low-Low",0.34965,"Tidak signifikan","2015",NA
+"p0",2015,"3274","Kota Cirebon",0.137906214693933,0.1224,"High-High",0.300436363636364,"Tidak signifikan","2015",NA
+"p0",2015,"3275","Kota Bekasi",1.71339603926604,0.0119,"Low-Low",0.13635,"LL (cold spot)","2015",NA
+"p0",2015,"3276","Kota Depok",1.79682722586281,0.0893,"Low-Low",0.24111,"Tidak signifikan","2015",NA
+"p0",2015,"3277","Kota Cimahi",0.557869141181762,0.1794,"Low-Low",0.343217647058823,"Tidak signifikan","2015",NA
+"p0",2015,"3278","Kota Tasikmalaya",0.247570708362399,0.4058,"High-High",0.478,"Tidak signifikan","2015",NA
+"p0",2015,"3279","Kota Banjar",0.226840691133379,0.4238,"Low-Low",0.478,"Tidak signifikan","2015",NA
+"p0",2016,"3201","Bogor",0.127792774476721,0.031,"Low-Low",0.1791,"LL (cold spot)","2016",NA
+"p0",2016,"3202","Sukabumi",-0.0315552220047196,0.4716,"Low-Low",0.489738461538462,"Tidak signifikan","2016",NA
+"p0",2016,"3203","Cianjur",0.0103195951947195,0.4652,"High-Low",0.489738461538462,"Tidak signifikan","2016",NA
+"p0",2016,"3204","Bandung",-0.0201421367874492,0.4985,"Low-Low",0.4985,"Tidak signifikan","2016",NA
+"p0",2016,"3205","Garut",0.292611366129931,0.1613,"High-High",0.326382352941176,"Tidak signifikan","2016",NA
+"p0",2016,"3206","Tasikmalaya",0.377552799149608,0.0477,"High-High",0.183985714285714,"HH (hot spot)","2016",NA
+"p0",2016,"3207","Ciamis",-0.232740087021612,0.0398,"Low-High",0.1791,"LH (outlier)","2016",NA
+"p0",2016,"3208","Kuningan",0.883632153758037,0.1046,"High-High",0.28242,"Tidak signifikan","2016",NA
+"p0",2016,"3209","Cirebon",1.24053709551332,0.0191,"High-High",0.1719,"HH (hot spot)","2016",NA
+"p0",2016,"3210","Majalengka",0.812729950288013,0.015,"High-High",0.1719,"HH (hot spot)","2016",NA
+"p0",2016,"3211","Sumedang",0.219231156100326,0.0633,"High-High",0.2136375,"Tidak signifikan","2016",NA
+"p0",2016,"3212","Indramayu",1.14024056187582,0.0358,"High-High",0.1791,"HH (hot spot)","2016",NA
+"p0",2016,"3213","Subang",0.166992371082575,0.2043,"High-High",0.326382352941176,"Tidak signifikan","2016",NA
+"p0",2016,"3214","Purwakarta",-0.0549737133404004,0.2055,"Low-High",0.326382352941176,"Tidak signifikan","2016",NA
+"p0",2016,"3215","Karawang",-0.062139556356772,0.2727,"High-Low",0.387521052631579,"Tidak signifikan","2016",NA
+"p0",2016,"3216","Bekasi",0.646907197617965,0.1796,"Low-Low",0.326382352941176,"Tidak signifikan","2016",NA
+"p0",2016,"3217","Bandung Barat",-0.26662014153341,0.2008,"High-Low",0.326382352941176,"Tidak signifikan","2016",NA
+"p0",2016,"3218","Pangandaran",0.0309845424578258,0.4415,"High-High",0.489738461538462,"Tidak signifikan","2016",NA
+"p0",2016,"3271","Kota Bogor",0.128466374706604,0.4379,"Low-Low",0.489738461538462,"Tidak signifikan","2016",NA
+"p0",2016,"3272","Kota Sukabumi",0.109152381570872,0.3495,"Low-Low",0.449357142857143,"Tidak signifikan","2016",NA
+"p0",2016,"3273","Kota Bandung",0.517051538649715,0.2466,"Low-Low",0.3699,"Tidak signifikan","2016",NA
+"p0",2016,"3274","Kota Cirebon",0.118040334043458,0.1616,"High-High",0.326382352941176,"Tidak signifikan","2016",NA
+"p0",2016,"3275","Kota Bekasi",1.76181532492479,0.0133,"Low-Low",0.1719,"LL (cold spot)","2016",NA
+"p0",2016,"3276","Kota Depok",1.747343746109,0.0883,"Low-Low",0.2649,"Tidak signifikan","2016",NA
+"p0",2016,"3277","Kota Cimahi",0.540723448325364,0.1725,"Low-Low",0.326382352941176,"Tidak signifikan","2016",NA
+"p0",2016,"3278","Kota Tasikmalaya",0.240422715462962,0.4092,"High-High",0.489738461538462,"Tidak signifikan","2016",NA
+"p0",2016,"3279","Kota Banjar",0.243562612640546,0.3476,"Low-Low",0.449357142857143,"Tidak signifikan","2016",NA
+"p0",2017,"3201","Bogor",0.139971667549959,0.0356,"Low-Low",0.1872,"LL (cold spot)","2017",NA
+"p0",2017,"3202","Sukabumi",-0.0322271417797447,0.4704,"Low-Low",0.488492307692308,"Tidak signifikan","2017",NA
+"p0",2017,"3203","Cianjur",0.0157879132864688,0.4604,"High-Low",0.488492307692308,"Tidak signifikan","2017",NA
+"p0",2017,"3204","Bandung",-0.0223111451811062,0.4977,"Low-Low",0.4977,"Tidak signifikan","2017",NA
+"p0",2017,"3205","Garut",0.28350501987342,0.1607,"High-High",0.3162375,"Tidak signifikan","2017",NA
+"p0",2017,"3206","Tasikmalaya",0.340074120193888,0.0512,"High-High",0.197485714285714,"Tidak signifikan","2017",NA
+"p0",2017,"3207","Ciamis",-0.238595391358308,0.0416,"Low-High",0.1872,"LH (outlier)","2017",NA
+"p0",2017,"3208","Kuningan",0.863171659138709,0.1085,"High-High",0.29295,"Tidak signifikan","2017",NA
+"p0",2017,"3209","Cirebon",1.21037427687907,0.0151,"High-High",0.1359,"HH (hot spot)","2017",NA
+"p0",2017,"3210","Majalengka",0.819157072546403,0.0142,"High-High",0.1359,"HH (hot spot)","2017",NA
+"p0",2017,"3211","Sumedang",0.254279877218315,0.0651,"High-High",0.2197125,"Tidak signifikan","2017",NA
+"p0",2017,"3212","Indramayu",1.16429023456282,0.0335,"High-High",0.1872,"HH (hot spot)","2017",NA
+"p0",2017,"3213","Subang",0.18892171688834,0.1744,"High-High",0.3162375,"Tidak signifikan","2017",NA
+"p0",2017,"3214","Purwakarta",-0.0226757736390293,0.1874,"Low-High",0.3162375,"Tidak signifikan","2017",NA
+"p0",2017,"3215","Karawang",-0.101854817068052,0.2775,"High-Low",0.394342105263158,"Tidak signifikan","2017",NA
+"p0",2017,"3216","Bekasi",0.644780209779273,0.1861,"Low-Low",0.3162375,"Tidak signifikan","2017",NA
+"p0",2017,"3217","Bandung Barat",-0.271889430269284,0.202,"High-Low",0.320823529411765,"Tidak signifikan","2017",NA
+"p0",2017,"3218","Pangandaran",0.0235757859768775,0.4501,"High-High",0.488492307692308,"Tidak signifikan","2017",NA
+"p0",2017,"3271","Kota Bogor",0.147358247536326,0.4379,"Low-Low",0.488492307692308,"Tidak signifikan","2017",NA
+"p0",2017,"3272","Kota Sukabumi",0.0939880907236354,0.3495,"Low-Low",0.449357142857143,"Tidak signifikan","2017",NA
+"p0",2017,"3273","Kota Bandung",0.547275239581089,0.2386,"Low-Low",0.3579,"Tidak signifikan","2017",NA
+"p0",2017,"3274","Kota Cirebon",0.169656804551686,0.1616,"High-High",0.3162375,"Tidak signifikan","2017",NA
+"p0",2017,"3275","Kota Bekasi",1.87925968400362,0.0133,"Low-Low",0.1359,"LL (cold spot)","2017",NA
+"p0",2017,"3276","Kota Depok",1.8513446881053,0.0883,"Low-Low",0.2649,"Tidak signifikan","2017",NA
+"p0",2017,"3277","Kota Cimahi",0.56910147705179,0.1665,"Low-Low",0.3162375,"Tidak signifikan","2017",NA
+"p0",2017,"3278","Kota Tasikmalaya",0.170471067832807,0.4254,"High-High",0.488492307692308,"Tidak signifikan","2017",NA
+"p0",2017,"3279","Kota Banjar",0.235440377760796,0.3476,"Low-Low",0.449357142857143,"Tidak signifikan","2017",NA
+"p0",2018,"3201","Bogor",0.200699955631124,0.0312,"Low-Low",0.19755,"LL (cold spot)","2018",NA
+"p0",2018,"3202","Sukabumi",-0.0134234778965023,0.4973,"Low-Low",0.4973,"Tidak signifikan","2018",NA
+"p0",2018,"3203","Cianjur",0.00950007153247884,0.4681,"High-Low",0.4973,"Tidak signifikan","2018",NA
+"p0",2018,"3204","Bandung",-0.0125290965535058,0.4928,"Low-Low",0.4973,"Tidak signifikan","2018",NA
+"p0",2018,"3205","Garut",0.264771139472807,0.1136,"High-High",0.300436363636364,"Tidak signifikan","2018",NA
+"p0",2018,"3206","Tasikmalaya",0.453009815571639,0.0532,"High-High",0.2052,"Tidak signifikan","2018",NA
+"p0",2018,"3207","Ciamis",-0.196864275027983,0.0391,"Low-High",0.19755,"LH (outlier)","2018",NA
+"p0",2018,"3208","Kuningan",0.970940986909575,0.1224,"High-High",0.300436363636364,"Tidak signifikan","2018",NA
+"p0",2018,"3209","Cirebon",1.15461565566601,0.0085,"High-High",0.108,"HH (hot spot)","2018",NA
+"p0",2018,"3210","Majalengka",0.868725147435112,0.0091,"High-High",0.108,"HH (hot spot)","2018",NA
+"p0",2018,"3211","Sumedang",0.399963291084491,0.0661,"High-High",0.2193,"Tidak signifikan","2018",NA
+"p0",2018,"3212","Indramayu",1.12168854433643,0.0439,"High-High",0.19755,"HH (hot spot)","2018",NA
+"p0",2018,"3213","Subang",0.114337028534327,0.1551,"High-High",0.322130769230769,"Tidak signifikan","2018",NA
+"p0",2018,"3214","Purwakarta",0.00541050177863665,0.2612,"High-High",0.386668421052632,"Tidak signifikan","2018",NA
+"p0",2018,"3215","Karawang",-0.0148115206183527,0.2532,"High-Low",0.386668421052632,"Tidak signifikan","2018",NA
+"p0",2018,"3216","Bekasi",0.749422051606563,0.1419,"Low-Low",0.319275,"Tidak signifikan","2018",NA
+"p0",2018,"3217","Bandung Barat",-0.296295338464882,0.1992,"High-Low",0.33665625,"Tidak signifikan","2018",NA
+"p0",2018,"3218","Pangandaran",0.0147294858101627,0.3806,"High-High",0.4671,"Tidak signifikan","2018",NA
+"p0",2018,"3271","Kota Bogor",0.224870884927321,0.3979,"Low-Low",0.4671,"Tidak signifikan","2018",NA
+"p0",2018,"3272","Kota Sukabumi",0.135394079328812,0.3495,"Low-Low",0.449357142857143,"Tidak signifikan","2018",NA
+"p0",2018,"3273","Kota Bandung",0.441934040897456,0.2721,"Low-Low",0.386668421052632,"Tidak signifikan","2018",NA
+"p0",2018,"3274","Kota Cirebon",0.360688346278845,0.1995,"High-High",0.33665625,"Tidak signifikan","2018",NA
+"p0",2018,"3275","Kota Bekasi",1.8117099949019,0.012,"Low-Low",0.108,"LL (cold spot)","2018",NA
+"p0",2018,"3276","Kota Depok",1.87373424703184,0.0731,"Low-Low",0.2193,"Tidak signifikan","2018",NA
+"p0",2018,"3277","Kota Cimahi",0.494533128868868,0.1942,"Low-Low",0.33665625,"Tidak signifikan","2018",NA
+"p0",2018,"3278","Kota Tasikmalaya",0.394235759501113,0.3466,"High-High",0.449357142857143,"Tidak signifikan","2018",NA
+"p0",2018,"3279","Kota Banjar",0.225578695077024,0.4238,"Low-Low",0.476775,"Tidak signifikan","2018",NA
+"p0",2019,"3201","Bogor",0.20119219156378,0.031,"Low-Low",0.19935,"LL (cold spot)","2019",NA
+"p0",2019,"3202","Sukabumi",-0.0166021942542825,0.4943,"Low-Low",0.4961,"Tidak signifikan","2019",NA
+"p0",2019,"3203","Cianjur",0.0103189740217036,0.4661,"High-Low",0.4961,"Tidak signifikan","2019",NA
+"p0",2019,"3204","Bandung",-0.0204068210644996,0.4961,"Low-Low",0.4961,"Tidak signifikan","2019",NA
+"p0",2019,"3205","Garut",0.319341843293175,0.1226,"High-High",0.3006,"Tidak signifikan","2019",NA
+"p0",2019,"3206","Tasikmalaya",0.442994828256255,0.052,"High-High",0.200571428571429,"Tidak signifikan","2019",NA
+"p0",2019,"3207","Ciamis",-0.223125168156408,0.0378,"Low-High",0.19935,"LH (outlier)","2019",NA
+"p0",2019,"3208","Kuningan",0.95430869032316,0.1313,"High-High",0.3006,"Tidak signifikan","2019",NA
+"p0",2019,"3209","Cirebon",1.16177692744612,0.0069,"High-High",0.1026,"HH (hot spot)","2019",NA
+"p0",2019,"3210","Majalengka",0.881947753003327,0.0076,"High-High",0.1026,"HH (hot spot)","2019",NA
+"p0",2019,"3211","Sumedang",0.393061791874683,0.0641,"High-High",0.2163375,"Tidak signifikan","2019",NA
+"p0",2019,"3212","Indramayu",1.12740710292667,0.0443,"High-High",0.19935,"HH (hot spot)","2019",NA
+"p0",2019,"3213","Subang",0.113426205494604,0.1686,"High-High",0.32814,"Tidak signifikan","2019",NA
+"p0",2019,"3214","Purwakarta",0.00868135481749435,0.2681,"High-High",0.380984210526316,"Tidak signifikan","2019",NA
+"p0",2019,"3215","Karawang",0.00225778003647125,0.252,"Low-Low",0.378,"Tidak signifikan","2019",NA
+"p0",2019,"3216","Bekasi",0.796898149532151,0.1336,"Low-Low",0.3006,"Tidak signifikan","2019",NA
+"p0",2019,"3217","Bandung Barat",-0.317493647424591,0.1823,"High-Low",0.32814,"Tidak signifikan","2019",NA
+"p0",2019,"3218","Pangandaran",0.0234226181579026,0.4009,"High-High",0.4510125,"Tidak signifikan","2019",NA
+"p0",2019,"3271","Kota Bogor",0.197274819885803,0.3998,"Low-Low",0.4510125,"Tidak signifikan","2019",NA
+"p0",2019,"3272","Kota Sukabumi",0.1411186511614,0.3495,"Low-Low",0.449357142857143,"Tidak signifikan","2019",NA
+"p0",2019,"3273","Kota Bandung",0.543854593285701,0.2427,"Low-Low",0.378,"Tidak signifikan","2019",NA
+"p0",2019,"3274","Kota Cirebon",0.410319571911154,0.1995,"High-High",0.33665625,"Tidak signifikan","2019",NA
+"p0",2019,"3275","Kota Bekasi",1.83472900660668,0.0129,"Low-Low",0.1161,"LL (cold spot)","2019",NA
+"p0",2019,"3276","Kota Depok",1.87088846372306,0.0759,"Low-Low",0.2277,"Tidak signifikan","2019",NA
+"p0",2019,"3277","Kota Cimahi",0.571390989805984,0.1757,"Low-Low",0.32814,"Tidak signifikan","2019",NA
+"p0",2019,"3278","Kota Tasikmalaya",0.323798391677379,0.377,"High-High",0.4510125,"Tidak signifikan","2019",NA
+"p0",2019,"3279","Kota Banjar",0.232897073331141,0.3476,"Low-Low",0.449357142857143,"Tidak signifikan","2019",NA
+"p0",2020,"3201","Bogor",0.182514441881599,0.0285,"Low-Low",0.1773,"LL (cold spot)","2020",NA
+"p0",2020,"3202","Sukabumi",-0.0278653011396378,0.4784,"Low-Low",0.4895,"Tidak signifikan","2020",NA
+"p0",2020,"3203","Cianjur",-0.00504981265450203,0.4861,"High-Low",0.4895,"Tidak signifikan","2020",NA
+"p0",2020,"3204","Bandung",-0.0149987316644585,0.4895,"Low-Low",0.4895,"Tidak signifikan","2020",NA
+"p0",2020,"3205","Garut",0.293935994018645,0.1172,"High-High",0.286875,"Tidak signifikan","2020",NA
+"p0",2020,"3206","Tasikmalaya",0.449832795041926,0.0509,"High-High",0.196328571428571,"Tidak signifikan","2020",NA
+"p0",2020,"3207","Ciamis",-0.213586422606223,0.0394,"Low-High",0.1773,"LH (outlier)","2020",NA
+"p0",2020,"3208","Kuningan",0.967693194094503,0.1253,"High-High",0.286875,"Tidak signifikan","2020",NA
+"p0",2020,"3209","Cirebon",1.1836567613051,0.0057,"High-High",0.0972,"HH (hot spot)","2020",NA
+"p0",2020,"3210","Majalengka",0.90382380391148,0.0072,"High-High",0.0972,"HH (hot spot)","2020",NA
+"p0",2020,"3211","Sumedang",0.407680139325061,0.0591,"High-High",0.1994625,"Tidak signifikan","2020",NA
+"p0",2020,"3212","Indramayu",1.20213487553493,0.0394,"High-High",0.1773,"HH (hot spot)","2020",NA
+"p0",2020,"3213","Subang",0.123200073618018,0.1767,"High-High",0.32814,"Tidak signifikan","2020",NA
+"p0",2020,"3214","Purwakarta",-0.0162530344038138,0.2739,"Low-High",0.389226315789474,"Tidak signifikan","2020",NA
+"p0",2020,"3215","Karawang",0.0195847058279882,0.257,"Low-Low",0.3855,"Tidak signifikan","2020",NA
+"p0",2020,"3216","Bekasi",0.782423568286545,0.1275,"Low-Low",0.286875,"Tidak signifikan","2020",NA
+"p0",2020,"3217","Bandung Barat",-0.299117129351113,0.1823,"High-Low",0.32814,"Tidak signifikan","2020",NA
+"p0",2020,"3218","Pangandaran",0.0413229536360766,0.3947,"High-High",0.449775,"Tidak signifikan","2020",NA
+"p0",2020,"3271","Kota Bogor",0.168845683144744,0.3998,"Low-Low",0.449775,"Tidak signifikan","2020",NA
+"p0",2020,"3272","Kota Sukabumi",0.12741213628568,0.3495,"Low-Low",0.449357142857143,"Tidak signifikan","2020",NA
+"p0",2020,"3273","Kota Bandung",0.538176610765363,0.2424,"Low-Low",0.384988235294118,"Tidak signifikan","2020",NA
+"p0",2020,"3274","Kota Cirebon",0.406029180496992,0.1995,"High-High",0.33665625,"Tidak signifikan","2020",NA
+"p0",2020,"3275","Kota Bekasi",1.83141154274583,0.0136,"Low-Low",0.1224,"LL (cold spot)","2020",NA
+"p0",2020,"3276","Kota Depok",1.88040508118955,0.0759,"Low-Low",0.2277,"Tidak signifikan","2020",NA
+"p0",2020,"3277","Kota Cimahi",0.5652357844985,0.1776,"Low-Low",0.32814,"Tidak signifikan","2020",NA
+"p0",2020,"3278","Kota Tasikmalaya",0.332316701849234,0.3726,"High-High",0.449775,"Tidak signifikan","2020",NA
+"p0",2020,"3279","Kota Banjar",0.247463482468228,0.3476,"Low-Low",0.449357142857143,"Tidak signifikan","2020",NA
+"p0",2021,"3201","Bogor",0.199527066339639,0.0303,"Low-Low",0.153,"LL (cold spot)","2021",NA
+"p0",2021,"3202","Sukabumi",-0.0341787946061014,0.4717,"Low-Low",0.4965,"Tidak signifikan","2021",NA
+"p0",2021,"3203","Cianjur",-0.00264010059768742,0.4848,"High-Low",0.4965,"Tidak signifikan","2021",NA
+"p0",2021,"3204","Bandung",-0.0258777163649014,0.4965,"Low-Low",0.4965,"Tidak signifikan","2021",NA
+"p0",2021,"3205","Garut",0.31980191486921,0.1087,"High-High",0.266809090909091,"Tidak signifikan","2021",NA
+"p0",2021,"3206","Tasikmalaya",0.478784679862111,0.0536,"High-High",0.1879875,"Tidak signifikan","2021",NA
+"p0",2021,"3207","Ciamis",-0.261457149800017,0.034,"Low-High",0.153,"LH (outlier)","2021",NA
+"p0",2021,"3208","Kuningan",0.971875530744986,0.1013,"High-High",0.266809090909091,"Tidak signifikan","2021",NA
+"p0",2021,"3209","Cirebon",1.3034330189321,0.0063,"High-High",0.09585,"HH (hot spot)","2021",NA
+"p0",2021,"3210","Majalengka",0.960592329549315,0.0071,"High-High",0.09585,"HH (hot spot)","2021",NA
+"p0",2021,"3211","Sumedang",0.378927640506393,0.0557,"High-High",0.1879875,"Tidak signifikan","2021",NA
+"p0",2021,"3212","Indramayu",1.197991627794,0.0285,"High-High",0.153,"HH (hot spot)","2021",NA
+"p0",2021,"3213","Subang",0.135079526803211,0.1908,"High-High",0.33665625,"Tidak signifikan","2021",NA
+"p0",2021,"3214","Purwakarta",-0.0164248497086732,0.2396,"Low-High",0.3594,"Tidak signifikan","2021",NA
+"p0",2021,"3215","Karawang",0.00223908665804223,0.2604,"Low-Low",0.370042105263158,"Tidak signifikan","2021",NA
+"p0",2021,"3216","Bekasi",0.791029388439875,0.1286,"Low-Low",0.28935,"Tidak signifikan","2021",NA
+"p0",2021,"3217","Bandung Barat",-0.332780522003124,0.1818,"High-Low",0.33665625,"Tidak signifikan","2021",NA
+"p0",2021,"3218","Pangandaran",0.0498213838416139,0.3975,"High-High",0.449775,"Tidak signifikan","2021",NA
+"p0",2021,"3271","Kota Bogor",0.180130275679601,0.3998,"Low-Low",0.449775,"Tidak signifikan","2021",NA
+"p0",2021,"3272","Kota Sukabumi",0.113326617610333,0.3495,"Low-Low",0.449357142857143,"Tidak signifikan","2021",NA
+"p0",2021,"3273","Kota Bandung",0.591224809785931,0.228,"Low-Low",0.3594,"Tidak signifikan","2021",NA
+"p0",2021,"3274","Kota Cirebon",0.438022035706625,0.1995,"High-High",0.33665625,"Tidak signifikan","2021",NA
+"p0",2021,"3275","Kota Bekasi",1.92167839944514,0.014,"Low-Low",0.126,"LL (cold spot)","2021",NA
+"p0",2021,"3276","Kota Depok",2.00879692108953,0.0734,"Low-Low",0.2202,"Tidak signifikan","2021",NA
+"p0",2021,"3277","Kota Cimahi",0.611919129972788,0.1724,"Low-Low",0.33665625,"Tidak signifikan","2021",NA
+"p0",2021,"3278","Kota Tasikmalaya",0.304650846321638,0.3776,"High-High",0.449775,"Tidak signifikan","2021",NA
+"p0",2021,"3279","Kota Banjar",0.230574576121171,0.3476,"Low-Low",0.449357142857143,"Tidak signifikan","2021",NA
+"p0",2022,"3201","Bogor",0.227601486067939,0.0288,"Low-Low",0.15552,"LL (cold spot)","2022",NA
+"p0",2022,"3202","Sukabumi",-0.0192652487557515,0.4923,"Low-Low",0.4923,"Tidak signifikan","2022",NA
+"p0",2022,"3203","Cianjur",-0.00470879501387528,0.4901,"High-Low",0.4923,"Tidak signifikan","2022",NA
+"p0",2022,"3204","Bandung",-0.0159157926985273,0.4798,"Low-Low",0.4923,"Tidak signifikan","2022",NA
+"p0",2022,"3205","Garut",0.316842410525241,0.1254,"High-High",0.28215,"Tidak signifikan","2022",NA
+"p0",2022,"3206","Tasikmalaya",0.465628315760376,0.0552,"High-High",0.1863,"Tidak signifikan","2022",NA
+"p0",2022,"3207","Ciamis",-0.24883769995301,0.0361,"Low-High",0.16245,"LH (outlier)","2022",NA
+"p0",2022,"3208","Kuningan",1.01718949479234,0.0969,"High-High",0.26163,"Tidak signifikan","2022",NA
+"p0",2022,"3209","Cirebon",1.38452524562928,0.0047,"High-High",0.08775,"HH (hot spot)","2022",NA
+"p0",2022,"3210","Majalengka",0.976224911421606,0.0065,"High-High",0.08775,"HH (hot spot)","2022",NA
+"p0",2022,"3211","Sumedang",0.33812891429855,0.0543,"High-High",0.1863,"Tidak signifikan","2022",NA
+"p0",2022,"3212","Indramayu",1.23582750554938,0.0282,"High-High",0.15552,"HH (hot spot)","2022",NA
+"p0",2022,"3213","Subang",0.136649149675696,0.2001,"High-High",0.33766875,"Tidak signifikan","2022",NA
+"p0",2022,"3214","Purwakarta",0.00480749576272113,0.2716,"High-High",0.385957894736842,"Tidak signifikan","2022",NA
+"p0",2022,"3215","Karawang",0.0238766808455854,0.2674,"Low-Low",0.385957894736842,"Tidak signifikan","2022",NA
+"p0",2022,"3216","Bekasi",0.848116874946996,0.1145,"Low-Low",0.281045454545455,"Tidak signifikan","2022",NA
+"p0",2022,"3217","Bandung Barat",-0.317957767032153,0.1804,"High-Low",0.32472,"Tidak signifikan","2022",NA
+"p0",2022,"3218","Pangandaran",0.04950517986474,0.395,"High-High",0.449775,"Tidak signifikan","2022",NA
+"p0",2022,"3271","Kota Bogor",0.186992184745425,0.3998,"Low-Low",0.449775,"Tidak signifikan","2022",NA
+"p0",2022,"3272","Kota Sukabumi",0.108493769308706,0.3495,"Low-Low",0.449357142857143,"Tidak signifikan","2022",NA
+"p0",2022,"3273","Kota Bandung",0.61784498607912,0.2164,"Low-Low",0.343694117647059,"Tidak signifikan","2022",NA
+"p0",2022,"3274","Kota Cirebon",0.509481337647619,0.1616,"High-High",0.316092857142857,"Tidak signifikan","2022",NA
+"p0",2022,"3275","Kota Bekasi",1.96030298713238,0.0131,"Low-Low",0.1179,"LL (cold spot)","2022",NA
+"p0",2022,"3276","Kota Depok",2.05260995151609,0.069,"Low-Low",0.207,"Tidak signifikan","2022",NA
+"p0",2022,"3277","Kota Cimahi",0.629485455075843,0.1639,"Low-Low",0.316092857142857,"Tidak signifikan","2022",NA
+"p0",2022,"3278","Kota Tasikmalaya",0.302262438573479,0.3769,"High-High",0.449775,"Tidak signifikan","2022",NA
+"p0",2022,"3279","Kota Banjar",0.234017351784194,0.3476,"Low-Low",0.449357142857143,"Tidak signifikan","2022",NA
+"p0",2023,"3201","Bogor",0.226492966026915,0.0346,"Low-Low",0.18684,"LL (cold spot)","2023",NA
+"p0",2023,"3202","Sukabumi",-0.0259562151431677,0.4815,"Low-Low",0.4956,"Tidak signifikan","2023",NA
+"p0",2023,"3203","Cianjur",0.0182830098031737,0.4588,"High-Low",0.495504,"Tidak signifikan","2023",NA
+"p0",2023,"3204","Bandung",-0.0284795185425337,0.4956,"Low-Low",0.4956,"Tidak signifikan","2023",NA
+"p0",2023,"3205","Garut",0.304551204680072,0.125,"High-High",0.28125,"Tidak signifikan","2023",NA
+"p0",2023,"3206","Tasikmalaya",0.468462123809534,0.0639,"High-High",0.1917,"Tidak signifikan","2023",NA
+"p0",2023,"3207","Ciamis",-0.204941246521706,0.0418,"Low-High",0.1881,"LH (outlier)","2023",NA
+"p0",2023,"3208","Kuningan",1.0108253001624,0.1001,"High-High",0.27027,"Tidak signifikan","2023",NA
+"p0",2023,"3209","Cirebon",1.30652382329138,0.0051,"High-High",0.0891,"HH (hot spot)","2023",NA
+"p0",2023,"3210","Majalengka",0.945854152940684,0.0066,"High-High",0.0891,"HH (hot spot)","2023",NA
+"p0",2023,"3211","Sumedang",0.293317322522364,0.0488,"High-High",0.188228571428571,"HH (hot spot)","2023",NA
+"p0",2023,"3212","Indramayu",1.23088483286455,0.029,"High-High",0.18684,"HH (hot spot)","2023",NA
+"p0",2023,"3213","Subang",0.184518058109678,0.1851,"High-High",0.3447,"Tidak signifikan","2023",NA
+"p0",2023,"3214","Purwakarta",0.0371367339020416,0.2298,"High-High",0.3447,"Tidak signifikan","2023",NA
+"p0",2023,"3215","Karawang",0.0281068729693157,0.3085,"Low-Low",0.433575,"Tidak signifikan","2023",NA
+"p0",2023,"3216","Bekasi",0.830673045196057,0.1105,"Low-Low",0.271227272727273,"Tidak signifikan","2023",NA
+"p0",2023,"3217","Bandung Barat",-0.330943355262663,0.2062,"High-Low",0.3447,"Tidak signifikan","2023",NA
+"p0",2023,"3218","Pangandaran",0.0784845009689247,0.3724,"High-High",0.433575,"Tidak signifikan","2023",NA
+"p0",2023,"3271","Kota Bogor",0.198208752457242,0.3598,"Low-Low",0.433575,"Tidak signifikan","2023",NA
+"p0",2023,"3272","Kota Sukabumi",0.114545905957892,0.3495,"Low-Low",0.433575,"Tidak signifikan","2023",NA
+"p0",2023,"3273","Kota Bandung",0.601627986711277,0.2196,"Low-Low",0.3447,"Tidak signifikan","2023",NA
+"p0",2023,"3274","Kota Cirebon",0.431364888495754,0.1995,"High-High",0.3447,"Tidak signifikan","2023",NA
+"p0",2023,"3275","Kota Bekasi",1.96184651332258,0.0139,"Low-Low",0.1251,"LL (cold spot)","2023",NA
+"p0",2023,"3276","Kota Depok",2.09568627050568,0.0634,"Low-Low",0.1917,"Tidak signifikan","2023",NA
+"p0",2023,"3277","Kota Cimahi",0.620813015295357,0.1775,"Low-Low",0.3447,"Tidak signifikan","2023",NA
+"p0",2023,"3278","Kota Tasikmalaya",0.327615800725054,0.3539,"High-High",0.433575,"Tidak signifikan","2023",NA
+"p0",2023,"3279","Kota Banjar",0.223605538615647,0.3854,"Low-Low",0.433575,"Tidak signifikan","2023",NA
+"p0",2024,"3201","Bogor",0.234782214567375,0.0393,"Low-Low",0.194785714285714,"LL (cold spot)","2024",NA
+"p0",2024,"3202","Sukabumi",-0.0195773686203584,0.4947,"Low-Low",0.4947,"Tidak signifikan","2024",NA
+"p0",2024,"3203","Cianjur",0.031640788913858,0.4447,"High-Low",0.480276,"Tidak signifikan","2024",NA
+"p0",2024,"3204","Bandung",-0.0408556164364677,0.4863,"Low-Low",0.4947,"Tidak signifikan","2024",NA
+"p0",2024,"3205","Garut",0.31598417581325,0.1271,"High-High",0.285975,"Tidak signifikan","2024",NA
+"p0",2024,"3206","Tasikmalaya",0.47849084659326,0.0717,"High-High",0.2151,"Tidak signifikan","2024",NA
+"p0",2024,"3207","Ciamis",-0.162438610547801,0.0505,"Low-High",0.194785714285714,"Tidak signifikan","2024",NA
+"p0",2024,"3208","Kuningan",0.98553007297285,0.1041,"High-High",0.2808,"Tidak signifikan","2024",NA
+"p0",2024,"3209","Cirebon",1.28085697226271,0.0054,"High-High",0.09045,"HH (hot spot)","2024",NA
+"p0",2024,"3210","Majalengka",0.896441871214626,0.0067,"High-High",0.09045,"HH (hot spot)","2024",NA
+"p0",2024,"3211","Sumedang",0.274621574874297,0.0475,"High-High",0.194785714285714,"HH (hot spot)","2024",NA
+"p0",2024,"3212","Indramayu",1.21033115579579,0.0304,"High-High",0.194785714285714,"HH (hot spot)","2024",NA
+"p0",2024,"3213","Subang",0.214552754355928,0.1739,"High-High",0.3252,"Tidak signifikan","2024",NA
+"p0",2024,"3214","Purwakarta",0.0580621767870014,0.2021,"High-High",0.3252,"Tidak signifikan","2024",NA
+"p0",2024,"3215","Karawang",0.0131909191859675,0.3233,"Low-Low",0.422373913043478,"Tidak signifikan","2024",NA
+"p0",2024,"3216","Bekasi",0.812654707267897,0.1144,"Low-Low",0.2808,"Tidak signifikan","2024",NA
+"p0",2024,"3217","Bandung Barat",-0.341837450818989,0.2168,"High-Low",0.3252,"Tidak signifikan","2024",NA
+"p0",2024,"3218","Pangandaran",0.0866272974897397,0.3519,"High-High",0.422373913043478,"Tidak signifikan","2024",NA
+"p0",2024,"3271","Kota Bogor",0.211938539636496,0.3598,"Low-Low",0.422373913043478,"Tidak signifikan","2024",NA
+"p0",2024,"3272","Kota Sukabumi",0.137982799987719,0.3495,"Low-Low",0.422373913043478,"Tidak signifikan","2024",NA
+"p0",2024,"3273","Kota Bandung",0.608075408690363,0.2166,"Low-Low",0.3252,"Tidak signifikan","2024",NA
+"p0",2024,"3274","Kota Cirebon",0.444426554163809,0.1616,"High-High",0.3252,"Tidak signifikan","2024",NA
+"p0",2024,"3275","Kota Bekasi",1.94703144806734,0.0141,"Low-Low",0.1269,"LL (cold spot)","2024",NA
+"p0",2024,"3276","Kota Depok",2.08699501281521,0.0634,"Low-Low",0.213975,"Tidak signifikan","2024",NA
+"p0",2024,"3277","Kota Cimahi",0.624782697056669,0.1852,"Low-Low",0.3252,"Tidak signifikan","2024",NA
+"p0",2024,"3278","Kota Tasikmalaya",0.363389735844422,0.333,"High-High",0.422373913043478,"Tidak signifikan","2024",NA
+"p0",2024,"3279","Kota Banjar",0.200082461806586,0.4238,"Low-Low",0.476775,"Tidak signifikan","2024",NA
+"p0",2025,"3201","Bogor",0.362425802433323,0.0311,"Low-Low",0.13995,"LL (cold spot)","2025",NA
+"p0",2025,"3202","Sukabumi",-0.0126959027064598,0.4907,"Low-Low",0.4907,"Tidak signifikan","2025",NA
+"p0",2025,"3203","Cianjur",0.0164283988096387,0.4608,"High-Low",0.481015384615385,"Tidak signifikan","2025",NA
+"p0",2025,"3204","Bandung",-0.0713100827451346,0.4296,"Low-High",0.481015384615385,"Tidak signifikan","2025",NA
+"p0",2025,"3205","Garut",0.426537485183053,0.0868,"High-High",0.216981818181818,"Tidak signifikan","2025",NA
+"p0",2025,"3206","Tasikmalaya",0.636477466547242,0.0514,"High-High",0.1665,"Tidak signifikan","2025",NA
+"p0",2025,"3207","Ciamis",-0.114865444274535,0.0442,"Low-High",0.1665,"LH (outlier)","2025",NA
+"p0",2025,"3208","Kuningan",0.860991292210092,0.1062,"High-High",0.23895,"Tidak signifikan","2025",NA
+"p0",2025,"3209","Cirebon",1.13248468659055,0.0088,"High-High",0.0963,"HH (hot spot)","2025",NA
+"p0",2025,"3210","Majalengka",0.92539500575035,0.006,"High-High",0.0963,"HH (hot spot)","2025",NA
+"p0",2025,"3211","Sumedang",0.355402600397252,0.0294,"High-High",0.13995,"HH (hot spot)","2025",NA
+"p0",2025,"3212","Indramayu",1.16622532098769,0.0274,"High-High",0.13995,"HH (hot spot)","2025",NA
+"p0",2025,"3213","Subang",0.231612625413223,0.1916,"High-High",0.357035294117647,"Tidak signifikan","2025",NA
+"p0",2025,"3214","Purwakarta",0.0390579847803441,0.2237,"High-High",0.357035294117647,"Tidak signifikan","2025",NA
+"p0",2025,"3215","Karawang",0.0570185246198265,0.2861,"Low-Low",0.367842857142857,"Tidak signifikan","2025",NA
+"p0",2025,"3216","Bekasi",0.983314343296913,0.0884,"Low-Low",0.216981818181818,"Tidak signifikan","2025",NA
+"p0",2025,"3217","Bandung Barat",-0.291859490416015,0.2477,"High-Low",0.364784210526316,"Tidak signifikan","2025",NA
+"p0",2025,"3218","Pangandaran",0.0775665372718272,0.2728,"High-High",0.367842857142857,"Tidak signifikan","2025",NA
+"p0",2025,"3271","Kota Bogor",0.378515806589659,0.3189,"Low-Low",0.391377272727273,"Tidak signifikan","2025",NA
+"p0",2025,"3272","Kota Sukabumi",0.137028191280065,0.3836,"Low-Low",0.450313043478261,"Tidak signifikan","2025",NA
+"p0",2025,"3273","Kota Bandung",0.565701081098602,0.2248,"Low-Low",0.357035294117647,"Tidak signifikan","2025",NA
+"p0",2025,"3274","Kota Cirebon",0.465981028563832,0.1995,"High-High",0.357035294117647,"Tidak signifikan","2025",NA
+"p0",2025,"3275","Kota Bekasi",1.98488702193421,0.0107,"Low-Low",0.0963,"LL (cold spot)","2025",NA
+"p0",2025,"3276","Kota Depok",2.18308330355242,0.0555,"Low-Low",0.1665,"Tidak signifikan","2025",NA
+"p0",2025,"3277","Kota Cimahi",0.582425305970722,0.1969,"Low-Low",0.357035294117647,"Tidak signifikan","2025",NA
+"p0",2025,"3278","Kota Tasikmalaya",0.579269280904695,0.2567,"High-High",0.364784210526316,"Tidak signifikan","2025",NA
+"p0",2025,"3279","Kota Banjar",0.125722999307004,0.4632,"Low-Low",0.481015384615385,"Tidak signifikan","2025",NA
+"p0",2026,"3201","Bogor",0.401313946912579,0.0273,"Low-Low",0.12285,"LL (cold spot)","2026",NA
+"p0",2026,"3202","Sukabumi",-0.0328747764784617,0.4954,"Low-Low",0.4954,"Tidak signifikan","2026",NA
+"p0",2026,"3203","Cianjur",0.00861525516871554,0.4714,"High-Low",0.489530769230769,"Tidak signifikan","2026",NA
+"p0",2026,"3204","Bandung",-0.0820124044192135,0.4131,"Low-High",0.4647375,"Tidak signifikan","2026",NA
+"p0",2026,"3205","Garut",0.426875718411143,0.0908,"High-High",0.222872727272727,"Tidak signifikan","2026",NA
+"p0",2026,"3206","Tasikmalaya",0.584497173196663,0.0537,"High-High",0.1671,"Tidak signifikan","2026",NA
+"p0",2026,"3207","Ciamis",-0.022310311880573,0.0505,"Low-High",0.1671,"Tidak signifikan","2026",NA
+"p0",2026,"3208","Kuningan",0.914166153468949,0.1007,"High-High",0.226575,"Tidak signifikan","2026",NA
+"p0",2026,"3209","Cirebon",1.03419037261551,0.0068,"High-High",0.09,"HH (hot spot)","2026",NA
+"p0",2026,"3210","Majalengka",0.993817453775506,0.0051,"High-High",0.09,"HH (hot spot)","2026",NA
+"p0",2026,"3211","Sumedang",0.357801217535207,0.0234,"High-High",0.12285,"HH (hot spot)","2026",NA
+"p0",2026,"3212","Indramayu",1.3024583388783,0.026,"High-High",0.12285,"HH (hot spot)","2026",NA
+"p0",2026,"3213","Subang",0.285490400290959,0.1556,"High-High",0.323169230769231,"Tidak signifikan","2026",NA
+"p0",2026,"3214","Purwakarta",0.0671114265498185,0.2163,"High-High",0.36693,"Tidak signifikan","2026",NA
+"p0",2026,"3215","Karawang",0.0344665633732297,0.2984,"Low-Low",0.383657142857143,"Tidak signifikan","2026",NA
+"p0",2026,"3216","Bekasi",0.973427706286327,0.0879,"Low-Low",0.222872727272727,"Tidak signifikan","2026",NA
+"p0",2026,"3217","Bandung Barat",-0.261604617154684,0.27,"High-Low",0.36693,"Tidak signifikan","2026",NA
+"p0",2026,"3218","Pangandaran",0.137581049057825,0.2718,"High-High",0.36693,"Tidak signifikan","2026",NA
+"p0",2026,"3271","Kota Bogor",0.442326348754515,0.3189,"Low-Low",0.391377272727273,"Tidak signifikan","2026",NA
+"p0",2026,"3272","Kota Sukabumi",0.0808567479282399,0.3836,"Low-Low",0.450313043478261,"Tidak signifikan","2026",NA
+"p0",2026,"3273","Kota Bandung",0.528167422529515,0.2331,"Low-Low",0.36693,"Tidak signifikan","2026",NA
+"p0",2026,"3274","Kota Cirebon",0.292421137047619,0.2379,"High-High",0.36693,"Tidak signifikan","2026",NA
+"p0",2026,"3275","Kota Bekasi",2.06050262818998,0.01,"Low-Low",0.09,"LL (cold spot)","2026",NA
+"p0",2026,"3276","Kota Depok",2.34197862050823,0.0557,"Low-Low",0.1671,"Tidak signifikan","2026",NA
+"p0",2026,"3277","Kota Cimahi",0.546894325575603,0.2002,"Low-Low",0.36693,"Tidak signifikan","2026",NA
+"p0",2026,"3278","Kota Tasikmalaya",0.464556400189125,0.2651,"High-High",0.36693,"Tidak signifikan","2026",NA
+"p0",2026,"3279","Kota Banjar",0.0247978151335121,0.4632,"Low-Low",0.489530769230769,"Tidak signifikan","2026",NA
+"pdrb_kapita",2020,"3201","Bogor",0.127175568479195,0.0958,"High-High",0.208938461538462,"Tidak signifikan","2020",NA
+"pdrb_kapita",2020,"3202","Sukabumi",0.227375076705533,0.3056,"Low-Low",0.4113,"Tidak signifikan","2020",NA
+"pdrb_kapita",2020,"3203","Cianjur",0.225572257805221,0.3145,"Low-High",0.4113,"Tidak signifikan","2020",NA
+"pdrb_kapita",2020,"3204","Bandung",0.019409545381493,0.4062,"Low-High",0.43902,"Tidak signifikan","2020",NA
+"pdrb_kapita",2020,"3205","Garut",0.709688475304407,0.0247,"Low-Low",0.208938461538462,"LL (cold spot)","2020",NA
+"pdrb_kapita",2020,"3206","Tasikmalaya",0.700324011607904,0.0456,"Low-Low",0.208938461538462,"LL (cold spot)","2020",NA
+"pdrb_kapita",2020,"3207","Ciamis",0.466983354577914,0.0131,"Low-Low",0.208938461538462,"LL (cold spot)","2020",NA
+"pdrb_kapita",2020,"3208","Kuningan",0.790070870299302,0.0575,"Low-Low",0.208938461538462,"Tidak signifikan","2020",NA
+"pdrb_kapita",2020,"3209","Cirebon",-0.0260121179442002,0.4782,"Low-High",0.496592307692308,"Tidak signifikan","2020",NA
+"pdrb_kapita",2020,"3210","Majalengka",0.488758771611644,0.0236,"Low-Low",0.208938461538462,"LL (cold spot)","2020",NA
+"pdrb_kapita",2020,"3211","Sumedang",0.18536598080449,0.0905,"Low-Low",0.208938461538462,"Tidak signifikan","2020",NA
+"pdrb_kapita",2020,"3212","Indramayu",-0.347100415479128,0.0896,"High-Low",0.208938461538462,"Tidak signifikan","2020",NA
+"pdrb_kapita",2020,"3213","Subang",-0.238719320709467,0.1972,"Low-High",0.317964705882353,"Tidak signifikan","2020",NA
+"pdrb_kapita",2020,"3214","Purwakarta",-0.102024589966067,0.4973,"High-High",0.4973,"Tidak signifikan","2020",NA
+"pdrb_kapita",2020,"3215","Karawang",1.38595085659506,0.0581,"High-High",0.208938461538462,"Tidak signifikan","2020",NA
+"pdrb_kapita",2020,"3216","Bekasi",1.65313646179058,0.0689,"High-High",0.208938461538462,"Tidak signifikan","2020",NA
+"pdrb_kapita",2020,"3217","Bandung Barat",-0.254958699663981,0.2002,"Low-High",0.317964705882353,"Tidak signifikan","2020",NA
+"pdrb_kapita",2020,"3218","Pangandaran",0.517294621166043,0.0733,"Low-Low",0.208938461538462,"Tidak signifikan","2020",NA
+"pdrb_kapita",2020,"3271","Kota Bogor",0.116431435977974,0.3199,"High-High",0.4113,"Tidak signifikan","2020",NA
+"pdrb_kapita",2020,"3272","Kota Sukabumi",-0.00248873259296458,0.2646,"High-Low",0.3969,"Tidak signifikan","2020",NA
+"pdrb_kapita",2020,"3273","Kota Bandung",0.0136056894974353,0.4065,"High-High",0.43902,"Tidak signifikan","2020",NA
+"pdrb_kapita",2020,"3274","Kota Cirebon",-1.32834826477844,0.1128,"High-Low",0.217542857142857,"Tidak signifikan","2020",NA
+"pdrb_kapita",2020,"3275","Kota Bekasi",0.114731216758617,0.1006,"High-High",0.208938461538462,"Tidak signifikan","2020",NA
+"pdrb_kapita",2020,"3276","Kota Depok",-0.0194725521443172,0.3672,"Low-High",0.43902,"Tidak signifikan","2020",NA
+"pdrb_kapita",2020,"3277","Kota Cimahi",0.398143503339409,0.1955,"High-High",0.317964705882353,"Tidak signifikan","2020",NA
+"pdrb_kapita",2020,"3278","Kota Tasikmalaya",0.230574485261128,0.074,"Low-Low",0.208938461538462,"Tidak signifikan","2020",NA
+"pdrb_kapita",2020,"3279","Kota Banjar",0.48762916106352,0.3846,"Low-Low",0.43902,"Tidak signifikan","2020",NA
+"pdrb_kapita",2021,"3201","Bogor",0.12673989932254,0.0943,"High-High",0.195853846153846,"Tidak signifikan","2021",NA
+"pdrb_kapita",2021,"3202","Sukabumi",0.225634350143445,0.3048,"Low-Low",0.4113,"Tidak signifikan","2021",NA
+"pdrb_kapita",2021,"3203","Cianjur",0.226117551471435,0.3148,"Low-High",0.4113,"Tidak signifikan","2021",NA
+"pdrb_kapita",2021,"3204","Bandung",0.0194137531546668,0.4047,"Low-High",0.437076,"Tidak signifikan","2021",NA
+"pdrb_kapita",2021,"3205","Garut",0.699378626464986,0.027,"Low-Low",0.195853846153846,"LL (cold spot)","2021",NA
+"pdrb_kapita",2021,"3206","Tasikmalaya",0.683230047512038,0.0492,"Low-Low",0.195853846153846,"LL (cold spot)","2021",NA
+"pdrb_kapita",2021,"3207","Ciamis",0.448772750629685,0.0138,"Low-Low",0.195853846153846,"LL (cold spot)","2021",NA
+"pdrb_kapita",2021,"3208","Kuningan",0.77730350624334,0.0589,"Low-Low",0.195853846153846,"Tidak signifikan","2021",NA
+"pdrb_kapita",2021,"3209","Cirebon",-0.0197314774645309,0.485,"Low-High",0.4957,"Tidak signifikan","2021",NA
+"pdrb_kapita",2021,"3210","Majalengka",0.474517497176155,0.0224,"Low-Low",0.195853846153846,"LL (cold spot)","2021",NA
+"pdrb_kapita",2021,"3211","Sumedang",0.187725563839865,0.0872,"Low-Low",0.195853846153846,"Tidak signifikan","2021",NA
+"pdrb_kapita",2021,"3212","Indramayu",-0.31324616616731,0.0849,"High-Low",0.195853846153846,"Tidak signifikan","2021",NA
+"pdrb_kapita",2021,"3213","Subang",-0.248259193253198,0.2002,"Low-High",0.321141176470588,"Tidak signifikan","2021",NA
+"pdrb_kapita",2021,"3214","Purwakarta",-0.102485267230145,0.4957,"High-High",0.4957,"Tidak signifikan","2021",NA
+"pdrb_kapita",2021,"3215","Karawang",1.38536356728135,0.0595,"High-High",0.195853846153846,"Tidak signifikan","2021",NA
+"pdrb_kapita",2021,"3216","Bekasi",1.66530989406246,0.0674,"High-High",0.195853846153846,"Tidak signifikan","2021",NA
+"pdrb_kapita",2021,"3217","Bandung Barat",-0.254589100625555,0.2022,"Low-High",0.321141176470588,"Tidak signifikan","2021",NA
+"pdrb_kapita",2021,"3218","Pangandaran",0.49791578218024,0.0791,"Low-Low",0.195853846153846,"Tidak signifikan","2021",NA
+"pdrb_kapita",2021,"3271","Kota Bogor",0.1174700919423,0.3199,"High-High",0.4113,"Tidak signifikan","2021",NA
+"pdrb_kapita",2021,"3272","Kota Sukabumi",-0.00171755380272294,0.2646,"High-Low",0.3969,"Tidak signifikan","2021",NA
+"pdrb_kapita",2021,"3273","Kota Bandung",0.0204925026819581,0.4041,"High-High",0.437076,"Tidak signifikan","2021",NA
+"pdrb_kapita",2021,"3274","Kota Cirebon",-1.35157284349406,0.0736,"High-Low",0.195853846153846,"Tidak signifikan","2021",NA
+"pdrb_kapita",2021,"3275","Kota Bekasi",0.110318328501537,0.1021,"High-High",0.196907142857143,"Tidak signifikan","2021",NA
+"pdrb_kapita",2021,"3276","Kota Depok",-0.019680173467651,0.3672,"Low-High",0.437076,"Tidak signifikan","2021",NA
+"pdrb_kapita",2021,"3277","Kota Cimahi",0.404899097075097,0.1949,"High-High",0.321141176470588,"Tidak signifikan","2021",NA
+"pdrb_kapita",2021,"3278","Kota Tasikmalaya",0.226843454594302,0.081,"Low-Low",0.195853846153846,"Tidak signifikan","2021",NA
+"pdrb_kapita",2021,"3279","Kota Banjar",0.472008177205409,0.3846,"Low-Low",0.437076,"Tidak signifikan","2021",NA
+"pdrb_kapita",2022,"3201","Bogor",0.126437368939298,0.0939,"High-High",0.195023076923077,"Tidak signifikan","2022",NA
+"pdrb_kapita",2022,"3202","Sukabumi",0.225042576526772,0.3038,"Low-Low",0.4113,"Tidak signifikan","2022",NA
+"pdrb_kapita",2022,"3203","Cianjur",0.22531785178049,0.3159,"Low-High",0.4113,"Tidak signifikan","2022",NA
+"pdrb_kapita",2022,"3204","Bandung",0.0183832850608029,0.4057,"Low-High",0.438156,"Tidak signifikan","2022",NA
+"pdrb_kapita",2022,"3205","Garut",0.692211920978099,0.0293,"Low-Low",0.1935,"LL (cold spot)","2022",NA
+"pdrb_kapita",2022,"3206","Tasikmalaya",0.673302757395832,0.0521,"Low-Low",0.1935,"Tidak signifikan","2022",NA
+"pdrb_kapita",2022,"3207","Ciamis",0.439399920743306,0.0153,"Low-Low",0.1935,"LL (cold spot)","2022",NA
+"pdrb_kapita",2022,"3208","Kuningan",0.762588616685309,0.0617,"Low-Low",0.1935,"Tidak signifikan","2022",NA
+"pdrb_kapita",2022,"3209","Cirebon",-0.020143986499609,0.485,"Low-High",0.4968,"Tidak signifikan","2022",NA
+"pdrb_kapita",2022,"3210","Majalengka",0.457343276165707,0.0213,"Low-Low",0.1935,"LL (cold spot)","2022",NA
+"pdrb_kapita",2022,"3211","Sumedang",0.185648781246078,0.0854,"Low-Low",0.1935,"Tidak signifikan","2022",NA
+"pdrb_kapita",2022,"3212","Indramayu",-0.283568507036776,0.086,"High-Low",0.1935,"Tidak signifikan","2022",NA
+"pdrb_kapita",2022,"3213","Subang",-0.249655925671886,0.2025,"Low-High",0.321617647058824,"Tidak signifikan","2022",NA
+"pdrb_kapita",2022,"3214","Purwakarta",-0.100646132207308,0.4968,"High-High",0.4968,"Tidak signifikan","2022",NA
+"pdrb_kapita",2022,"3215","Karawang",1.38564557367084,0.0604,"High-High",0.1935,"Tidak signifikan","2022",NA
+"pdrb_kapita",2022,"3216","Bekasi",1.66734950178586,0.0674,"High-High",0.1935,"Tidak signifikan","2022",NA
+"pdrb_kapita",2022,"3217","Bandung Barat",-0.255150288538245,0.2023,"Low-High",0.321617647058824,"Tidak signifikan","2022",NA
+"pdrb_kapita",2022,"3218","Pangandaran",0.4882717438189,0.0791,"Low-Low",0.1935,"Tidak signifikan","2022",NA
+"pdrb_kapita",2022,"3271","Kota Bogor",0.1201334109932,0.3199,"High-High",0.4113,"Tidak signifikan","2022",NA
+"pdrb_kapita",2022,"3272","Kota Sukabumi",0.000157075582950705,0.2652,"Low-Low",0.3978,"Tidak signifikan","2022",NA
+"pdrb_kapita",2022,"3273","Kota Bandung",0.031954985427128,0.4006,"High-High",0.438156,"Tidak signifikan","2022",NA
+"pdrb_kapita",2022,"3274","Kota Cirebon",-1.37794987716684,0.0736,"High-Low",0.1935,"Tidak signifikan","2022",NA
+"pdrb_kapita",2022,"3275","Kota Bekasi",0.106866134566946,0.1025,"High-High",0.197678571428571,"Tidak signifikan","2022",NA
+"pdrb_kapita",2022,"3276","Kota Depok",-0.0205153530618939,0.3672,"Low-High",0.438156,"Tidak signifikan","2022",NA
+"pdrb_kapita",2022,"3277","Kota Cimahi",0.411887362617022,0.1924,"High-High",0.321617647058824,"Tidak signifikan","2022",NA
+"pdrb_kapita",2022,"3278","Kota Tasikmalaya",0.229428226433773,0.081,"Low-Low",0.1935,"Tidak signifikan","2022",NA
+"pdrb_kapita",2022,"3279","Kota Banjar",0.473788217032066,0.3846,"Low-Low",0.438156,"Tidak signifikan","2022",NA
+"pdrb_kapita",2023,"3201","Bogor",0.122607673437238,0.0956,"High-High",0.198553846153846,"Tidak signifikan","2023",NA
+"pdrb_kapita",2023,"3202","Sukabumi",0.228774340323512,0.3008,"Low-Low",0.4113,"Tidak signifikan","2023",NA
+"pdrb_kapita",2023,"3203","Cianjur",0.233627088053584,0.3082,"Low-Low",0.4113,"Tidak signifikan","2023",NA
+"pdrb_kapita",2023,"3204","Bandung",0.0196147246046831,0.4008,"Low-High",0.43848,"Tidak signifikan","2023",NA
+"pdrb_kapita",2023,"3205","Garut",0.696554077899604,0.0305,"Low-Low",0.198553846153846,"LL (cold spot)","2023",NA
+"pdrb_kapita",2023,"3206","Tasikmalaya",0.669083803921948,0.0541,"Low-Low",0.198553846153846,"Tidak signifikan","2023",NA
+"pdrb_kapita",2023,"3207","Ciamis",0.434668963385154,0.0162,"Low-Low",0.198553846153846,"LL (cold spot)","2023",NA
+"pdrb_kapita",2023,"3208","Kuningan",0.757641425045454,0.0632,"Low-Low",0.198553846153846,"Tidak signifikan","2023",NA
+"pdrb_kapita",2023,"3209","Cirebon",-0.0447403352703673,0.4655,"Low-High",0.483403846153846,"Tidak signifikan","2023",NA
+"pdrb_kapita",2023,"3210","Majalengka",0.438979255091919,0.0232,"Low-Low",0.198553846153846,"LL (cold spot)","2023",NA
+"pdrb_kapita",2023,"3211","Sumedang",0.18106020184538,0.0917,"Low-Low",0.198553846153846,"Tidak signifikan","2023",NA
+"pdrb_kapita",2023,"3212","Indramayu",-0.33578537590574,0.0872,"High-Low",0.198553846153846,"Tidak signifikan","2023",NA
+"pdrb_kapita",2023,"3213","Subang",-0.257798831271744,0.1975,"Low-High",0.327176470588235,"Tidak signifikan","2023",NA
+"pdrb_kapita",2023,"3214","Purwakarta",-0.105581337396672,0.4918,"High-High",0.4918,"Tidak signifikan","2023",NA
+"pdrb_kapita",2023,"3215","Karawang",1.36824826789936,0.0614,"High-High",0.198553846153846,"Tidak signifikan","2023",NA
+"pdrb_kapita",2023,"3216","Bekasi",1.65658508258513,0.0677,"High-High",0.198553846153846,"Tidak signifikan","2023",NA
+"pdrb_kapita",2023,"3217","Bandung Barat",-0.254667473513223,0.206,"Low-High",0.327176470588235,"Tidak signifikan","2023",NA
+"pdrb_kapita",2023,"3218","Pangandaran",0.481040789944611,0.0791,"Low-Low",0.198553846153846,"Tidak signifikan","2023",NA
+"pdrb_kapita",2023,"3271","Kota Bogor",0.117293987463482,0.3199,"High-High",0.4113,"Tidak signifikan","2023",NA
+"pdrb_kapita",2023,"3272","Kota Sukabumi",0.00723167553440044,0.3028,"Low-Low",0.4113,"Tidak signifikan","2023",NA
+"pdrb_kapita",2023,"3273","Kota Bandung",0.0160576278094092,0.406,"High-High",0.43848,"Tidak signifikan","2023",NA
+"pdrb_kapita",2023,"3274","Kota Cirebon",-1.38731381664094,0.0736,"High-Low",0.198553846153846,"Tidak signifikan","2023",NA
+"pdrb_kapita",2023,"3275","Kota Bekasi",0.10705802809937,0.104,"High-High",0.200571428571429,"Tidak signifikan","2023",NA
+"pdrb_kapita",2023,"3276","Kota Depok",-0.0227028959631503,0.3672,"Low-High",0.43848,"Tidak signifikan","2023",NA
+"pdrb_kapita",2023,"3277","Kota Cimahi",0.40303712478647,0.1956,"High-High",0.327176470588235,"Tidak signifikan","2023",NA
+"pdrb_kapita",2023,"3278","Kota Tasikmalaya",0.221365505207134,0.081,"Low-Low",0.198553846153846,"Tidak signifikan","2023",NA
+"pdrb_kapita",2023,"3279","Kota Banjar",0.47728479692656,0.3846,"Low-Low",0.43848,"Tidak signifikan","2023",NA
+"pdrb_kapita",2024,"3201","Bogor",0.125486530552146,0.0948,"High-High",0.196714285714286,"Tidak signifikan","2024",NA
+"pdrb_kapita",2024,"3202","Sukabumi",0.229261845780173,0.2998,"Low-Low",0.4113,"Tidak signifikan","2024",NA
+"pdrb_kapita",2024,"3203","Cianjur",0.237964125183212,0.3063,"Low-Low",0.4113,"Tidak signifikan","2024",NA
+"pdrb_kapita",2024,"3204","Bandung",0.0199918450025892,0.3971,"Low-High",0.438372,"Tidak signifikan","2024",NA
+"pdrb_kapita",2024,"3205","Garut",0.702567330610771,0.0302,"Low-Low",0.196714285714286,"LL (cold spot)","2024",NA
+"pdrb_kapita",2024,"3206","Tasikmalaya",0.670215944490552,0.0551,"Low-Low",0.196714285714286,"Tidak signifikan","2024",NA
+"pdrb_kapita",2024,"3207","Ciamis",0.428126127345575,0.0171,"Low-Low",0.196714285714286,"LL (cold spot)","2024",NA
+"pdrb_kapita",2024,"3208","Kuningan",0.740584185564588,0.0702,"Low-Low",0.196714285714286,"Tidak signifikan","2024",NA
+"pdrb_kapita",2024,"3209","Cirebon",-0.0412704353287576,0.4677,"Low-High",0.485688461538462,"Tidak signifikan","2024",NA
+"pdrb_kapita",2024,"3210","Majalengka",0.428619337223823,0.0217,"Low-Low",0.196714285714286,"LL (cold spot)","2024",NA
+"pdrb_kapita",2024,"3211","Sumedang",0.191059801134908,0.0873,"Low-Low",0.196714285714286,"Tidak signifikan","2024",NA
+"pdrb_kapita",2024,"3212","Indramayu",-0.29950731801419,0.0889,"High-Low",0.196714285714286,"Tidak signifikan","2024",NA
+"pdrb_kapita",2024,"3213","Subang",-0.248572863725615,0.2075,"Low-High",0.329558823529412,"Tidak signifikan","2024",NA
+"pdrb_kapita",2024,"3214","Purwakarta",-0.109590524249103,0.4892,"High-High",0.4892,"Tidak signifikan","2024",NA
+"pdrb_kapita",2024,"3215","Karawang",1.36212872791149,0.0621,"High-High",0.196714285714286,"Tidak signifikan","2024",NA
+"pdrb_kapita",2024,"3216","Bekasi",1.66659789658667,0.0673,"High-High",0.196714285714286,"Tidak signifikan","2024",NA
+"pdrb_kapita",2024,"3217","Bandung Barat",-0.258350570323548,0.206,"Low-High",0.329558823529412,"Tidak signifikan","2024",NA
+"pdrb_kapita",2024,"3218","Pangandaran",0.475045087956031,0.0791,"Low-Low",0.196714285714286,"Tidak signifikan","2024",NA
+"pdrb_kapita",2024,"3271","Kota Bogor",0.121981213288958,0.3199,"High-High",0.4113,"Tidak signifikan","2024",NA
+"pdrb_kapita",2024,"3272","Kota Sukabumi",0.0113773828613932,0.3028,"Low-Low",0.4113,"Tidak signifikan","2024",NA
+"pdrb_kapita",2024,"3273","Kota Bandung",0.0116476083475586,0.4059,"High-High",0.438372,"Tidak signifikan","2024",NA
+"pdrb_kapita",2024,"3274","Kota Cirebon",-1.38502344219777,0.0736,"High-Low",0.196714285714286,"Tidak signifikan","2024",NA
+"pdrb_kapita",2024,"3275","Kota Bekasi",0.116313703531957,0.102,"High-High",0.196714285714286,"Tidak signifikan","2024",NA
+"pdrb_kapita",2024,"3276","Kota Depok",-0.0213587738264412,0.3672,"Low-High",0.438372,"Tidak signifikan","2024",NA
+"pdrb_kapita",2024,"3277","Kota Cimahi",0.404548884739759,0.1941,"High-High",0.329558823529412,"Tidak signifikan","2024",NA
+"pdrb_kapita",2024,"3278","Kota Tasikmalaya",0.2226613230855,0.081,"Low-Low",0.196714285714286,"Tidak signifikan","2024",NA
+"pdrb_kapita",2024,"3279","Kota Banjar",0.471737683548068,0.3846,"Low-Low",0.438372,"Tidak signifikan","2024",NA
+"pdrb_kapita",2025,"3201","Bogor",0.12651251671858,0.0932,"High-High",0.193569230769231,"Tidak signifikan","2025",NA
+"pdrb_kapita",2025,"3202","Sukabumi",0.232489468911765,0.2976,"Low-Low",0.4113,"Tidak signifikan","2025",NA
+"pdrb_kapita",2025,"3203","Cianjur",0.239452608502285,0.3056,"Low-Low",0.4113,"Tidak signifikan","2025",NA
+"pdrb_kapita",2025,"3204","Bandung",0.01870944618019,0.3935,"Low-High",0.440964,"Tidak signifikan","2025",NA
+"pdrb_kapita",2025,"3205","Garut",0.697764215604473,0.0317,"Low-Low",0.193569230769231,"LL (cold spot)","2025",NA
+"pdrb_kapita",2025,"3206","Tasikmalaya",0.668744460896755,0.0566,"Low-Low",0.193569230769231,"Tidak signifikan","2025",NA
+"pdrb_kapita",2025,"3207","Ciamis",0.425123038234984,0.0177,"Low-Low",0.193569230769231,"LL (cold spot)","2025",NA
+"pdrb_kapita",2025,"3208","Kuningan",0.716092737843185,0.0733,"Low-Low",0.193569230769231,"Tidak signifikan","2025",NA
+"pdrb_kapita",2025,"3209","Cirebon",-0.042448240480625,0.466,"Low-High",0.4836,"Tidak signifikan","2025",NA
+"pdrb_kapita",2025,"3210","Majalengka",0.415579105544121,0.0209,"Low-Low",0.193569230769231,"LL (cold spot)","2025",NA
+"pdrb_kapita",2025,"3211","Sumedang",0.191621211614191,0.0855,"Low-Low",0.193569230769231,"Tidak signifikan","2025",NA
+"pdrb_kapita",2025,"3212","Indramayu",-0.26824473880479,0.0908,"High-Low",0.193569230769231,"Tidak signifikan","2025",NA
+"pdrb_kapita",2025,"3213","Subang",-0.246617463380784,0.2119,"Low-High",0.336547058823529,"Tidak signifikan","2025",NA
+"pdrb_kapita",2025,"3214","Purwakarta",-0.115560162601349,0.4836,"High-High",0.4836,"Tidak signifikan","2025",NA
+"pdrb_kapita",2025,"3215","Karawang",1.35551715863263,0.0628,"High-High",0.193569230769231,"Tidak signifikan","2025",NA
+"pdrb_kapita",2025,"3216","Bekasi",1.67662907881287,0.0652,"High-High",0.193569230769231,"Tidak signifikan","2025",NA
+"pdrb_kapita",2025,"3217","Bandung Barat",-0.263602706465734,0.2057,"Low-High",0.336547058823529,"Tidak signifikan","2025",NA
+"pdrb_kapita",2025,"3218","Pangandaran",0.47034849441102,0.0824,"Low-Low",0.193569230769231,"Tidak signifikan","2025",NA
+"pdrb_kapita",2025,"3271","Kota Bogor",0.124379838701104,0.3199,"High-High",0.4113,"Tidak signifikan","2025",NA
+"pdrb_kapita",2025,"3272","Kota Sukabumi",0.0197708492255567,0.3028,"Low-Low",0.4113,"Tidak signifikan","2025",NA
+"pdrb_kapita",2025,"3273","Kota Bandung",0.00801134621561333,0.4083,"High-High",0.440964,"Tidak signifikan","2025",NA
+"pdrb_kapita",2025,"3274","Kota Cirebon",-1.38477097647242,0.0736,"High-Low",0.193569230769231,"Tidak signifikan","2025",NA
+"pdrb_kapita",2025,"3275","Kota Bekasi",0.126918271616897,0.1015,"High-High",0.19575,"Tidak signifikan","2025",NA
+"pdrb_kapita",2025,"3276","Kota Depok",-0.0193240116660187,0.3609,"Low-High",0.440964,"Tidak signifikan","2025",NA
+"pdrb_kapita",2025,"3277","Kota Cimahi",0.404647019472319,0.1942,"High-High",0.336547058823529,"Tidak signifikan","2025",NA
+"pdrb_kapita",2025,"3278","Kota Tasikmalaya",0.230414850474232,0.0842,"Low-Low",0.193569230769231,"Tidak signifikan","2025",NA
+"pdrb_kapita",2025,"3279","Kota Banjar",0.478562393765851,0.3846,"Low-Low",0.440964,"Tidak signifikan","2025",NA
+"tpt",2017,"3201","Bogor",0.594935428895245,0.0163,"High-High",0.08856,"HH (hot spot)","2017",NA
+"tpt",2017,"3202","Sukabumi",-0.0885014911287144,0.1084,"Low-High",0.229692857142857,"Tidak signifikan","2017",NA
+"tpt",2017,"3203","Cianjur",0.00592097825346614,0.4768,"High-High",0.4879,"Tidak signifikan","2017",NA
+"tpt",2017,"3204","Bandung",-0.772229725208788,0.2267,"Low-High",0.34005,"Tidak signifikan","2017",NA
+"tpt",2017,"3205","Garut",0.0135047739291573,0.066,"Low-Low",0.22275,"Tidak signifikan","2017",NA
+"tpt",2017,"3206","Tasikmalaya",0.727751390538091,0.0078,"Low-Low",0.08856,"LL (cold spot)","2017",NA
+"tpt",2017,"3207","Ciamis",1.49900971779151,0.0071,"Low-Low",0.08856,"LL (cold spot)","2017",NA
+"tpt",2017,"3208","Kuningan",-0.0163753810330677,0.1343,"High-Low",0.24174,"Tidak signifikan","2017",NA
+"tpt",2017,"3209","Cirebon",-0.0843775389038184,0.4284,"High-Low",0.462672,"Tidak signifikan","2017",NA
+"tpt",2017,"3210","Majalengka",0.267403030488764,0.258,"Low-Low",0.357428571428571,"Tidak signifikan","2017",NA
+"tpt",2017,"3211","Sumedang",0.232644343155519,0.0855,"Low-Low",0.229692857142857,"Tidak signifikan","2017",NA
+"tpt",2017,"3212","Indramayu",-0.0562219074790972,0.3863,"High-Low",0.4345875,"Tidak signifikan","2017",NA
+"tpt",2017,"3213","Subang",0.0130750255075351,0.4879,"High-High",0.4879,"Tidak signifikan","2017",NA
+"tpt",2017,"3214","Purwakarta",0.538253508032152,0.0164,"High-High",0.08856,"HH (hot spot)","2017",NA
+"tpt",2017,"3215","Karawang",0.798431576256822,0.0159,"High-High",0.08856,"HH (hot spot)","2017",NA
+"tpt",2017,"3216","Bekasi",1.37952754357347,0.0225,"High-High",0.10125,"HH (hot spot)","2017",NA
+"tpt",2017,"3217","Bandung Barat",0.0929208076180632,0.3773,"High-High",0.4345875,"Tidak signifikan","2017",NA
+"tpt",2017,"3218","Pangandaran",2.59832777305351,0.0443,"Low-Low",0.170871428571429,"LL (cold spot)","2017",NA
+"tpt",2017,"3271","Kota Bogor",0.787845071480786,0.1961,"High-High",0.311452941176471,"Tidak signifikan","2017",NA
+"tpt",2017,"3272","Kota Sukabumi",-0.00699675371412883,0.3441,"High-Low",0.422304545454545,"Tidak signifikan","2017",NA
+"tpt",2017,"3273","Kota Bandung",-0.103567965204422,0.278,"High-Low",0.357428571428571,"Tidak signifikan","2017",NA
+"tpt",2017,"3274","Kota Cirebon",0.679896059867044,0.1174,"High-High",0.229692857142857,"Tidak signifikan","2017",NA
+"tpt",2017,"3275","Kota Bekasi",0.517629165031119,0.1005,"High-High",0.229692857142857,"Tidak signifikan","2017",NA
+"tpt",2017,"3276","Kota Depok",-0.392079778721695,0.1191,"Low-High",0.229692857142857,"Tidak signifikan","2017",NA
+"tpt",2017,"3277","Kota Cimahi",-0.101159056772435,0.2734,"High-Low",0.357428571428571,"Tidak signifikan","2017",NA
+"tpt",2017,"3278","Kota Tasikmalaya",0.57353332551547,0.0827,"Low-Low",0.229692857142857,"Tidak signifikan","2017",NA
+"tpt",2017,"3279","Kota Banjar",1.49255032515524,0.158,"Low-Low",0.266625,"Tidak signifikan","2017",NA
+"tpt",2018,"3201","Bogor",0.646560881353189,0.024,"High-High",0.1287,"HH (hot spot)","2018",NA
+"tpt",2018,"3202","Sukabumi",-0.0440676594367109,0.0476,"Low-High",0.16065,"LH (outlier)","2018",NA
+"tpt",2018,"3203","Cianjur",0.0895819844609909,0.4014,"High-High",0.451575,"Tidak signifikan","2018",NA
+"tpt",2018,"3204","Bandung",-0.333559751190862,0.3639,"Low-High",0.445969565217391,"Tidak signifikan","2018",NA
+"tpt",2018,"3205","Garut",0.240423680802849,0.1146,"Low-Low",0.221014285714286,"Tidak signifikan","2018",NA
+"tpt",2018,"3206","Tasikmalaya",0.653933311751376,0.0029,"Low-Low",0.0783,"LL (cold spot)","2018",NA
+"tpt",2018,"3207","Ciamis",1.68580547911946,0.0094,"Low-Low",0.1269,"LL (cold spot)","2018",NA
+"tpt",2018,"3208","Kuningan",-0.415456053739074,0.1563,"High-Low",0.26375625,"Tidak signifikan","2018",NA
+"tpt",2018,"3209","Cirebon",-0.0185056854969242,0.4864,"High-High",0.4911,"Tidak signifikan","2018",NA
+"tpt",2018,"3210","Majalengka",0.138468008601951,0.333,"Low-Low",0.428142857142857,"Tidak signifikan","2018",NA
+"tpt",2018,"3211","Sumedang",0.124281725477501,0.0891,"Low-Low",0.200475,"Tidak signifikan","2018",NA
+"tpt",2018,"3212","Indramayu",0.00683625364195544,0.4911,"High-High",0.4911,"Tidak signifikan","2018",NA
+"tpt",2018,"3213","Subang",0.0433999676270639,0.42,"High-High",0.4536,"Tidak signifikan","2018",NA
+"tpt",2018,"3214","Purwakarta",0.828417368080285,0.0277,"High-High",0.1287,"HH (hot spot)","2018",NA
+"tpt",2018,"3215","Karawang",0.586885925865976,0.0211,"High-High",0.1287,"HH (hot spot)","2018",NA
+"tpt",2018,"3216","Bekasi",0.787370508255099,0.0613,"High-High",0.16551,"Tidak signifikan","2018",NA
+"tpt",2018,"3217","Bandung Barat",0.0758943023632246,0.3006,"High-High",0.40581,"Tidak signifikan","2018",NA
+"tpt",2018,"3218","Pangandaran",2.83192376173519,0.0286,"Low-Low",0.1287,"LL (cold spot)","2018",NA
+"tpt",2018,"3271","Kota Bogor",1.04372369698932,0.1524,"High-High",0.26375625,"Tidak signifikan","2018",NA
+"tpt",2018,"3272","Kota Sukabumi",-0.0174813855616704,0.3799,"High-Low",0.445969565217391,"Tidak signifikan","2018",NA
+"tpt",2018,"3273","Kota Bandung",-0.0263434768533508,0.2471,"High-Low",0.356115789473684,"Tidak signifikan","2018",NA
+"tpt",2018,"3274","Kota Cirebon",0.937621398510846,0.0442,"High-High",0.16065,"HH (hot spot)","2018",NA
+"tpt",2018,"3275","Kota Bekasi",0.298680802848819,0.2235,"High-High",0.354970588235294,"Tidak signifikan","2018",NA
+"tpt",2018,"3276","Kota Depok",-0.599359622855293,0.1061,"Low-High",0.220361538461538,"Tidak signifikan","2018",NA
+"tpt",2018,"3277","Kota Cimahi",-0.0150129491744902,0.2506,"High-Low",0.356115789473684,"Tidak signifikan","2018",NA
+"tpt",2018,"3278","Kota Tasikmalaya",0.678617675623179,0.0587,"Low-Low",0.16551,"Tidak signifikan","2018",NA
+"tpt",2018,"3279","Kota Banjar",1.97703544836517,0.0755,"Low-Low",0.185318181818182,"Tidak signifikan","2018",NA
+"tpt",2019,"3201","Bogor",0.406969610428312,0.0505,"High-High",0.1785375,"Tidak signifikan","2019",NA
+"tpt",2019,"3202","Sukabumi",0.094719470457029,0.0862,"High-High",0.211581818181818,"Tidak signifikan","2019",NA
+"tpt",2019,"3203","Cianjur",0.107187525398015,0.3818,"High-High",0.4455,"Tidak signifikan","2019",NA
+"tpt",2019,"3204","Bandung",-0.379772730497872,0.3012,"Low-High",0.406542857142857,"Tidak signifikan","2019",NA
+"tpt",2019,"3205","Garut",0.202327135465111,0.0732,"Low-Low",0.19764,"Tidak signifikan","2019",NA
+"tpt",2019,"3206","Tasikmalaya",1.05184807245997,0.0032,"Low-Low",0.0864,"LL (cold spot)","2019",NA
+"tpt",2019,"3207","Ciamis",1.51991655905434,0.0107,"Low-Low",0.14445,"LL (cold spot)","2019",NA
+"tpt",2019,"3208","Kuningan",-0.818515943180689,0.1284,"High-Low",0.247628571428571,"Tidak signifikan","2019",NA
+"tpt",2019,"3209","Cirebon",0.0101637212494462,0.4676,"High-High",0.4676,"Tidak signifikan","2019",NA
+"tpt",2019,"3210","Majalengka",0.0076744255049616,0.396,"Low-High",0.4455,"Tidak signifikan","2019",NA
+"tpt",2019,"3211","Sumedang",0.0592028861175579,0.0637,"Low-Low",0.1911,"Tidak signifikan","2019",NA
+"tpt",2019,"3212","Indramayu",-0.0135417701400617,0.4528,"High-High",0.4676,"Tidak signifikan","2019",NA
+"tpt",2019,"3213","Subang",0.107231548624218,0.3162,"High-High",0.406542857142857,"Tidak signifikan","2019",NA
+"tpt",2019,"3214","Purwakarta",0.863493141407118,0.0247,"High-High",0.1785375,"HH (hot spot)","2019",NA
+"tpt",2019,"3215","Karawang",0.85795352953394,0.0375,"High-High",0.1785375,"HH (hot spot)","2019",NA
+"tpt",2019,"3216","Bekasi",0.497244823320119,0.0972,"High-High",0.2187,"Tidak signifikan","2019",NA
+"tpt",2019,"3217","Bandung Barat",0.0692957186848117,0.2441,"High-High",0.406542857142857,"Tidak signifikan","2019",NA
+"tpt",2019,"3218","Pangandaran",2.57361586461616,0.0326,"Low-Low",0.1785375,"LL (cold spot)","2019",NA
+"tpt",2019,"3271","Kota Bogor",0.604721095929996,0.2289,"High-High",0.406542857142857,"Tidak signifikan","2019",NA
+"tpt",2019,"3272","Kota Sukabumi",0.0471554223069074,0.3799,"High-High",0.4455,"Tidak signifikan","2019",NA
+"tpt",2019,"3273","Kota Bandung",-0.0688911565240163,0.28,"High-Low",0.406542857142857,"Tidak signifikan","2019",NA
+"tpt",2019,"3274","Kota Cirebon",1.0895509179407,0.0442,"High-High",0.1785375,"HH (hot spot)","2019",NA
+"tpt",2019,"3275","Kota Bekasi",0.037580031967635,0.428,"High-High",0.46224,"Tidak signifikan","2019",NA
+"tpt",2019,"3276","Kota Depok",-0.54132674715768,0.2905,"Low-High",0.406542857142857,"Tidak signifikan","2019",NA
+"tpt",2019,"3277","Kota Cimahi",-0.0475202506840531,0.2846,"High-Low",0.406542857142857,"Tidak signifikan","2019",NA
+"tpt",2019,"3278","Kota Tasikmalaya",0.826374653458194,0.0529,"Low-Low",0.1785375,"Tidak signifikan","2019",NA
+"tpt",2019,"3279","Kota Banjar",1.66087215655111,0.1199,"Low-Low",0.247628571428571,"Tidak signifikan","2019",NA
+"tpt",2020,"3201","Bogor",0.806832315940787,0.0583,"High-High",0.1359,"Tidak signifikan","2020",NA
+"tpt",2020,"3202","Sukabumi",-0.175540616137798,0.0221,"Low-High",0.1218,"LH (outlier)","2020",NA
+"tpt",2020,"3203","Cianjur",0.158926670174957,0.1965,"High-High",0.252642857142857,"Tidak signifikan","2020",NA
+"tpt",2020,"3204","Bandung",-0.229062697927943,0.1838,"Low-High",0.25029,"Tidak signifikan","2020",NA
+"tpt",2020,"3205","Garut",0.279888904242617,0.0825,"Low-Low",0.13921875,"Tidak signifikan","2020",NA
+"tpt",2020,"3206","Tasikmalaya",1.43804570000074,0.0023,"Low-Low",0.03105,"LL (cold spot)","2020",NA
+"tpt",2020,"3207","Ciamis",2.09705989731791,0.0023,"Low-Low",0.03105,"LL (cold spot)","2020",NA
+"tpt",2020,"3208","Kuningan",-0.524137987714683,0.0608,"High-Low",0.1359,"Tidak signifikan","2020",NA
+"tpt",2020,"3209","Cirebon",-0.1889900632,0.3009,"High-Low",0.33642,"Tidak signifikan","2020",NA
+"tpt",2020,"3210","Majalengka",0.681262056547427,0.1097,"Low-Low",0.174229411764706,"Tidak signifikan","2020",NA
+"tpt",2020,"3211","Sumedang",0.0292801350609777,0.0363,"Low-Low",0.1218,"LL (cold spot)","2020",NA
+"tpt",2020,"3212","Indramayu",0.11240610090697,0.2336,"Low-Low",0.286690909090909,"Tidak signifikan","2020",NA
+"tpt",2020,"3213","Subang",-0.0403130287286575,0.3573,"Low-High",0.371042307692308,"Tidak signifikan","2020",NA
+"tpt",2020,"3214","Purwakarta",0.347292580025696,0.0396,"High-High",0.1218,"HH (hot spot)","2020",NA
+"tpt",2020,"3215","Karawang",0.455907168499337,0.071,"High-High",0.1359,"Tidak signifikan","2020",NA
+"tpt",2020,"3216","Bekasi",0.624310382883054,0.0392,"High-High",0.1218,"HH (hot spot)","2020",NA
+"tpt",2020,"3217","Bandung Barat",0.332247376812176,0.1854,"High-High",0.25029,"Tidak signifikan","2020",NA
+"tpt",2020,"3218","Pangandaran",3.22249346769795,0.0131,"Low-Low",0.1179,"LL (cold spot)","2020",NA
+"tpt",2020,"3271","Kota Bogor",2.13263766366947,0.0406,"High-High",0.1218,"HH (hot spot)","2020",NA
+"tpt",2020,"3272","Kota Sukabumi",-0.152355034317426,0.389,"High-Low",0.389,"Tidak signifikan","2020",NA
+"tpt",2020,"3273","Kota Bandung",0.309817079457152,0.1464,"High-High",0.2196,"Tidak signifikan","2020",NA
+"tpt",2020,"3274","Kota Cirebon",0.27951295851593,0.3115,"High-High",0.33642,"Tidak signifikan","2020",NA
+"tpt",2020,"3275","Kota Bekasi",0.246429055965043,0.0688,"High-High",0.1359,"Tidak signifikan","2020",NA
+"tpt",2020,"3276","Kota Depok",-0.0503244498582955,0.0472,"Low-High",0.12744,"LH (outlier)","2020",NA
+"tpt",2020,"3277","Kota Cimahi",0.422026473636624,0.2848,"High-High",0.334330434782609,"Tidak signifikan","2020",NA
+"tpt",2020,"3278","Kota Tasikmalaya",1.30858227443294,0.03,"Low-Low",0.1218,"LL (cold spot)","2020",NA
+"tpt",2020,"3279","Kota Banjar",2.57193228111089,0.0755,"Low-Low",0.1359,"Tidak signifikan","2020",NA
+"tpt",2021,"3201","Bogor",0.535594623372014,0.0665,"High-High",0.18063,"Tidak signifikan","2021",NA
+"tpt",2021,"3202","Sukabumi",0.0261927743175334,0.1773,"High-High",0.239355,"Tidak signifikan","2021",NA
+"tpt",2021,"3203","Cianjur",-0.0110746330674308,0.2228,"Low-High",0.273436363636364,"Tidak signifikan","2021",NA
+"tpt",2021,"3204","Bandung",-0.198238810233859,0.1428,"Low-High",0.2142,"Tidak signifikan","2021",NA
+"tpt",2021,"3205","Garut",0.210231088526946,0.0669,"Low-Low",0.18063,"Tidak signifikan","2021",NA
+"tpt",2021,"3206","Tasikmalaya",1.59714894151153,0.0023,"Low-Low",0.0513,"LL (cold spot)","2021",NA
+"tpt",2021,"3207","Ciamis",2.01110633794587,0.0038,"Low-Low",0.0513,"LL (cold spot)","2021",NA
+"tpt",2021,"3208","Kuningan",-0.939225318888316,0.0658,"High-Low",0.18063,"Tidak signifikan","2021",NA
+"tpt",2021,"3209","Cirebon",-0.0593912446924087,0.3805,"High-Low",0.41094,"Tidak signifikan","2021",NA
+"tpt",2021,"3210","Majalengka",0.588600279856226,0.1205,"Low-Low",0.199482352941176,"Tidak signifikan","2021",NA
+"tpt",2021,"3211","Sumedang",0.0611547068218513,0.0626,"Low-Low",0.18063,"Tidak signifikan","2021",NA
+"tpt",2021,"3212","Indramayu",0.123747927821085,0.2666,"Low-Low",0.312965217391304,"Tidak signifikan","2021",NA
+"tpt",2021,"3213","Subang",0.0385115803962135,0.2982,"High-High",0.335475,"Tidak signifikan","2021",NA
+"tpt",2021,"3214","Purwakarta",0.354489280937685,0.0557,"High-High",0.18063,"Tidak signifikan","2021",NA
+"tpt",2021,"3215","Karawang",0.550906781164921,0.12,"High-High",0.199482352941176,"Tidak signifikan","2021",NA
+"tpt",2021,"3216","Bekasi",0.270770482649965,0.03,"High-High",0.162,"HH (hot spot)","2021",NA
+"tpt",2021,"3217","Bandung Barat",0.409553448148998,0.1256,"High-High",0.199482352941176,"Tidak signifikan","2021",NA
+"tpt",2021,"3218","Pangandaran",4.08783701311911,0.0093,"Low-Low",0.0837,"LL (cold spot)","2021",NA
+"tpt",2021,"3271","Kota Bogor",1.1804494518194,0.0804,"High-High",0.1809,"Tidak signifikan","2021",NA
+"tpt",2021,"3272","Kota Sukabumi",0.0263200266623959,0.4272,"High-High",0.4272,"Tidak signifikan","2021",NA
+"tpt",2021,"3273","Kota Bandung",0.581877145219164,0.1012,"High-High",0.195171428571429,"Tidak signifikan","2021",NA
+"tpt",2021,"3274","Kota Cirebon",0.19371269536914,0.4252,"High-High",0.4272,"Tidak signifikan","2021",NA
+"tpt",2021,"3275","Kota Bekasi",0.334136956418236,0.176,"High-High",0.239355,"Tidak signifikan","2021",NA
+"tpt",2021,"3276","Kota Depok",0.135190900158849,0.0903,"High-High",0.187546153846154,"Tidak signifikan","2021",NA
+"tpt",2021,"3277","Kota Cimahi",0.691736821374931,0.1913,"High-High",0.245957142857143,"Tidak signifikan","2021",NA
+"tpt",2021,"3278","Kota Tasikmalaya",1.15708825859062,0.0258,"Low-Low",0.162,"LL (cold spot)","2021",NA
+"tpt",2021,"3279","Kota Banjar",2.51969597943187,0.0755,"Low-Low",0.1809,"Tidak signifikan","2021",NA
+"tpt",2022,"3201","Bogor",0.685183775008523,0.0302,"High-High",0.14175,"HH (hot spot)","2022",NA
+"tpt",2022,"3202","Sukabumi",-0.00886540957843344,0.1373,"Low-High",0.20574,"Tidak signifikan","2022",NA
+"tpt",2022,"3203","Cianjur",0.0884338986631159,0.2129,"High-High",0.251804347826087,"Tidak signifikan","2022",NA
+"tpt",2022,"3204","Bandung",-0.153267771756691,0.147,"Low-High",0.20574,"Tidak signifikan","2022",NA
+"tpt",2022,"3205","Garut",0.0581107747119403,0.0807,"Low-Low",0.155635714285714,"Tidak signifikan","2022",NA
+"tpt",2022,"3206","Tasikmalaya",1.77936389908276,0.0029,"Low-Low",0.0576,"LL (cold spot)","2022",NA
+"tpt",2022,"3207","Ciamis",1.9284460731592,0.0049,"Low-Low",0.0576,"LL (cold spot)","2022",NA
+"tpt",2022,"3208","Kuningan",-0.944141129851704,0.05,"High-Low",0.155635714285714,"Tidak signifikan","2022",NA
+"tpt",2022,"3209","Cirebon",-0.0342776662122841,0.295,"High-Low",0.331875,"Tidak signifikan","2022",NA
+"tpt",2022,"3210","Majalengka",0.691124398979401,0.094,"Low-Low",0.1692,"Tidak signifikan","2022",NA
+"tpt",2022,"3211","Sumedang",0.0248774416772326,0.0532,"Low-Low",0.155635714285714,"Tidak signifikan","2022",NA
+"tpt",2022,"3212","Indramayu",0.21559985797993,0.2079,"Low-Low",0.251804347826087,"Tidak signifikan","2022",NA
+"tpt",2022,"3213","Subang",-0.0026074734054216,0.3575,"Low-High",0.3861,"Tidak signifikan","2022",NA
+"tpt",2022,"3214","Purwakarta",0.265079707114253,0.0617,"High-High",0.155635714285714,"Tidak signifikan","2022",NA
+"tpt",2022,"3215","Karawang",0.618851631934146,0.0607,"High-High",0.155635714285714,"Tidak signifikan","2022",NA
+"tpt",2022,"3216","Bekasi",0.94490262524949,0.0315,"High-High",0.14175,"HH (hot spot)","2022",NA
+"tpt",2022,"3217","Bandung Barat",0.315683693200813,0.1524,"High-High",0.20574,"Tidak signifikan","2022",NA
+"tpt",2022,"3218","Pangandaran",4.57792384763114,0.0064,"Low-Low",0.0576,"LL (cold spot)","2022",NA
+"tpt",2022,"3271","Kota Bogor",1.61492545125086,0.0804,"High-High",0.155635714285714,"Tidak signifikan","2022",NA
+"tpt",2022,"3272","Kota Sukabumi",-0.0061127098061276,0.3854,"High-High",0.400223076923077,"Tidak signifikan","2022",NA
+"tpt",2022,"3273","Kota Bandung",0.442700418280228,0.1381,"High-High",0.20574,"Tidak signifikan","2022",NA
+"tpt",2022,"3274","Kota Cirebon",0.0365060422184364,0.4984,"High-High",0.4984,"Tidak signifikan","2022",NA
+"tpt",2022,"3275","Kota Bekasi",0.344648573410278,0.0678,"High-High",0.155635714285714,"Tidak signifikan","2022",NA
+"tpt",2022,"3276","Kota Depok",0.00693962779613812,0.1004,"High-High",0.169425,"Tidak signifikan","2022",NA
+"tpt",2022,"3277","Kota Cimahi",0.520962813091308,0.2145,"High-High",0.251804347826087,"Tidak signifikan","2022",NA
+"tpt",2022,"3278","Kota Tasikmalaya",0.866358029202759,0.023,"Low-Low",0.14175,"LL (cold spot)","2022",NA
+"tpt",2022,"3279","Kota Banjar",1.75696178896251,0.0755,"Low-Low",0.155635714285714,"Tidak signifikan","2022",NA
+"tpt",2023,"3201","Bogor",0.299133695606306,0.0732,"High-High",0.22528125,"Tidak signifikan","2023",NA
+"tpt",2023,"3202","Sukabumi",0.0357565980187038,0.1908,"High-High",0.303035294117647,"Tidak signifikan","2023",NA
+"tpt",2023,"3203","Cianjur",0.052197017290418,0.3314,"High-High",0.389034782608696,"Tidak signifikan","2023",NA
+"tpt",2023,"3204","Bandung",-0.163915002394299,0.1042,"Low-High",0.22528125,"Tidak signifikan","2023",NA
+"tpt",2023,"3205","Garut",-0.0493641416117176,0.0761,"High-Low",0.22528125,"Tidak signifikan","2023",NA
+"tpt",2023,"3206","Tasikmalaya",1.83143053966944,0.0042,"Low-Low",0.0567,"LL (cold spot)","2023",NA
+"tpt",2023,"3207","Ciamis",1.87884772140357,0.0076,"Low-Low",0.0684,"LL (cold spot)","2023",NA
+"tpt",2023,"3208","Kuningan",-1.2218125644197,0.0556,"High-Low",0.22528125,"Tidak signifikan","2023",NA
+"tpt",2023,"3209","Cirebon",-0.0298506754659283,0.3801,"High-High",0.419688,"Tidak signifikan","2023",NA
+"tpt",2023,"3210","Majalengka",0.558227590041748,0.1302,"Low-Low",0.22528125,"Tidak signifikan","2023",NA
+"tpt",2023,"3211","Sumedang",0.0743369740981451,0.0851,"Low-Low",0.22528125,"Tidak signifikan","2023",NA
+"tpt",2023,"3212","Indramayu",0.109799509807949,0.2478,"Low-Low",0.340690909090909,"Tidak signifikan","2023",NA
+"tpt",2023,"3213","Subang",0.0311049055275218,0.4098,"High-High",0.425561538461538,"Tidak signifikan","2023",NA
+"tpt",2023,"3214","Purwakarta",0.134481148886052,0.1226,"High-High",0.22528125,"Tidak signifikan","2023",NA
+"tpt",2023,"3215","Karawang",0.443974262549803,0.1335,"High-High",0.22528125,"Tidak signifikan","2023",NA
+"tpt",2023,"3216","Bekasi",0.536043696976694,0.106,"High-High",0.22528125,"Tidak signifikan","2023",NA
+"tpt",2023,"3217","Bandung Barat",0.228071415709124,0.1047,"High-High",0.22528125,"Tidak signifikan","2023",NA
+"tpt",2023,"3218","Pangandaran",5.00589214382216,0.0037,"Low-Low",0.0567,"LL (cold spot)","2023",NA
+"tpt",2023,"3271","Kota Bogor",0.71834335336318,0.2776,"High-High",0.340690909090909,"Tidak signifikan","2023",NA
+"tpt",2023,"3272","Kota Sukabumi",0.0457387008141967,0.3886,"High-High",0.419688,"Tidak signifikan","2023",NA
+"tpt",2023,"3273","Kota Bandung",0.499665236905035,0.1206,"High-High",0.22528125,"Tidak signifikan","2023",NA
+"tpt",2023,"3274","Kota Cirebon",0.0558405036118205,0.4632,"High-High",0.4632,"Tidak signifikan","2023",NA
+"tpt",2023,"3275","Kota Bekasi",0.166272842750407,0.2132,"High-High",0.3198,"Tidak signifikan","2023",NA
+"tpt",2023,"3276","Kota Depok",-0.0547543079118569,0.2567,"Low-High",0.340690909090909,"Tidak signifikan","2023",NA
+"tpt",2023,"3277","Kota Cimahi",0.536575766619673,0.2729,"High-High",0.340690909090909,"Tidak signifikan","2023",NA
+"tpt",2023,"3278","Kota Tasikmalaya",0.561845784477883,0.02,"Low-Low",0.135,"LL (cold spot)","2023",NA
+"tpt",2023,"3279","Kota Banjar",1.63382557725135,0.0755,"Low-Low",0.22528125,"Tidak signifikan","2023",NA
+"tpt",2024,"3201","Bogor",0.266034917397496,0.0413,"High-High",0.203175,"HH (hot spot)","2024",NA
+"tpt",2024,"3202","Sukabumi",0.145762104318215,0.2533,"High-High",0.358854545454545,"Tidak signifikan","2024",NA
+"tpt",2024,"3203","Cianjur",-0.0845840682061069,0.2924,"Low-High",0.358854545454545,"Tidak signifikan","2024",NA
+"tpt",2024,"3204","Bandung",-0.027171891104531,0.2576,"Low-High",0.358854545454545,"Tidak signifikan","2024",NA
+"tpt",2024,"3205","Garut",-0.1975207411196,0.0602,"High-Low",0.203175,"Tidak signifikan","2024",NA
+"tpt",2024,"3206","Tasikmalaya",1.75088857319959,0.0061,"Low-Low",0.0747,"LL (cold spot)","2024",NA
+"tpt",2024,"3207","Ciamis",1.89539367331773,0.0083,"Low-Low",0.0747,"LL (cold spot)","2024",NA
+"tpt",2024,"3208","Kuningan",-0.813786451287474,0.0543,"High-Low",0.203175,"Tidak signifikan","2024",NA
+"tpt",2024,"3209","Cirebon",-0.033940421889693,0.2844,"High-Low",0.358854545454545,"Tidak signifikan","2024",NA
+"tpt",2024,"3210","Majalengka",0.598745867135524,0.1138,"Low-Low",0.259875,"Tidak signifikan","2024",NA
+"tpt",2024,"3211","Sumedang",0.110552901839259,0.1155,"Low-Low",0.259875,"Tidak signifikan","2024",NA
+"tpt",2024,"3212","Indramayu",0.0602501104510355,0.22,"Low-Low",0.349411764705882,"Tidak signifikan","2024",NA
+"tpt",2024,"3213","Subang",0.0207443969334332,0.3804,"High-High",0.404688461538462,"Tidak signifikan","2024",NA
+"tpt",2024,"3214","Purwakarta",0.126503855905325,0.2917,"High-High",0.358854545454545,"Tidak signifikan","2024",NA
+"tpt",2024,"3215","Karawang",0.55796511185393,0.0736,"High-High",0.20385,"Tidak signifikan","2024",NA
+"tpt",2024,"3216","Bekasi",0.989109615951282,0.0532,"High-High",0.203175,"Tidak signifikan","2024",NA
+"tpt",2024,"3217","Bandung Barat",0.0379099699815805,0.1975,"High-High",0.33328125,"Tidak signifikan","2024",NA
+"tpt",2024,"3218","Pangandaran",5.2366407809485,0.0037,"Low-Low",0.0747,"LL (cold spot)","2024",NA
+"tpt",2024,"3271","Kota Bogor",0.466610818292492,0.3532,"High-High",0.404688461538462,"Tidak signifikan","2024",NA
+"tpt",2024,"3272","Kota Sukabumi",0.378780526650886,0.3817,"High-High",0.404688461538462,"Tidak signifikan","2024",NA
+"tpt",2024,"3273","Kota Bandung",0.255447613338024,0.1903,"High-High",0.33328125,"Tidak signifikan","2024",NA
+"tpt",2024,"3274","Kota Cirebon",-0.0180181934084701,0.4564,"Low-High",0.4564,"Tidak signifikan","2024",NA
+"tpt",2024,"3275","Kota Bekasi",0.43961713307853,0.138,"High-High",0.286615384615385,"Tidak signifikan","2024",NA
+"tpt",2024,"3276","Kota Depok",-0.0958797165722731,0.175,"Low-High",0.33328125,"Tidak signifikan","2024",NA
+"tpt",2024,"3277","Kota Cimahi",0.257382903314549,0.3897,"High-High",0.404688461538462,"Tidak signifikan","2024",NA
+"tpt",2024,"3278","Kota Tasikmalaya",0.036869465463947,0.02,"Low-Low",0.135,"LL (cold spot)","2024",NA
+"tpt",2024,"3279","Kota Banjar",1.22040186176031,0.0755,"Low-Low",0.20385,"Tidak signifikan","2024",NA
+"tpt",2025,"3201","Bogor",0.430200366789199,0.0288,"High-High",0.1485,"HH (hot spot)","2025",NA
+"tpt",2025,"3202","Sukabumi",0.236427180837965,0.1767,"High-High",0.2745,"Tidak signifikan","2025",NA
+"tpt",2025,"3203","Cianjur",-0.0729784815622667,0.2264,"Low-High",0.291085714285714,"Tidak signifikan","2025",NA
+"tpt",2025,"3204","Bandung",0.0236577779488038,0.2946,"High-High",0.340416,"Tidak signifikan","2025",NA
+"tpt",2025,"3205","Garut",-0.0119455089062504,0.0519,"High-Low",0.1557,"Tidak signifikan","2025",NA
+"tpt",2025,"3206","Tasikmalaya",1.95362951467555,0.004,"Low-Low",0.0756,"LL (cold spot)","2025",NA
+"tpt",2025,"3207","Ciamis",1.70986327953606,0.0056,"Low-Low",0.0756,"LL (cold spot)","2025",NA
+"tpt",2025,"3208","Kuningan",-0.772043679822146,0.0444,"High-Low",0.1557,"HL (outlier)","2025",NA
+"tpt",2025,"3209","Cirebon",0.0188940532228602,0.2548,"Low-Low",0.312709090909091,"Tidak signifikan","2025",NA
+"tpt",2025,"3210","Majalengka",0.77994527742925,0.0941,"Low-Low",0.216675,"Tidak signifikan","2025",NA
+"tpt",2025,"3211","Sumedang",0.153070582747554,0.0963,"Low-Low",0.216675,"Tidak signifikan","2025",NA
+"tpt",2025,"3212","Indramayu",0.0144643926034316,0.1647,"Low-Low",0.2745,"Tidak signifikan","2025",NA
+"tpt",2025,"3213","Subang",0.0425027217313034,0.3152,"High-High",0.340416,"Tidak signifikan","2025",NA
+"tpt",2025,"3214","Purwakarta",0.217091197157343,0.2196,"High-High",0.291085714285714,"Tidak signifikan","2025",NA
+"tpt",2025,"3215","Karawang",0.694603829075601,0.033,"High-High",0.1485,"HH (hot spot)","2025",NA
+"tpt",2025,"3216","Bekasi",1.03772335393168,0.0472,"High-High",0.1557,"HH (hot spot)","2025",NA
+"tpt",2025,"3217","Bandung Barat",0.0225177412622531,0.1521,"High-High",0.2745,"Tidak signifikan","2025",NA
+"tpt",2025,"3218","Pangandaran",4.81603181223428,0.0117,"Low-Low",0.1053,"LL (cold spot)","2025",NA
+"tpt",2025,"3271","Kota Bogor",0.668629608970033,0.1998,"High-High",0.283926315789474,"Tidak signifikan","2025",NA
+"tpt",2025,"3272","Kota Sukabumi",0.474639906799984,0.342,"High-High",0.355153846153846,"Tidak signifikan","2025",NA
+"tpt",2025,"3273","Kota Bandung",0.231250413560353,0.1724,"High-High",0.2745,"Tidak signifikan","2025",NA
+"tpt",2025,"3274","Kota Cirebon",0.00406719915616792,0.3114,"Low-High",0.340416,"Tidak signifikan","2025",NA
+"tpt",2025,"3275","Kota Bekasi",0.370861248770765,0.072,"High-High",0.1944,"Tidak signifikan","2025",NA
+"tpt",2025,"3276","Kota Depok",0.00146238211417807,0.183,"High-High",0.2745,"Tidak signifikan","2025",NA
+"tpt",2025,"3277","Kota Cimahi",0.281386519202445,0.374,"High-High",0.374,"Tidak signifikan","2025",NA
+"tpt",2025,"3278","Kota Tasikmalaya",0.090225569852102,0.0279,"Low-Low",0.1485,"LL (cold spot)","2025",NA
+"tpt",2025,"3279","Kota Banjar",1.21615773625211,0.1606,"Low-Low",0.2745,"Tidak signifikan","2025",NA
+"tpt",2026,"3201","Bogor",0.436677534185704,0.0283,"High-High",0.13005,"HH (hot spot)","2026",NA
+"tpt",2026,"3202","Sukabumi",0.221717942368545,0.1912,"High-High",0.283926315789474,"Tidak signifikan","2026",NA
+"tpt",2026,"3203","Cianjur",-0.0825722644340456,0.2399,"Low-High",0.308442857142857,"Tidak signifikan","2026",NA
+"tpt",2026,"3204","Bandung",0.0176106521727884,0.2935,"High-High",0.336312,"Tidak signifikan","2026",NA
+"tpt",2026,"3205","Garut",0.0290600264852957,0.0545,"Low-Low",0.1635,"Tidak signifikan","2026",NA
+"tpt",2026,"3206","Tasikmalaya",1.89694445232891,0.004,"Low-Low",0.081,"LL (cold spot)","2026",NA
+"tpt",2026,"3207","Ciamis",1.70139297386021,0.006,"Low-Low",0.081,"LL (cold spot)","2026",NA
+"tpt",2026,"3208","Kuningan",-0.825393780359968,0.0443,"High-Low",0.1635,"HL (outlier)","2026",NA
+"tpt",2026,"3209","Cirebon",0.024594817064517,0.2565,"Low-Low",0.314795454545455,"Tidak signifikan","2026",NA
+"tpt",2026,"3210","Majalengka",0.743075994006062,0.0994,"Low-Low",0.227925,"Tidak signifikan","2026",NA
+"tpt",2026,"3211","Sumedang",0.122899454731775,0.1013,"Low-Low",0.227925,"Tidak signifikan","2026",NA
+"tpt",2026,"3212","Indramayu",0.00849002494863949,0.1757,"Low-Low",0.283926315789474,"Tidak signifikan","2026",NA
+"tpt",2026,"3213","Subang",0.0550308848300722,0.3079,"High-High",0.336312,"Tidak signifikan","2026",NA
+"tpt",2026,"3214","Purwakarta",0.223397497697463,0.2192,"High-High",0.29592,"Tidak signifikan","2026",NA
+"tpt",2026,"3215","Karawang",0.716460033728133,0.0289,"High-High",0.13005,"HH (hot spot)","2026",NA
+"tpt",2026,"3216","Bekasi",1.0256699869531,0.0545,"High-High",0.1635,"Tidak signifikan","2026",NA
+"tpt",2026,"3217","Bandung Barat",0.0112082912873557,0.1477,"High-High",0.283926315789474,"Tidak signifikan","2026",NA
+"tpt",2026,"3218","Pangandaran",4.78926572307499,0.0117,"Low-Low",0.1053,"LL (cold spot)","2026",NA
+"tpt",2026,"3271","Kota Bogor",0.704035141465343,0.1998,"High-High",0.283926315789474,"Tidak signifikan","2026",NA
+"tpt",2026,"3272","Kota Sukabumi",0.447759075813914,0.3817,"High-High",0.3817,"Tidak signifikan","2026",NA
+"tpt",2026,"3273","Kota Bandung",0.238522304514343,0.1834,"High-High",0.283926315789474,"Tidak signifikan","2026",NA
+"tpt",2026,"3274","Kota Cirebon",0.0106724191762936,0.3114,"Low-High",0.336312,"Tidak signifikan","2026",NA
+"tpt",2026,"3275","Kota Bekasi",0.334814852515271,0.066,"High-High",0.1782,"Tidak signifikan","2026",NA
+"tpt",2026,"3276","Kota Depok",0.0268102445044971,0.197,"High-High",0.283926315789474,"Tidak signifikan","2026",NA
+"tpt",2026,"3277","Kota Cimahi",0.270460282333642,0.3798,"High-High",0.3817,"Tidak signifikan","2026",NA
+"tpt",2026,"3278","Kota Tasikmalaya",0.122478831828161,0.0279,"Low-Low",0.13005,"LL (cold spot)","2026",NA
+"tpt",2026,"3279","Kota Banjar",1.24653298084857,0.1606,"Low-Low",0.283926315789474,"Tidak signifikan","2026",NA
+"d_p0",NA,"3201","Bogor",-0.144110307638985,0.0445,"Low-High",0.2433,"LH (outlier)","2015-2025",-2.7
+"d_p0",NA,"3202","Sukabumi",-0.00882513052606978,0.4705,"Low-High",0.4705,"Tidak signifikan","2015-2025",-2.55
+"d_p0",NA,"3203","Cianjur",-0.000655252357060591,0.4664,"High-High",0.4705,"Tidak signifikan","2015-2025",-2.39
+"d_p0",NA,"3204","Bandung",0.0127854403839504,0.459,"High-High",0.4705,"Tidak signifikan","2015-2025",-1.96
+"d_p0",NA,"3205","Garut",0.0760274326992901,0.3713,"Low-High",0.463663636363636,"Tidak signifikan","2015-2025",-3.42
+"d_p0",NA,"3206","Tasikmalaya",-0.372279978544481,0.0455,"High-Low",0.2433,"HL (outlier)","2015-2025",-1.84
+"d_p0",NA,"3207","Ciamis",-0.327216645807134,0.0811,"High-Low",0.2433,"Tidak signifikan","2015-2025",-1.79
+"d_p0",NA,"3208","Kuningan",0.580470483178693,0.0786,"Low-Low",0.2433,"Tidak signifikan","2015-2025",-3.23
+"d_p0",NA,"3209","Cirebon",1.19330281648639,0.0763,"Low-Low",0.2433,"Tidak signifikan","2015-2025",-4.54
+"d_p0",NA,"3210","Majalengka",0.667295473008154,0.0657,"Low-Low",0.2433,"Tidak signifikan","2015-2025",-3.88
+"d_p0",NA,"3211","Sumedang",0.0566777307092604,0.1151,"Low-Low",0.300436363636364,"Tidak signifikan","2015-2025",-2.55
+"d_p0",NA,"3212","Indramayu",1.21460176438683,0.0305,"Low-Low",0.2433,"LL (cold spot)","2015-2025",-3.96
+"d_p0",NA,"3213","Subang",0.0987960237369162,0.2922,"Low-Low",0.451468421052632,"Tidak signifikan","2015-2025",-3.04
+"d_p0",NA,"3214","Purwakarta",-0.355250978633379,0.2276,"High-Low",0.451468421052632,"Tidak signifikan","2015-2025",-1.27
+"d_p0",NA,"3215","Karawang",-0.27862708649431,0.2524,"Low-High",0.451468421052632,"Tidak signifikan","2015-2025",-3.29
+"d_p0",NA,"3216","Bekasi",-0.0846841753559193,0.4695,"High-High",0.4705,"Tidak signifikan","2015-2025",-0.909999999999999
+"d_p0",NA,"3217","Bandung Barat",-0.156387711621041,0.1224,"Low-High",0.300436363636364,"Tidak signifikan","2015-2025",-2.8
+"d_p0",NA,"3218","Pangandaran",-0.136647585105395,0.2743,"Low-High",0.451468421052632,"Tidak signifikan","2015-2025",-2.73
+"d_p0",NA,"3271","Kota Bogor",-0.144875896601978,0.3778,"High-Low",0.463663636363636,"Tidak signifikan","2015-2025",-1.71
+"d_p0",NA,"3272","Kota Sukabumi",-0.0502786320807963,0.4148,"High-Low",0.4705,"Tidak signifikan","2015-2025",-1.89
+"d_p0",NA,"3273","Kota Bandung",0.331393480039274,0.3177,"High-High",0.451468421052632,"Tidak signifikan","2015-2025",-0.83
+"d_p0",NA,"3274","Kota Cirebon",-1.11109973520213,0.0408,"High-Low",0.2433,"HL (outlier)","2015-2025",-1.7
+"d_p0",NA,"3275","Kota Bekasi",0.794398491321402,0.0293,"High-High",0.2433,"HH (hot spot)","2015-2025",-1.5
+"d_p0",NA,"3276","Kota Depok",0.542208340283735,0.3104,"High-High",0.451468421052632,"Tidak signifikan","2015-2025",-0.0899999999999999
+"d_p0",NA,"3277","Kota Cimahi",0.315810660036897,0.1906,"High-High",0.42885,"Tidak signifikan","2015-2025",-1.64
+"d_p0",NA,"3278","Kota Tasikmalaya",-1.32978646364498,0.2749,"Low-High",0.451468421052632,"Tidak signifikan","2015-2025",-5.44
+"d_p0",NA,"3279","Kota Banjar",0.339103083381861,0.3496,"High-High",0.463663636363636,"Tidak signifikan","2015-2025",-1.68
+"d_p0",NA,"3201","Bogor",-0.519575848602903,0.1086,"Low-High",0.4239,"Tidak signifikan","2020-2025",-1.43
+"d_p0",NA,"3202","Sukabumi",-0.0479994973187206,0.3604,"High-Low",0.477195652173913,"Tidak signifikan","2020-2025",-0.68
+"d_p0",NA,"3203","Cianjur",0.0635401798023411,0.3917,"High-High",0.477195652173913,"Tidak signifikan","2020-2025",-0.539999999999999
+"d_p0",NA,"3204","Bandung",-0.0279495882488338,0.1703,"Low-High",0.45981,"Tidak signifikan","2020-2025",-0.87
+"d_p0",NA,"3205","Garut",-0.00387739828675681,0.4794,"High-Low",0.4944,"Tidak signifikan","2020-2025",-0.59
+"d_p0",NA,"3206","Tasikmalaya",-0.620774804413842,0.1228,"High-Low",0.4239,"Tidak signifikan","2020-2025",-0.19
+"d_p0",NA,"3207","Ciamis",-0.424110132216431,0.1092,"High-Low",0.4239,"Tidak signifikan","2020-2025",-0.43
+"d_p0",NA,"3208","Kuningan",0.102930087912952,0.3751,"Low-Low",0.477195652173913,"Tidak signifikan","2020-2025",-2.08
+"d_p0",NA,"3209","Cirebon",0.374255590922476,0.0228,"Low-Low",0.4239,"LL (cold spot)","2020-2025",-1.01
+"d_p0",NA,"3210","Majalengka",0.2307470524415,0.1256,"Low-Low",0.4239,"Tidak signifikan","2020-2025",-1.12
+"d_p0",NA,"3211","Sumedang",-0.157574637853776,0.4366,"Low-High",0.491175,"Tidak signifikan","2020-2025",-1.45
+"d_p0",NA,"3212","Indramayu",0.249350312581474,0.3086,"Low-Low",0.477195652173913,"Tidak signifikan","2020-2025",-1.68
+"d_p0",NA,"3213","Subang",-0.522691464359334,0.2032,"High-Low",0.467930769230769,"Tidak signifikan","2020-2025",-0.0800000000000001
+"d_p0",NA,"3214","Purwakarta",0.0869563586368332,0.4065,"High-High",0.477195652173913,"Tidak signifikan","2020-2025",-0.399999999999999
+"d_p0",NA,"3215","Karawang",-0.283869440729563,0.2201,"Low-High",0.467930769230769,"Tidak signifikan","2020-2025",-1.18
+"d_p0",NA,"3216","Bekasi",-0.228146025160324,0.287,"High-Low",0.477195652173913,"Tidak signifikan","2020-2025",-0.46
+"d_p0",NA,"3217","Bandung Barat",0.234338805306662,0.0549,"High-High",0.4239,"Tidak signifikan","2020-2025",-0.620000000000001
+"d_p0",NA,"3218","Pangandaran",-0.232070878060402,0.0681,"Low-High",0.4239,"Tidak signifikan","2020-2025",-0.960000000000001
+"d_p0",NA,"3271","Kota Bogor",-0.0806221993806514,0.1477,"High-Low",0.4431,"Tidak signifikan","2020-2025",-0.79
+"d_p0",NA,"3272","Kota Sukabumi",0.0149289775125155,0.4944,"High-High",0.4944,"Tidak signifikan","2020-2025",-0.8
+"d_p0",NA,"3273","Kota Bandung",0.0619385866027924,0.472,"High-High",0.4944,"Tidak signifikan","2020-2025",-0.21
+"d_p0",NA,"3274","Kota Cirebon",0.018993099386466,0.3114,"Low-Low",0.477195652173913,"Tidak signifikan","2020-2025",-0.859999999999999
+"d_p0",NA,"3275","Kota Bekasi",0.213480111265124,0.3286,"High-High",0.477195652173913,"Tidak signifikan","2020-2025",-0.42
+"d_p0",NA,"3276","Kota Depok",-0.225582209959467,0.3837,"High-Low",0.477195652173913,"Tidak signifikan","2020-2025",-0.14
+"d_p0",NA,"3277","Kota Cimahi",-0.0724770745450078,0.2253,"Low-High",0.467930769230769,"Tidak signifikan","2020-2025",-0.91
+"d_p0",NA,"3278","Kota Tasikmalaya",-2.30887513809668,0.0659,"Low-High",0.4239,"Tidak signifikan","2020-2025",-2.13
+"d_p0",NA,"3279","Kota Banjar",0.640461904074157,0.2685,"High-High",0.477195652173913,"Tidak signifikan","2020-2025",-0.359999999999999
+"d_ipm",NA,"3201","Bogor",-0.00413303468325522,0.4921,"Low-Low",0.4961,"Tidak signifikan","2020-2025",2.90000000000001
+"d_ipm",NA,"3202","Sukabumi",0.000789178963738968,0.4721,"Low-Low",0.4961,"Tidak signifikan","2020-2025",2.99
+"d_ipm",NA,"3203","Cianjur",0.0133950072824984,0.4515,"Low-Low",0.4961,"Tidak signifikan","2020-2025",2.88000000000001
+"d_ipm",NA,"3204","Bandung",-0.034970078345906,0.41,"Low-Low",0.4961,"Tidak signifikan","2020-2025",2.89
+"d_ipm",NA,"3205","Garut",0.521786561907035,0.1823,"High-High",0.48144375,"Tidak signifikan","2020-2025",3.47
+"d_ipm",NA,"3206","Tasikmalaya",-0.561537825463802,0.2651,"High-Low",0.48144375,"Tidak signifikan","2020-2025",3.54000000000001
+"d_ipm",NA,"3207","Ciamis",0.493004015528245,0.0499,"Low-Low",0.26946,"LL (cold spot)","2020-2025",2.76
+"d_ipm",NA,"3208","Kuningan",-0.734383250837045,0.1436,"Low-High",0.48144375,"Tidak signifikan","2020-2025",2.65000000000001
+"d_ipm",NA,"3209","Cirebon",0.432432716690551,0.2715,"High-High",0.48144375,"Tidak signifikan","2020-2025",3.66
+"d_ipm",NA,"3210","Majalengka",0.383576622065346,0.0417,"High-High",0.26946,"HH (hot spot)","2020-2025",3.17
+"d_ipm",NA,"3211","Sumedang",0.0748704527914144,0.0121,"High-High",0.26946,"HH (hot spot)","2020-2025",3.02
+"d_ipm",NA,"3212","Indramayu",1.06546921331622,0.0265,"High-High",0.26946,"HH (hot spot)","2020-2025",3.33
+"d_ipm",NA,"3213","Subang",-0.0276277918656633,0.4782,"High-Low",0.4961,"Tidak signifikan","2020-2025",3.34
+"d_ipm",NA,"3214","Purwakarta",-0.00385885302122727,0.4961,"Low-Low",0.4961,"Tidak signifikan","2020-2025",2.81999999999999
+"d_ipm",NA,"3215","Karawang",0.0366025265332408,0.262,"High-High",0.48144375,"Tidak signifikan","2020-2025",3.03
+"d_ipm",NA,"3216","Bekasi",-0.150480760861353,0.4452,"High-Low",0.4961,"Tidak signifikan","2020-2025",3.33
+"d_ipm",NA,"3217","Bandung Barat",0.111460648403366,0.2853,"Low-Low",0.48144375,"Tidak signifikan","2020-2025",2.84
+"d_ipm",NA,"3218","Pangandaran",-0.938426632468942,0.2644,"Low-High",0.48144375,"Tidak signifikan","2020-2025",2.42
+"d_ipm",NA,"3271","Kota Bogor",-0.125869692626397,0.416,"High-Low",0.4961,"Tidak signifikan","2020-2025",3.12
+"d_ipm",NA,"3272","Kota Sukabumi",-0.0109092386163954,0.4608,"High-Low",0.4961,"Tidak signifikan","2020-2025",3.17
+"d_ipm",NA,"3273","Kota Bandung",0.20342248347658,0.179,"Low-Low",0.48144375,"Tidak signifikan","2020-2025",2.88
+"d_ipm",NA,"3274","Kota Cirebon",0.590449483842118,0.0442,"High-High",0.26946,"HH (hot spot)","2020-2025",3.08
+"d_ipm",NA,"3275","Kota Bekasi",-0.0330526718930418,0.386,"Low-High",0.4961,"Tidak signifikan","2020-2025",2.93000000000001
+"d_ipm",NA,"3276","Kota Depok",0.0820970980264639,0.3663,"Low-Low",0.4961,"Tidak signifikan","2020-2025",2.90000000000001
+"d_ipm",NA,"3277","Kota Cimahi",0.314191874938364,0.2277,"Low-Low",0.48144375,"Tidak signifikan","2020-2025",2.75999999999999
+"d_ipm",NA,"3278","Kota Tasikmalaya",-0.726601714143162,0.2684,"Low-High",0.48144375,"Tidak signifikan","2020-2025",2.55
+"d_ipm",NA,"3279","Kota Banjar",1.33716365598757,0.1945,"Low-Low",0.48144375,"Tidak signifikan","2020-2025",2.46000000000001
+"d_tpt",NA,"3201","Bogor",0.194604392396029,0.2906,"Low-High",0.361554545454545,"Tidak signifikan","2020-2025",-6.6
+"d_tpt",NA,"3202","Sukabumi",-1.15600003707446,0.0157,"High-Low",0.164025,"HL (outlier)","2020-2025",-2.37
+"d_tpt",NA,"3203","Cianjur",0.24816713164212,0.2486,"Low-Low",0.361554545454545,"Tidak signifikan","2020-2025",-4.88
+"d_tpt",NA,"3204","Bandung",-0.517911595962592,0.1614,"High-Low",0.311271428571429,"Tidak signifikan","2020-2025",-1.9
+"d_tpt",NA,"3205","Garut",0.141904329369456,0.3335,"High-High",0.3751875,"Tidak signifikan","2020-2025",-2.41
+"d_tpt",NA,"3206","Tasikmalaya",0.0209586527143134,0.0243,"High-High",0.164025,"HH (hot spot)","2020-2025",-3.43
+"d_tpt",NA,"3207","Ciamis",1.04080738893884,0.0209,"High-High",0.164025,"HH (hot spot)","2020-2025",-1.58
+"d_tpt",NA,"3208","Kuningan",-0.0517883790121514,0.2691,"Low-High",0.361554545454545,"Tidak signifikan","2020-2025",-3.63
+"d_tpt",NA,"3209","Cirebon",-0.180044558860331,0.4427,"Low-High",0.478116,"Tidak signifikan","2020-2025",-5.1
+"d_tpt",NA,"3210","Majalengka",0.171501462454832,0.2946,"High-High",0.361554545454545,"Tidak signifikan","2020-2025",-2.22
+"d_tpt",NA,"3211","Sumedang",-0.195197004384054,0.0372,"Low-High",0.1827,"LH (outlier)","2020-2025",-3.81
+"d_tpt",NA,"3212","Indramayu",0.0049025173554791,0.4895,"High-High",0.4895,"Tidak signifikan","2020-2025",-2.74
+"d_tpt",NA,"3213","Subang",-0.0310382701059404,0.4806,"High-High",0.4895,"Tidak signifikan","2020-2025",-2.68
+"d_tpt",NA,"3214","Purwakarta",0.0502451548321919,0.0216,"Low-Low",0.164025,"LL (cold spot)","2020-2025",-3.53
+"d_tpt",NA,"3215","Karawang",0.0179000101954749,0.2527,"Low-Low",0.361554545454545,"Tidak signifikan","2020-2025",-3.53
+"d_tpt",NA,"3216","Bekasi",-0.453228258149428,0.0911,"High-Low",0.2733,"Tidak signifikan","2020-2025",-2.76
+"d_tpt",NA,"3217","Bandung Barat",0.166445764706973,0.3318,"Low-High",0.3751875,"Tidak signifikan","2020-2025",-5.65
+"d_tpt",NA,"3218","Pangandaran",0.175871944833211,0.1504,"High-High",0.311271428571429,"Tidak signifikan","2020-2025",-3.17
+"d_tpt",NA,"3271","Kota Bogor",2.48570316337785,0.0406,"Low-Low",0.1827,"LL (cold spot)","2020-2025",-4.73
+"d_tpt",NA,"3272","Kota Sukabumi",-0.353412240131244,0.1934,"Low-High",0.34812,"Tidak signifikan","2020-2025",-3.98
+"d_tpt",NA,"3273","Kota Bandung",0.180682355340112,0.2098,"Low-Low",0.3540375,"Tidak signifikan","2020-2025",-3.97
+"d_tpt",NA,"3274","Kota Cirebon",1.12293194056965,0.118,"Low-Low",0.301172727272727,"Tidak signifikan","2020-2025",-4.56
+"d_tpt",NA,"3275","Kota Bekasi",-0.0548331186104496,0.1555,"High-Low",0.311271428571429,"Tidak signifikan","2020-2025",-3.35
+"d_tpt",NA,"3276","Kota Depok",-0.107184565904478,0.0618,"High-Low",0.238371428571429,"Tidak signifikan","2020-2025",-3.35
+"d_tpt",NA,"3277","Kota Cimahi",0.25607789342948,0.2751,"Low-Low",0.361554545454545,"Tidak signifikan","2020-2025",-4.55
+"d_tpt",NA,"3278","Kota Tasikmalaya",1.14116909658822,0.1227,"High-High",0.301172727272727,"Tidak signifikan","2020-2025",-1.56
+"d_tpt",NA,"3279","Kota Banjar",2.34868988145443,0.0784,"High-High",0.2646,"Tidak signifikan","2020-2025",-1.47

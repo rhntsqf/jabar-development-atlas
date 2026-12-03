@@ -1,0 +1,28 @@
+"kode","nama","jenis","cluster_kondisi","tipologi","tipologi_nama","cluster_lintasan","region_skater","PC1","PC2"
+"3201","Bogor","Kabupaten",1,"K1a","Koridor industri",2,1,0.106383132429813,-1.10350537835613
+"3202","Sukabumi","Kabupaten",1,"K1b","Perdesaan agraris",1,1,-1.89364595029293,-0.364056407952595
+"3203","Cianjur","Kabupaten",1,"K1b","Perdesaan agraris",2,1,-3.118276780248,-0.136865958501146
+"3204","Bandung","Kabupaten",1,"K1c","Transisi semi-urban",1,3,0.118069646478953,0.213684941308082
+"3205","Garut","Kabupaten",1,"K1b","Perdesaan agraris",1,1,-2.43705712963036,-0.331748265742856
+"3206","Tasikmalaya","Kabupaten",1,"K1b","Perdesaan agraris",1,1,-3.12931004185893,0.396217941545681
+"3207","Ciamis","Kabupaten",1,"K1c","Transisi semi-urban",1,1,-0.911561635231387,1.83684488818858
+"3208","Kuningan","Kabupaten",1,"K1b","Perdesaan agraris",3,1,-1.52167438533768,-1.35189138060137
+"3209","Cirebon","Kabupaten",1,"K1b","Perdesaan agraris",2,1,-1.39317348610651,-0.473708401996844
+"3210","Majalengka","Kabupaten",1,"K1b","Perdesaan agraris",1,1,-2.37008384774379,0.698811444322804
+"3211","Sumedang","Kabupaten",1,"K1c","Transisi semi-urban",3,1,-0.615577165672351,0.191949265985964
+"3212","Indramayu","Kabupaten",1,"K1b","Perdesaan agraris",3,1,-1.99339178150104,-1.34451071907772
+"3213","Subang","Kabupaten",1,"K1b","Perdesaan agraris",1,1,-2.00224766957393,-0.259601978831921
+"3214","Purwakarta","Kabupaten",1,"K1a","Koridor industri",1,1,-0.177721747282827,-1.33453221245604
+"3215","Karawang","Kabupaten",1,"K1a","Koridor industri",1,1,0.516950048191242,-2.00790763030925
+"3216","Bekasi","Kabupaten",2,"K2","Inti metropolitan",1,2,2.10267600348318,-1.04726817288292
+"3217","Bandung Barat","Kabupaten",1,"K1b","Perdesaan agraris",2,1,-1.5817067060289,-0.723977384248642
+"3218","Pangandaran","Kabupaten",1,"K1b","Perdesaan agraris",2,1,-3.81130623104338,3.34564800374339
+"3271","Kota Bogor","Kota",2,"K2","Inti metropolitan",2,1,3.301087024262,-0.159796413021003
+"3272","Kota Sukabumi","Kota",2,"K2","Inti metropolitan",2,1,2.09267029461155,-0.687457434936133
+"3273","Kota Bandung","Kota",2,"K2","Inti metropolitan",1,3,4.95299836914795,0.76342064789167
+"3274","Kota Cirebon","Kota",2,"K2","Inti metropolitan",2,1,2.06466094011417,0.191196134483619
+"3275","Kota Bekasi","Kota",2,"K2","Inti metropolitan",1,2,4.50638493005706,1.07365629659715
+"3276","Kota Depok","Kota",2,"K2","Inti metropolitan",1,2,4.33863318106048,1.10676718030672
+"3277","Kota Cimahi","Kota",2,"K2","Inti metropolitan",2,3,3.33391054903101,0.168536411947878
+"3278","Kota Tasikmalaya","Kota",1,"K1c","Transisi semi-urban",3,1,0.317756590323088,0.1817091843212
+"3279","Kota Banjar","Kota",1,"K1c","Transisi semi-urban",1,1,-0.795446151638576,1.1583853982717
